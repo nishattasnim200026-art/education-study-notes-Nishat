@@ -1,0 +1,1704 @@
+<!DOCTYPE html>
+
+<html lang="bn">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>EER 580 শিক্ষা গবেষণায় পরিসংখ্যান · শিক্ষার্থীদের পাঠ নোট</title>
+<meta content="বর্ণনামূলক ও অনুমানমূলক পরিসংখ্যান, সম্ভাবনা, নমুনা বিন্যাস, অনুকল্প যাচাই ও পূর্বাভাস, সম্পূর্ণ সমাধানকৃত উদাহরণসহ" name="description"/>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Serif+Bengali:wght@400;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap" rel="stylesheet"/>
+<link href="assets/style.css" rel="stylesheet"/>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&amp;family=Noto+Serif+Bengali:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/></head>
+<body><a class="skip-link" href="#main">মূল লেখায় চলে যান</a><header class="top">
+<button aria-expanded="false" aria-label="কোর্স মেনু খুলুন" class="menu-btn" id="menuBtn">
+<svg aria-hidden="true" height="22" viewbox="0 0 24 24" width="22"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></svg>
+</button>
+<a class="brand" href="bn-index.html"><span aria-hidden="true" class="brand-mark"><svg height="30" viewbox="0 0 32 32" width="30"><circle cx="16" cy="16" fill="none" r="15" stroke="currentColor" stroke-width="1.2"></circle><path d="M8 12.5 16 9l8 3.5-8 3.5z" fill="currentColor"></path><path d="M11 14.2v4.3c0 1.6 2.2 2.9 5 2.9s5-1.3 5-2.9v-4.3" fill="none" stroke="currentColor" stroke-width="1.3"></path></svg></span><span class="brand-text">Education <em>Study Notes</em></span></a>
+<div class="search" role="search">
+<input aria-label="সব নোটে খুঁজুন" autocomplete="off" id="q" placeholder="সব নোটে খুঁজুন" type="search"/>
+<div class="results" hidden="" id="results"></div>
+</div>
+<a aria-label="Read this page in English" class="lang-switch" href="eer580.html" hreflang="en" lang="en">English</a><button aria-label="লাইট বা ডার্ক মোড বদলান" class="theme-btn" id="themeBtn">
+<svg aria-hidden="true" height="20" viewbox="0 0 24 24" width="20"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"></path></svg>
+</button>
+</header>
+<div class="layout">
+<nav aria-label="কোর্সসমূহ" class="side" id="side"><a class="side-home" href="bn-index.html">প্রথম পাতা</a> <a class="side-home" href="bn-practice.html">MCQ অনুশীলন</a><div class="side-group"><div class="side-glabel">বি.এড (অনার্স) মূল কোর্সসমূহ</div><ul>
+<li><a href="bn-pc111.html"><span class="code">PC 111</span> শিক্ষা পরিচিতি</a></li>
+<li><a href="bn-pc112.html"><span class="code">PC 112</span> বাংলাদেশের শিক্ষা</a></li>
+<li><a href="bn-pc113.html"><span class="code">PC 113</span> শিক্ষা মনোবিজ্ঞান</a></li>
+<li><a href="bn-pc114.html"><span class="code">PC 114</span> শিক্ষণ প্রযুক্তি</a></li>
+<li><a href="bn-pc115.html"><span class="code">PC 115</span> শিক্ষার দার্শনিক ভিত্তি</a></li>
+<li><a href="bn-pc116.html"><span class="code">PC 116</span> শিক্ষার সমাজতাত্ত্বিক ভিত্তি</a></li>
+<li><a href="bn-pc117.html"><span class="code">PC 117</span> শিক্ষায় মূল্যায়ন পরিচিতি</a></li>
+<li><a href="bn-pc118.html"><span class="code">PC 118</span> শিক্ষাপ্রতিষ্ঠানের সংগঠন ও ব্যবস্থাপনা</a></li>
+<li><a href="bn-pc119.html"><span class="code">PC 119</span> শিক্ষা ও উন্নয়ন</a></li>
+<li><a href="bn-pc120.html"><span class="code">PC 120</span> শিক্ষাক্রম পরিচিতি</a></li>
+<li><a href="bn-pc121.html"><span class="code">PC 121</span> মূল্যবোধ শিক্ষা</a></li>
+<li><a href="bn-pc122.html"><span class="code">PC 122</span> জেন্ডার শিক্ষা</a></li>
+<li><a href="bn-pc123.html"><span class="code">PC 123</span> পরিবেশ শিক্ষা</a></li>
+<li><a href="bn-pc124.html"><span class="code">PC 124</span> উপানুষ্ঠানিক ও জীবনব্যাপী শিক্ষা</a></li>
+<li><a href="bn-pc125.html"><span class="code">PC 125</span> শিক্ষা গবেষণা পরিচিতি</a></li>
+<li><a href="bn-pc126.html"><span class="code">PC 126</span> শিক্ষায় পরিসংখ্যান</a></li>
+<li><a href="bn-pc127.html"><span class="code">PC 127</span> শিক্ষায় একীভূতকরণ</a></li>
+</ul></div>
+<div class="side-group"><div class="side-glabel">এম.এড কোর্সসমূহ</div><ul>
+<li><a href="bn-ed501.html"><span class="code">ED 501</span> বৈশ্বিক প্রেক্ষাপটে শিক্ষা</a></li>
+<li><a href="bn-ed502.html"><span class="code">ED 502</span> শিক্ষায় নীতি, কৌশল ও নেতৃত্ব</a></li>
+<li><a href="bn-ed503.html"><span class="code">ED 503</span> শিক্ষায় তথ্য ও যোগাযোগ প্রযুক্তি</a></li>
+<li><a href="ed504.html"><span class="code">ED 504</span> শিক্ষা গবেষণার পদ্ধতি ও কৌশল</a></li>
+<li class="current"><a href="bn-eer580.html"><span class="code">EER 580</span> শিক্ষা গবেষণায় পরিসংখ্যান</a><ul class="side-toc">
+<li><a data-toc="unit-1-recapitulation-introduction-to-statistics" href="#unit-1-recapitulation-introduction-to-statistics">ইউনিট ১: পুনরালোচনা: পরিসংখ্যানের ভূমিকা</a></li>
+<li><a data-toc="unit-2-recapitulation-data-organization-summarization-and-presentation" href="#unit-2-recapitulation-data-organization-summarization-and-presentation">ইউনিট ২: পুনরালোচনা: উপাত্ত বিন্যস্তকরণ, সংক্ষিপ্তকরণ ও উপস্থাপন</a></li>
+<li><a data-toc="unit-3-recapitulation-univariate-measures-central-tendency-and-variability" href="#unit-3-recapitulation-univariate-measures-central-tendency-and-variability">ইউনিট ৩: পুনরালোচনা: একচলক পরিমাপ: কেন্দ্রীয় প্রবণতা ও বিচলনশীলতা</a></li>
+<li><a data-toc="unit-4-bivariate-measures-study-of-relationship" href="#unit-4-bivariate-measures-study-of-relationship">ইউনিট ৪: দ্বিচলক পরিমাপ: সম্পর্ক অনুধ্যান</a></li>
+<li><a data-toc="unit-5-sampling-distribution-and-its-use" href="#unit-5-sampling-distribution-and-its-use">ইউনিট ৫: নমুনায়ন বিন্যাস ও এর ব্যবহার</a></li>
+<li><a data-toc="unit-6-probability" href="#unit-6-probability">ইউনিট ৬: সম্ভাবনা</a></li>
+<li><a data-toc="unit-7-testing-hypotheses-and-making-decisions" href="#unit-7-testing-hypotheses-and-making-decisions">ইউনিট ৭: অনুকল্প যাচাই ও সিদ্ধান্ত গ্রহণ</a></li>
+<li><a data-toc="unit-8-prediction-multivariate-analysis" href="#unit-8-prediction-multivariate-analysis">ইউনিট ৮: পূর্বাভাস: বহুচলক বিশ্লেষণ</a></li>
+<li><a data-toc="reading-list" href="#reading-list">পাঠতালিকা</a></li>
+<li><a data-toc="exam-preparation-bank" href="#exam-preparation-bank">পরীক্ষা প্রস্তুতি প্রশ্নব্যাংক</a></li>
+<li><a data-toc="references" href="#references">তথ্যসূত্র</a></li>
+</ul>
+</li>
+<li><a href="eer581.html"><span class="code">EER 581</span> শিক্ষায় পরিবর্তনের জন্য গবেষণা</a></li>
+<li><a href="eer582.html"><span class="code">EER 582</span> শিক্ষায় মূল্যায়ন ও মূল্যবিচারের কৌশল</a></li>
+<li><a href="eer583.html"><span class="code">EER 583</span> শিক্ষা গবেষণার অনুশীলন</a></li>
+</ul></div>
+<div class="side-group"><div class="side-glabel">উন্মুক্ত ও দূরশিক্ষণ</div><ul>
+<li><a href="odl.html"><span class="code">ODL</span> উন্মুক্ত ও দূরশিক্ষণ</a></li>
+</ul></div>
+<div class="side-group"><div class="side-glabel">পাঠ্যসূচির বাইরে</div><ul>
+<li><a href="trends-2026.html"><span class="code">Trends 2026</span> আজকের শিক্ষা: প্রত্যেক শিক্ষাবিদের জানা দরকার এমন খবর, প্রবণতা, তত্ত্ব ও পদ্ধতি</a></li>
+</ul></div>
+</nav>
+<div class="scrim" id="scrim"></div>
+<main class="main" id="main" tabindex="-1">
+<article class="course" data-course="eer580.html">
+<header class="hero">
+<div class="kicker">এম.এড মূল কোর্স · শিক্ষার্থীদের পাঠ নোট</div>
+<h1 class="course-title"><span class="code-pill">EER 580</span> শিক্ষা গবেষণায় পরিসংখ্যান</h1>
+<p class="subtitle">বর্ণনামূলক ও অনুমানমূলক পরিসংখ্যান, সম্ভাবনা, নমুনা বিন্যাস, অনুকল্প যাচাই ও পূর্বাভাস, সম্পূর্ণ সমাধানকৃত উদাহরণসহ</p>
+<dl class="meta"><div><dt>ক্রেডিট আওয়ার</dt><dd>৪</dd></div><div><dt>ইউনিট</dt><dd>৮</dd></div><div><dt>প্রোগ্রাম</dt><dd>মাস্টার অব এডুকেশন (এম.এড)</dd></div><div><dt>যার ভিত্তিতে রচিত</dt><dd>কোর্স পাঠ্যসূচি; Garrett (1973); Gravetter &amp; Wallnau (2017); Hinkle, Wiersma &amp; Jurs (2003); Pagano (2013); Field (2018); Connolly (2007); Howell (2013); Glass &amp; Hopkins (1996); Siegel &amp; Castellan (1988); Cohen (1988)</dd></div></dl>
+<div class="hero-actions"><button aria-label="শুরু থেকে এই সম্পূর্ণ নোট শুনুন" class="btn tts-btn" data-tts="all" type="button"><span aria-hidden="true">▶</span> সম্পূর্ণ নোট শুনুন</button><a class="btn ghost" download="" href="pdf/bn-eer580.pdf">PDF ডাউনলোড করুন</a><a class="btn ghost" href="bn-practice.html?course=eer580.html">বহুনির্বাচনি প্রশ্ন অনুশীলন করুন</a><a class="btn ghost" href="#reading-list">পাঠতালিকা</a></div>
+<div class="progress"><div class="bar"><span id="pbar"></span></div><span id="ptext"></span></div>
+</header><p class="bn-note">এটি ইংরেজি পাঠ নোটের বাংলা সংস্করণ। পাঠতালিকা ও তথ্যসূত্রের বইয়ের নাম মূল ভাষায় রাখা হয়েছে, যাতে লাইব্রেরিতে সহজে খুঁজে পান।</p>
+<details class="toc" open=""><summary>সূচিপত্র</summary><ol><li><a href="#unit-1-recapitulation-introduction-to-statistics">ইউনিট ১: পুনরালোচনা: পরিসংখ্যানের ভূমিকা</a><span class="tick" data-tick="unit-1-recapitulation-introduction-to-statistics"></span></li><li><a href="#unit-2-recapitulation-data-organization-summarization-and-presentation">ইউনিট ২: পুনরালোচনা: উপাত্ত বিন্যস্তকরণ, সংক্ষিপ্তকরণ ও উপস্থাপন</a><span class="tick" data-tick="unit-2-recapitulation-data-organization-summarization-and-presentation"></span></li><li><a href="#unit-3-recapitulation-univariate-measures-central-tendency-and-variability">ইউনিট ৩: পুনরালোচনা: একচলক পরিমাপ: কেন্দ্রীয় প্রবণতা ও বিচলনশীলতা</a><span class="tick" data-tick="unit-3-recapitulation-univariate-measures-central-tendency-and-variability"></span></li><li><a href="#unit-4-bivariate-measures-study-of-relationship">ইউনিট ৪: দ্বিচলক পরিমাপ: সম্পর্ক অনুধ্যান</a><span class="tick" data-tick="unit-4-bivariate-measures-study-of-relationship"></span></li><li><a href="#unit-5-sampling-distribution-and-its-use">ইউনিট ৫: নমুনায়ন বিন্যাস ও এর ব্যবহার</a><span class="tick" data-tick="unit-5-sampling-distribution-and-its-use"></span></li><li><a href="#unit-6-probability">ইউনিট ৬: সম্ভাবনা</a><span class="tick" data-tick="unit-6-probability"></span></li><li><a href="#unit-7-testing-hypotheses-and-making-decisions">ইউনিট ৭: অনুকল্প যাচাই ও সিদ্ধান্ত গ্রহণ</a><span class="tick" data-tick="unit-7-testing-hypotheses-and-making-decisions"></span></li><li><a href="#unit-8-prediction-multivariate-analysis">ইউনিট ৮: পূর্বাভাস: বহুচলক বিশ্লেষণ</a><span class="tick" data-tick="unit-8-prediction-multivariate-analysis"></span></li><li><a href="#reading-list">পাঠতালিকা</a><span class="tick" data-tick="reading-list"></span></li><li><a href="#exam-preparation-bank">পরীক্ষা প্রস্তুতি প্রশ্নব্যাংক</a><span class="tick" data-tick="exam-preparation-bank"></span></li><li><a href="#references">তথ্যসূত্র</a><span class="tick" data-tick="references"></span></li></ol></details>
+<div class="prose">
+<h3 id="about-this-course">এই কোর্স সম্পর্কে</h3>
+<p>পরিসংখ্যান হলো পরিমাণগত শিক্ষা গবেষণার ভাষা। একজন ভালো গবেষককে কেবল পরিসংখ্যান গণনা করলেই চলে না; তাঁকে বিচক্ষণতার সঙ্গে পরিসংখ্যান নির্বাচন করতে হয়, এর পূর্বশর্তগুলো যাচাই করতে হয়, সহজ ভাষায় ফলাফল ব্যাখ্যা করতে হয় এবং এর অপব্যবহার শনাক্ত করতে হয়। EER 580 প্রথমে ভিত্তিগুলো পুনরালোচনা করে (ইউনিট ১ থেকে ৩), এরপর দ্বিচলক বিশ্লেষণ, নমুনায়ন বিন্যাস, সম্ভাবনা, প্যারামেট্রিক ও নন-প্যারামেট্রিক অভীক্ষার মাধ্যমে অনুকল্প যাচাই এবং নির্ভরণের মাধ্যমে পূর্বাভাস বিষয়ে আলোচনা করে (ইউনিট ৪ থেকে ৮)।</p>
+<p>এই নোটের প্রতিটি প্রধান কৌশলের সঙ্গে বাংলাদেশের শিক্ষাক্ষেত্রের ছোট ও বাস্তবসম্মত উপাত্তগুচ্ছ ব্যবহার করে ধাপে ধাপে গণনাসহ একটি সমাধানকৃত উদাহরণ দেওয়া হয়েছে। সংখ্যাগুলো যাচাই করা হয়েছে, যাতে সরাসরি পরীক্ষার অনুশীলনে ব্যবহার করা যায়। সফটওয়্যারের আউটপুট (SPSS, R, JASP, Excel) ব্যাখ্যা করা হয়েছে, যাতে শিক্ষার্থীরা হাতে-কলমে গণনা থেকে কম্পিউটারভিত্তিক বিশ্লেষণে অগ্রসর হতে পারেন।</p>
+<h3 id="course-objectives">কোর্সের উদ্দেশ্য</h3>
+<ul>
+<li><p>মৌলিক পরিসংখ্যানিক পরিভাষা সম্পর্কে ধারণা অর্জন এবং পরিসংখ্যানিক পদ ব্যবহারে দক্ষতা অর্জন করা।</p></li>
+<li><p>পরিসংখ্যানিক ধারণা ও কৌশল অর্থপূর্ণভাবে ব্যাখ্যা করার জ্ঞান ও দক্ষতা অর্জন করা।</p></li>
+<li><p>শিক্ষা গবেষণায় এবং বাংলাদেশের শিক্ষার মানোন্নয়নে পরিসংখ্যানের ভূমিকা উপলব্ধি করা।</p></li>
+<li><p>পরিসংখ্যানিক অনুমানের তাত্ত্বিক ভিত্তি অনুধাবন করা: সম্ভাবনা, নমুনায়ন বিন্যাস এবং কেন্দ্রীয় সীমা উপপাদ্য।</p></li>
+<li><p>বর্ণনামূলক ও অনুমানমূলক উভয় ধরনের পরিসংখ্যান ব্যবহারের যৌক্তিকতা অনুধাবন করা।</p></li>
+<li><p>উপযুক্ত প্যারামেট্রিক, নন-প্যারামেট্রিক ও পূর্বাভাসমূলক কৌশল নির্বাচন ও প্রয়োগ করা এবং ফলাফল ব্যাখ্যা করা।</p></li>
+</ul>
+<div class="box box-howto"><div class="box-label">এই নোট কীভাবে পড়বেন</div>
+<p><strong>প্রতিটি ইউনিট এম.এড-এর অফিশিয়াল পাঠ্যসূচির ক্রম অনুসরণ করে।</strong> প্রথমে মূল আলোচনা পড়ুন, তারপর বক্সগুলো, এরপর <strong>পরীক্ষার প্রস্তুতি</strong> প্রশ্ন দিয়ে নিজেকে যাচাই করুন।</p>
+<p>সবুজাভ নীল বক্স = সংজ্ঞা ও পড়ার কৌশল। সোনালি বক্স = অবশ্যই মনে রাখার বিষয় ও পরীক্ষার প্রস্তুতি। সবুজ বক্স = বাংলাদেশ প্রেক্ষাপট। ধূসর বক্স = মাস্টার্স পর্যায়ে প্রত্যাশিত সমালোচনামূলক দৃষ্টিভঙ্গি। হলুদাভ "ব্যবহারের আগে যাচাই করুন" বক্সে এমন নীতিগত তথ্য ও পরিসংখ্যান আছে যা বদলায়: পরীক্ষার আগে BANBEIS, শিক্ষা মন্ত্রণালয়, DPE, NCTB, UGC, UNESCO বা বিশ্বব্যাংকের সর্বশেষ তথ্যের সঙ্গে মিলিয়ে নিন।</p>
+<p>শেষ অধ্যায়টি বিশ্ববিদ্যালয় পরীক্ষার ধরনে একটি প্রশ্নব্যাংক (উত্তরসহ MCQ, সংক্ষিপ্ত ও রচনামূলক প্রশ্ন), এরপর APA 7th রীতিতে পূর্ণ তথ্যসূত্র।</p></div>
+<h1 id="unit-1-recapitulation-introduction-to-statistics">ইউনিট ১: পুনরালোচনা: পরিসংখ্যানের ভূমিকা</h1><div aria-label="ইউনিট ১: পুনরালোচনা: পরিসংখ্যানের ভূমিকা-এর জন্য সহায়ক উপকরণ" class="unit-tools" role="group"><button aria-label="ইউনিট ১: পুনরালোচনা: পরিসংখ্যানের ভূমিকা শুনুন" class="tts-btn" data-target="unit-1-recapitulation-introduction-to-statistics" data-tts="unit" type="button"><span aria-hidden="true">▶</span> এই অধ্যায় শুনুন</button><button aria-label="ইউনিট ১: পুনরালোচনা: পরিসংখ্যানের ভূমিকা-এর সারসংক্ষেপ শুনুন" class="tts-btn" data-target="sum-unit-1-recapitulation-introduction-to-statistics" data-tts="summary" type="button"><span aria-hidden="true">▶</span> সারসংক্ষেপ শুনুন</button><button class="done-btn" data-unit="unit-1-recapitulation-introduction-to-statistics" type="button">পড়া শেষ হিসেবে চিহ্নিত করুন</button></div><details class="unit-summary" id="sum-unit-1-recapitulation-introduction-to-statistics"><summary>অধ্যায়ের সারসংক্ষেপ</summary><div class="sum-body"><p>পরিসংখ্যান (statistics) শব্দটি লাতিন status (রাষ্ট্র) এবং ইতালীয় statista (রাষ্ট্রনায়ক) শব্দ থেকে এসেছে, যা রাষ্ট্রীয় তথ্য সংরক্ষণে এর উৎপত্তিকে নির্দেশ করে। বর্তমানে এর দুটি অর্থ রয়েছে: (a) সংখ্যাগত তথ্য (যেমন, ভর্তির পরিসংখ্যান), এবং (b) উপাত্ত সংগ্রহ, বিন্যস্তকরণ, বিশ্লেষণ ও ব্যাখ্যার বিজ্ঞান।</p><p><strong>এই অধ্যায়ে আলোচিত বিষয়:</strong> পরিসংখ্যানের সংজ্ঞা ও প্রকৃতি; শিক্ষা গবেষণায় পরিসংখ্যানের ভূমিকা; বাংলাদেশের শিক্ষার মানোন্নয়নে শিক্ষা পরিসংখ্যানের অবদান; মৌলিক পদসমূহ; পরিসংখ্যানের শ্রেণিবিভাগ।</p><p><strong>মূল পরিভাষা:</strong></p><ul><li>পরিসংখ্যান (Croxton &amp; Cowden): "সংখ্যাগত উপাত্তের সংগ্রহ, উপস্থাপন, বিশ্লেষণ ও ব্যাখ্যা।"</li><li>পরিসংখ্যান (Garrett, 1973): পরিসংখ্যানিক পদ্ধতি হলো "পরিমাণগত উপাত্তের সংগ্রহ, শ্রেণিবিন্যাস, বিশ্লেষণ ও ব্যাখ্যায় ব্যবহৃত কৌশলসমূহ", যা শিক্ষা ও মনোবিজ্ঞানে পর্যবেক্ষিত তথ্য থেকে আমাদের "বর্ণনা করতে এবং অনুমান টানতে" সাহায্য করে।</li></ul><p><strong>মনে রাখার মূল বিষয়:</strong></p><ul><li>নির্ভরশীল চলকের স্কেলই মূলত পরিসংখ্যানিক অভীক্ষা নির্বাচন নির্ধারণ করে: পরিমিততাসহ ব্যবধান/অনুপাত স্কেলের DV → প্যারামেট্রিক; ক্রমসূচক বা অপরিমিত → নন-প্যারামেট্রিক; নামসূচক → কাই-বর্গ ও সংশ্লিষ্ট অভীক্ষা।</li></ul></div></details><details class="curriculum" open=""><summary><span class="cur-label">শিক্ষাক্রমে যা বলা হয়েছে</span><span class="cur-unit">ইউনিট ১: পুনরালোচনা: পরিসংখ্যানের ভূমিকা · ৫ সংযোগ ঘণ্টা</span></summary><div class="cur-h">শিখনফল</div><p class="cur-lead">এই ইউনিট শেষে শিক্ষার্থীরা যা পারবে</p><ol type="a"><li>শিক্ষা গবেষণায় পরিসংখ্যানের ভূমিকা চিহ্নিত করতে পারবেন</li><li>পরিসংখ্যানিক উপাত্তের প্রকৃতি ও এর ব্যবহার বর্ণনা করতে পারবেন</li></ol><div class="cur-h">বিষয়বস্তু</div><ul><li>পরিসংখ্যানের সংজ্ঞা ও প্রকৃতি এবং শিক্ষা গবেষণায় এর ভূমিকা</li><li>বাংলাদেশের শিক্ষার মানোন্নয়নে শিক্ষা পরিসংখ্যানের প্রয়োজনীয়তা ও অবদান</li><li>মৌলিক পদসমূহ: সমগ্রক ও পরামিতি, নমুনা ও নমুনামান, পর্যবেক্ষণ, চলক ও এর প্রকারভেদ, উপাত্ত ও এর প্রকারভেদ, নির্ভরশীল চলকের পরিমাপের স্কেল, পরিসংখ্যানে বিন্যাস</li><li>পরিসংখ্যানের শ্রেণিবিভাগ: বর্ণনামূলক, অনুমানমূলক; একচলক, দ্বিচলক ও বহুচলক বিশ্লেষণ</li></ul></details>
+<h2 id="definition-and-nature-of-statistics">১.১ পরিসংখ্যানের সংজ্ঞা ও প্রকৃতি</h2>
+<p><em>পরিসংখ্যান</em> (statistics) শব্দটি লাতিন <em>status</em> (রাষ্ট্র) এবং ইতালীয় <em>statista</em> (রাষ্ট্রনায়ক) শব্দ থেকে এসেছে, যা রাষ্ট্রীয় তথ্য সংরক্ষণে এর উৎপত্তিকে নির্দেশ করে। বর্তমানে এর দুটি অর্থ রয়েছে: (a) <strong>সংখ্যাগত তথ্য</strong> (যেমন, ভর্তির পরিসংখ্যান), এবং (b) উপাত্ত সংগ্রহ, বিন্যস্তকরণ, বিশ্লেষণ ও ব্যাখ্যার <strong>বিজ্ঞান</strong>।</p>
+<div class="box box-def"><div class="box-label">সংজ্ঞা</div>
+<p><strong>পরিসংখ্যান (Croxton &amp; Cowden):</strong> "সংখ্যাগত উপাত্তের সংগ্রহ, উপস্থাপন, বিশ্লেষণ ও ব্যাখ্যা।"</p></div>
+<div class="box box-def"><div class="box-label">সংজ্ঞা</div>
+<p><strong>পরিসংখ্যান (Garrett, 1973):</strong> পরিসংখ্যানিক পদ্ধতি হলো "পরিমাণগত উপাত্তের সংগ্রহ, শ্রেণিবিন্যাস, বিশ্লেষণ ও ব্যাখ্যায় ব্যবহৃত কৌশলসমূহ", যা শিক্ষা ও মনোবিজ্ঞানে পর্যবেক্ষিত তথ্য থেকে আমাদের "বর্ণনা করতে এবং অনুমান টানতে" সাহায্য করে।</p></div>
+<p><strong>পরিসংখ্যানের প্রকৃতি:</strong> এটি একক ঘটনা নয়, বরং সমষ্টি নিয়ে কাজ করে; সংখ্যায় প্রকাশিত তথ্য নিয়ে কাজ করে; এমন তথ্য নিয়ে কাজ করে যা বহু কারণ দ্বারা প্রভাবিত; যা একটি নির্দিষ্ট উদ্দেশ্যে সুশৃঙ্খলভাবে সংগৃহীত; যুক্তিসংগত নির্ভুলতাসম্পন্ন; এবং তুলনার জন্য পরস্পরের সঙ্গে সম্পর্কিত করে উপস্থাপিত। পরিসংখ্যান একাধারে একটি <strong>বিজ্ঞান</strong> (এর নিজস্ব পদ্ধতি ও নীতি রয়েছে) এবং একটি <strong>কলা</strong> (প্রয়োগে বিচারবুদ্ধির প্রয়োজন হয়)।</p>
+<h2 id="role-of-statistics-in-educational-research">১.২ শিক্ষা গবেষণায় পরিসংখ্যানের ভূমিকা</h2>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image1.png"/></p>
+<p><strong>চিত্র ১.</strong> <em>শিক্ষা গবেষণায় পরিসংখ্যানের কার্যাবলি</em></p>
+<ul>
+<li><p>শিক্ষার্থীর কৃতিত্ব, উপস্থিতি এবং শিক্ষকের বৈশিষ্ট্য <strong>বর্ণনা করা</strong>।</p></li>
+<li><p>অভীক্ষার নির্ভরযোগ্যতা (reliability) ও যথার্থতা (validity) <strong>পরিমাপ করা</strong> (সহসম্বন্ধ, উপাদান বিশ্লেষণ)।</p></li>
+<li><p>শিক্ষাদান পদ্ধতি, বিদ্যালয় বা দলসমূহের মধ্যে <strong>তুলনা করা</strong> (t-test, ANOVA)।</p></li>
+<li><p>সম্পর্ক <strong>অনুসন্ধান করা</strong> (সহসম্বন্ধ) এবং ফলাফলের <strong>পূর্বাভাস দেওয়া</strong> (নির্ভরণ)।</p></li>
+<li><p>নমুনা থেকে সমগ্রক সম্পর্কে <strong>সাধারণীকরণ করা</strong> (অনুমান)।</p></li>
+<li><p>কার্যক্রম ও নীতি <strong>মূল্যায়ন করা</strong>।</p></li>
+</ul>
+<h2 id="contribution-of-educational-statistics-to-improving-education-in-bangladesh">১.৩ বাংলাদেশের শিক্ষার মানোন্নয়নে শিক্ষা পরিসংখ্যানের অবদান</h2>
+<div class="box box-bd"><div class="box-label">বাংলাদেশ প্রেক্ষাপট</div>
+<p>বাংলাদেশে পরিকল্পনা ও জবাবদিহির ভিত্তি হলো পরিসংখ্যান: <strong>বার্ষিক প্রাথমিক বিদ্যালয় শুমারি (Annual Primary School Census)</strong> (DPE) এবং <strong>BANBEIS</strong>-এর পরিসংখ্যান শিক্ষক বণ্টন, বিদ্যালয় নির্মাণ ও বাজেট প্রণয়নে দিকনির্দেশনা দেয়; <strong>জাতীয় শিক্ষার্থী মূল্যায়ন (NSA)</strong> এবং <strong>LASI</strong> শিখনফল পরিমাপ করে; পাবলিক পরীক্ষার পরিসংখ্যান (পাসের হার, GPA-5) শিক্ষার মান নিয়ে আলোচনায় তথ্য জোগায়; খানা জরিপ (HIES, MICS) আয়, জেন্ডার ও অবস্থানভেদে সমতার ঘাটতি তুলে ধরে; এবং SDG 4 সূচকসমূহ জাতীয় অঙ্গীকারের অগ্রগতি অনুসরণ করে। দুর্বলতার মধ্যে রয়েছে উপাত্ত প্রকাশে বিলম্ব, মাধ্যমিক স্তরে শিখনফল-সংক্রান্ত উপাত্তের স্বল্পতা, বিভিন্ন সংস্থার মধ্যে সংজ্ঞার অসামঞ্জস্য এবং বিদ্যালয় পর্যায়ে উপাত্তের সীমিত ব্যবহার।</p></div>
+<div class="box box-verify"><div class="box-label">ব্যবহারের আগে যাচাই করুন</div>
+<p>সূচকগুলোর বর্তমান মান ও প্রকাশের বছর জানতে APSC, BANBEIS ও NSA-এর সর্বশেষ প্রকাশনা দেখে নিন।</p></div>
+<h2 id="basic-terms">১.৪ মৌলিক পদসমূহ</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>পরিভাষা</strong></th>
+<th><strong>অর্থ</strong></th>
+<th><strong>উদাহরণ</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>সমগ্রক</strong></td>
+<td>আগ্রহের সম্পূর্ণ দল</td>
+<td>বাংলাদেশের অষ্টম শ্রেণির সকল শিক্ষার্থী</td>
+</tr>
+<tr class="even">
+<td><strong>পরামিতি</strong></td>
+<td>সমগ্রকের একটি সংখ্যাগত বৈশিষ্ট্য (গ্রিক অক্ষর)</td>
+<td>সমগ্রকের গড় μ, SD σ, সহসম্বন্ধ ρ</td>
+</tr>
+<tr class="odd">
+<td><strong>নমুনা</strong></td>
+<td>সমগ্রকের একটি উপসেট</td>
+<td>২০টি বিদ্যালয়ের অষ্টম শ্রেণির ৬০০ জন শিক্ষার্থী</td>
+</tr>
+<tr class="even">
+<td><strong>নমুনামান</strong></td>
+<td>নমুনার একটি সংখ্যাগত বৈশিষ্ট্য (রোমান অক্ষর)</td>
+<td>নমুনার গড় x̄, SD s, সহসম্বন্ধ r</td>
+</tr>
+<tr class="odd">
+<td><strong>পর্যবেক্ষণ</strong></td>
+<td>একটি একক লিপিবদ্ধ মান</td>
+<td>গণিতে রহিমের প্রাপ্ত নম্বর ৬৮</td>
+</tr>
+<tr class="even">
+<td><strong>চলক</strong></td>
+<td>এমন একটি বৈশিষ্ট্য যা বিভিন্ন একক বা ক্ষেত্রভেদে পরিবর্তিত হয়</td>
+<td>নম্বর, জেন্ডার, বিদ্যালয়ের ধরন</td>
+</tr>
+<tr class="odd">
+<td><strong>ধ্রুবক</strong></td>
+<td>এমন একটি বৈশিষ্ট্য যা গবেষণায় পরিবর্তিত হয় না</td>
+<td>সকল অংশগ্রহণকারী অষ্টম শ্রেণির</td>
+</tr>
+<tr class="even">
+<td><strong>উপাত্ত</strong></td>
+<td>পর্যবেক্ষণসমূহের সমষ্টি</td>
+<td>৬০০ জন শিক্ষার্থীর নম্বরপত্র</td>
+</tr>
+<tr class="odd">
+<td><strong>বিন্যাস</strong></td>
+<td>মানসমূহ ও তাদের গণসংখ্যার ধরন</td>
+<td>নম্বরের গণসংখ্যা নিবেশন (frequency distribution)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ১.</strong> <em>মৌলিক পরিসংখ্যানিক পদসমূহ</em></p>
+<h3 id="types-of-variables">চলকের প্রকারভেদ</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>ভিত্তি</strong></th>
+<th><strong>প্রকারভেদ</strong></th>
+<th><strong>উদাহরণসমূহ</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>প্রকৃতি</strong></td>
+<td>গুণগত (শ্রেণিবাচক) বনাম পরিমাণগত (সংখ্যাবাচক)</td>
+<td>ধর্ম বনাম প্রাপ্ত নম্বর</td>
+</tr>
+<tr class="even">
+<td><strong>মান</strong></td>
+<td>বিচ্ছিন্ন (গণনাযোগ্য) বনাম অবিচ্ছিন্ন (একটি পরিসরের মধ্যে যেকোনো মান)</td>
+<td>ভাইবোনের সংখ্যা বনাম উচ্চতা, সময়</td>
+</tr>
+<tr class="odd">
+<td><strong>গবেষণায় ভূমিকা</strong></td>
+<td>স্বাধীন, নির্ভরশীল, বহিরাগত, নিয়ামক, মধ্যস্থতাকারী</td>
+<td>শিক্ষাদান পদ্ধতি (IV), কৃতিত্ব (DV)</td>
+</tr>
+<tr class="even">
+<td><strong>শ্রেণির সংখ্যা</strong></td>
+<td>দ্বিবিভাজিত, বহুবিভাজিত</td>
+<td>পাস/ফেল; বিদ্যালয়ের ধরন</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ২.</strong> <em>চলকের শ্রেণিবিভাগ</em></p>
+<h3 id="types-of-data">উপাত্তের প্রকারভেদ</h3>
+<p><strong>প্রাথমিক</strong> (সরাসরি সংগৃহীত) বনাম <strong>মাধ্যমিক</strong> (BANBEIS-এর মতো বিদ্যমান উৎস থেকে প্রাপ্ত); <strong>প্রস্থচ্ছেদীয়</strong> বনাম <strong>কালীন সারি</strong> বা <strong>অনুদৈর্ঘ্য</strong>; <strong>শ্রেণিবদ্ধ</strong> বনাম <strong>অশ্রেণিবদ্ধ</strong>।</p>
+<h3 id="scales-of-measurement-of-the-dependent-variable">নির্ভরশীল চলকের পরিমাপের স্কেল</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>স্কেল</strong></th>
+<th><strong>বৈশিষ্ট্য</strong></th>
+<th><strong>প্রযোজ্য পরিসংখ্যান</strong></th>
+<th><strong>উদাহরণ</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>নামসূচক</strong></td>
+<td>পরিচয় (শ্রেণি)</td>
+<td>গণসংখ্যা, প্রচুরক, কাই-বর্গ</td>
+<td>বিভাগ, জেন্ডার</td>
+</tr>
+<tr class="even">
+<td><strong>ক্রমসূচক</strong></td>
+<td>অভিন্নতা + ক্রম</td>
+<td>মধ্যমা, শতাংশিক, ক্রম সহসম্বন্ধ, নন-প্যারামেট্রিক অভীক্ষা</td>
+<td>মেধাক্রম, লিকার্ট প্রশ্ন</td>
+</tr>
+<tr class="odd">
+<td><strong>ব্যবধান</strong></td>
+<td>পরিচয় + ক্রম + সমান ব্যবধান; যদৃচ্ছ শূন্য</td>
+<td>গড়, SD, Pearson r, t, F</td>
+<td>আদর্শ স্কোর, তাপমাত্রা °C</td>
+</tr>
+<tr class="even">
+<td><strong>অনুপাত</strong></td>
+<td>ওপরের সবগুলো + প্রকৃত শূন্য</td>
+<td>অনুপাত ও CV-সহ সকল পরিসংখ্যান</td>
+<td>বয়স, প্রতিক্রিয়া-সময়, সঠিক উত্তরের সংখ্যা</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ৩.</strong> <em>পরিমাপের স্কেল (Stevens, 1946)</em></p>
+<div class="box box-key"><div class="box-label">মূল কথা</div>
+<p><strong>নির্ভরশীল চলকের</strong> স্কেলই মূলত পরিসংখ্যানিক অভীক্ষা নির্বাচন নির্ধারণ করে: পরিমিততাসহ ব্যবধান/অনুপাত স্কেলের DV → প্যারামেট্রিক; ক্রমসূচক বা অপরিমিত → নন-প্যারামেট্রিক; নামসূচক → কাই-বর্গ ও সংশ্লিষ্ট অভীক্ষা।</p></div>
+<h3 id="distributions-in-statistics">পরিসংখ্যানে বিন্যাস</h3>
+<p>একটি <strong>বিন্যাস</strong> (distribution) মানগুলো কীভাবে ছড়িয়ে আছে তা বর্ণনা করে। প্রধান বিন্যাসসমূহ: পর্যবেক্ষিত উপাত্তের <strong>গণসংখ্যা</strong> নিবেশন; তাত্ত্বিক <strong>সম্ভাবনা বিন্যাস</strong> (পরিমিত, দ্বিপদী, t, F, কাই-বর্গ); এবং নমুনামানের <strong>নমুনায়ন বিন্যাস</strong> (ইউনিট ৫)।</p>
+<h2 id="classification-of-statistics">১.৫ পরিসংখ্যানের শ্রেণিবিভাগ</h2>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image2.png"/></p>
+<p><strong>চিত্র ২.</strong> <em>পরিসংখ্যানের শ্রেণিবিভাগ</em></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>বর্ণনামূলক পরিসংখ্যান</strong></th>
+<th><strong>অনুমানমূলক পরিসংখ্যান</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>হাতে থাকা উপাত্তের সংক্ষিপ্তসার প্রকাশ করে</strong></td>
+<td>সমগ্রক সম্পর্কে সিদ্ধান্তে উপনীত হয়</td>
+</tr>
+<tr class="even">
+<td><strong>গণসংখ্যা, শতকরা হার, গড়, SD, লেখচিত্র</strong></td>
+<td>প্রাক্কলন, t, F, কাই-বর্গ, নির্ভরণের তাৎপর্য</td>
+</tr>
+<tr class="odd">
+<td><strong>কোনো সম্ভাবনাভিত্তিক বিবৃতি থাকে না</strong></td>
+<td>আস্থা বা তাৎপর্য প্রকাশে সম্ভাবনা ব্যবহার করে</td>
+</tr>
+<tr class="even">
+<td><strong>উদাহরণ: "আমাদের নমুনার গড় নম্বর ছিল 62.4"</strong></td>
+<td>উদাহরণ: "সমগ্রকের গড় সম্ভবত 60.1 থেকে 64.7-এর মধ্যে (95% CI)"</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ৪.</strong> <em>বর্ণনামূলক বনাম অনুমানমূলক পরিসংখ্যান</em></p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>প্রকার</strong></th>
+<th><strong>উদাহরণস্বরূপ কৌশল</strong></th>
+<th><strong>প্রশ্নের উদাহরণ</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>একচলক (univariate)</strong></td>
+<td>গড়, SD, গণসংখ্যা সারণি</td>
+<td>গড় উপস্থিতির হার কত?</td>
+</tr>
+<tr class="even">
+<td><strong>দ্বিচলক (bivariate)</strong></td>
+<td>সহসম্বন্ধ, t-test, কাই-বর্গ, সরল নির্ভরণ</td>
+<td>উপস্থিতি কি কৃতিত্বের সঙ্গে সম্পর্কিত?</td>
+</tr>
+<tr class="odd">
+<td><strong>বহুচলক (multivariate)</strong></td>
+<td>বহুগুণ নির্ভরণ, ফ্যাক্টোরিয়াল ANOVA, MANOVA, উপাদান বিশ্লেষণ</td>
+<td>SES, উপস্থিতি ও প্রাইভেট টিউশন একসঙ্গে বিবেচনা করলে কোন বিষয়গুলো কৃতিত্বের পূর্বাভাস দেয়?</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ৫.</strong> <em>একচলক, দ্বিচলক ও বহুচলক বিশ্লেষণ</em></p>
+<div class="box box-exam"><div class="box-label">পরীক্ষার প্রস্তুতি</div>
+<p>সম্ভাব্য প্রশ্ন: "পরিসংখ্যানের সংজ্ঞা দিন। শিক্ষা গবেষণায় এর ভূমিকা আলোচনা করুন।" "পরামিতি ও নমুনামান; সমগ্রক ও নমুনার মধ্যে পার্থক্য করুন।" "উদাহরণসহ পরিমাপের স্কেলগুলো ব্যাখ্যা করুন।" "বর্ণনামূলক ও অনুমানমূলক পরিসংখ্যানের মধ্যে পার্থক্য করুন।"</p></div>
+<h1 id="unit-2-recapitulation-data-organization-summarization-and-presentation">ইউনিট ২: পুনরালোচনা: উপাত্ত বিন্যস্তকরণ, সংক্ষিপ্তকরণ ও উপস্থাপন</h1><div aria-label="ইউনিট ২: পুনরালোচনা: উপাত্ত বিন্যস্তকরণ, সংক্ষিপ্তকরণ ও উপস্থাপন-এর জন্য সহায়ক উপকরণ" class="unit-tools" role="group"><button aria-label="ইউনিট ২: পুনরালোচনা: উপাত্ত বিন্যস্তকরণ, সংক্ষিপ্তকরণ ও উপস্থাপন শুনুন" class="tts-btn" data-target="unit-2-recapitulation-data-organization-summarization-and-presentation" data-tts="unit" type="button"><span aria-hidden="true">▶</span> এই অধ্যায় শুনুন</button><button aria-label="ইউনিট ২: পুনরালোচনা: উপাত্ত বিন্যস্তকরণ, সংক্ষিপ্তকরণ ও উপস্থাপন-এর সারসংক্ষেপ শুনুন" class="tts-btn" data-target="sum-unit-2-recapitulation-data-organization-summarization-and-presentation" data-tts="summary" type="button"><span aria-hidden="true">▶</span> সারসংক্ষেপ শুনুন</button><button class="done-btn" data-unit="unit-2-recapitulation-data-organization-summarization-and-presentation" type="button">পড়া শেষ হিসেবে চিহ্নিত করুন</button></div><details class="unit-summary" id="sum-unit-2-recapitulation-data-organization-summarization-and-presentation"><summary>অধ্যায়ের সারসংক্ষেপ</summary><div class="sum-body"><p>উদ্দেশ্য: কাঁচা উপাত্ত বিন্যস্ত করা; বিন্যাসের আকৃতি, কেন্দ্র ও বিস্তার প্রকাশ করা; লেখচিত্র ও গণনার ভিত্তি তৈরি করা; বিভিন্ন দলের মধ্যে তুলনার সুযোগ দেওয়া।</p><p><strong>এই অধ্যায়ে আলোচিত বিষয়:</strong> মৌলিক পদসমূহ; গণসংখ্যা নিবেশন; স্কোরের লৈখিক উপস্থাপন; বিন্যাসের বৈশিষ্ট্য নির্ধারণে লেখচিত্রের ব্যবহার।</p><p><strong>মূল পরিভাষা:</strong></p><ul><li>গণসংখ্যা নিবেশন (frequency distribution): এমন একটি সারণি যা প্রতিটি স্কোর বা স্কোরের শ্রেণি কতবার ঘটেছে (গণসংখ্যা, f) তা দেখায়।</li></ul></div></details><details class="curriculum" open=""><summary><span class="cur-label">শিক্ষাক্রমে যা বলা হয়েছে</span><span class="cur-unit">ইউনিট ২: পুনরালোচনা: উপাত্ত বিন্যস্তকরণ, সংক্ষিপ্তকরণ ও উপস্থাপন · ৫ সংযোগ ঘণ্টা</span></summary><div class="cur-h">শিখনফল</div><p class="cur-lead">এই ইউনিট শেষে শিক্ষার্থীরা যা পারবে</p><ol type="a"><li>বিভিন্ন ধরনের উপাত্তগুচ্ছের গণসংখ্যা নিবেশন তৈরি করতে পারবেন</li><li>উপাত্ত লেখচিত্রের মাধ্যমে উপস্থাপন করতে পারবেন</li></ol><div class="cur-h">বিষয়বস্তু</div><ul><li>মৌলিক পদসমূহ: কাঁচা স্কোর/উপাত্ত, বিন্যস্ত উপাত্ত, উপাত্ত সংক্ষিপ্তকরণ, পরিমাপসমূহের বিন্যাস</li><li>উপাত্ত বিন্যস্তকরণ ও সংক্ষিপ্তকরণ: স্কোরের গণসংখ্যা নিবেশন (সারণি); অর্থ, উদ্দেশ্য, গঠন, বৈশিষ্ট্য ও ব্যবহার (গণসংখ্যা, শতকরা হার)</li><li>স্কোরের লৈখিক উপস্থাপন: বহুভুজ, আয়তলেখ ও রেখা</li><li>গণসংখ্যা, শতকরা হার ও অনুপাতের লেখচিত্র</li><li>বিন্যাসের বৈশিষ্ট্য নির্ধারণে লেখচিত্রের ব্যবহার</li></ul></details>
+<h2 id="basic-terms-1">২.১ মৌলিক পদসমূহ</h2>
+<ul>
+<li><p><strong>কাঁচা উপাত্ত / কাঁচা স্কোর (raw data / raw scores):</strong> মূলত যে আকারে সংগ্রহ করা হয়েছে সেই আকারের অবিন্যস্ত উপাত্ত।</p></li>
+<li><p><strong>বিন্যস্ত উপাত্ত:</strong> ক্রমানুসারে সাজানো (বিন্যাস-সারি) বা শ্রেণিতে বিভক্ত উপাত্ত।</p></li>
+<li><p><strong>উপাত্ত সংক্ষিপ্তকরণ:</strong> উপাত্তকে কয়েকটি অর্থপূর্ণ সংখ্যা বা সারণিতে সংক্ষিপ্ত করা।</p></li>
+<li><p><strong>পরিমাপসমূহের বিন্যাস:</strong> সমগ্র পরিসর জুড়ে স্কোরগুলোর ধরন।</p></li>
+</ul>
+<h2 id="frequency-distribution">২.২ গণসংখ্যা নিবেশন</h2>
+<div class="box box-def"><div class="box-label">সংজ্ঞা</div>
+<p><strong>গণসংখ্যা নিবেশন:</strong> এমন একটি সারণি যা প্রতিটি স্কোর বা স্কোরের শ্রেণি কতবার ঘটেছে (গণসংখ্যা, f) তা দেখায়। এতে আপেক্ষিক গণসংখ্যা (অনুপাত বা শতকরা হার) এবং ক্রমযোজিত গণসংখ্যা (cumulative frequency)-ও দেখানো যেতে পারে।</p></div>
+<p><strong>উদ্দেশ্য:</strong> কাঁচা উপাত্ত বিন্যস্ত করা; বিন্যাসের আকৃতি, কেন্দ্র ও বিস্তার প্রকাশ করা; লেখচিত্র ও গণনার ভিত্তি তৈরি করা; বিভিন্ন দলের মধ্যে তুলনার সুযোগ দেওয়া।</p>
+<h3 id="steps-in-constructing-a-grouped-frequency-distribution">শ্রেণিবদ্ধ গণসংখ্যা নিবেশন তৈরির ধাপসমূহ</h3>
+<blockquote class="mcq-options">
+<p><strong>১.</strong> <strong>পরিসর</strong> (range) নির্ণয় করুন = সর্বোচ্চ স্কোর − সর্বনিম্ন স্কোর।</p>
+<p><strong>২.</strong> শ্রেণির সংখ্যা নির্ধারণ করুন (সাধারণত ৫ থেকে ২০টি; Sturges-এর সূত্র k ≈ 1 + 3.322 log₁₀N)।</p>
+<p><strong>৩.</strong> <strong>শ্রেণিব্যবধান</strong> (class interval) (i) নির্ধারণ করুন ≈ পরিসর ÷ শ্রেণির সংখ্যা; একটি সুবিধাজনক আকার বেছে নিন (2, 3, 5, 10)।</p>
+<p><strong>৪.</strong> সর্বনিম্ন স্কোরের সমান বা তার নিচের i-এর একটি গুণিতক থেকে শুরু করে শ্রেণিসীমা লিখুন।</p>
+<p><strong>৫.</strong> স্কোরগুলোর ট্যালি চিহ্ন দিন এবং গণসংখ্যা গণনা করুন।</p>
+<p><strong>৬.</strong> প্রয়োজন অনুযায়ী মধ্যবিন্দু (x), ক্রমযোজিত গণসংখ্যা (cf) ও শতকরা হারের কলাম যোগ করুন।</p>
+</blockquote>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>৫০ জন M.Ed শিক্ষার্থীর প্রাপ্ত নম্বর i = 10 ধরে শ্রেণিবদ্ধ করা হয়েছে:</p></div>
+<div class="table-wrap"><table style="width:100%;">
+<thead>
+<tr class="header">
+<th><strong>শ্রেণি</strong></th>
+<th><strong>প্রকৃত সীমা</strong></th>
+<th><strong>মধ্যবিন্দু (x)</strong></th>
+<th><strong>f</strong></th>
+<th><strong>cf</strong></th>
+<th><strong>%</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>30-39</strong></td>
+<td>29.5-39.5</td>
+<td>34.5</td>
+<td>2</td>
+<td>2</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td><strong>40-49</strong></td>
+<td>39.5-49.5</td>
+<td>44.5</td>
+<td>5</td>
+<td>7</td>
+<td>10</td>
+</tr>
+<tr class="odd">
+<td><strong>50-59</strong></td>
+<td>49.5-59.5</td>
+<td>54.5</td>
+<td>9</td>
+<td>16</td>
+<td>18</td>
+</tr>
+<tr class="even">
+<td><strong>60-69</strong></td>
+<td>59.5-69.5</td>
+<td>64.5</td>
+<td>14</td>
+<td>30</td>
+<td>28</td>
+</tr>
+<tr class="odd">
+<td><strong>70-79</strong></td>
+<td>69.5-79.5</td>
+<td>74.5</td>
+<td>10</td>
+<td>40</td>
+<td>20</td>
+</tr>
+<tr class="even">
+<td><strong>80-89</strong></td>
+<td>79.5-89.5</td>
+<td>84.5</td>
+<td>6</td>
+<td>46</td>
+<td>12</td>
+</tr>
+<tr class="odd">
+<td><strong>90-99</strong></td>
+<td>89.5-99.5</td>
+<td>94.5</td>
+<td>4</td>
+<td>50</td>
+<td>8</td>
+</tr>
+<tr class="even">
+<td><strong>মোট</strong></td>
+<td></td>
+<td></td>
+<td>50</td>
+<td></td>
+<td>100</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ৬.</strong> <em>৫০ জন শিক্ষার্থীর প্রাপ্ত নম্বরের শ্রেণিবদ্ধ গণসংখ্যা নিবেশন</em></p>
+<p>একটি ভালো গণসংখ্যা নিবেশনের <strong>বৈশিষ্ট্য</strong>: শ্রেণিগুলো পারস্পরিকভাবে বর্জনশীল ও সামগ্রিক, সমান প্রস্থের, সংখ্যায় খুব বেশিও নয় আবার খুব কমও নয়, এবং স্পষ্টভাবে চিহ্নিত।</p>
+<h2 id="graphical-representation-of-scores">২.৩ স্কোরের লৈখিক উপস্থাপন</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>লেখচিত্র</strong></th>
+<th><strong>প্রণয়ন</strong></th>
+<th><strong>সবচেয়ে উপযোগী</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>আয়তলেখ (histogram)</strong></td>
+<td>যথার্থ শ্রেণিসীমার ওপর সংলগ্ন দণ্ড; উচ্চতা = গণসংখ্যা</td>
+<td>অবিচ্ছিন্ন শ্রেণিবদ্ধ উপাত্ত; বিন্যাসের আকৃতি</td>
+</tr>
+<tr class="even">
+<td><strong>গণসংখ্যা বহুভুজ (frequency polygon)</strong></td>
+<td>মধ্যবিন্দুতে স্থাপিত বিন্দুগুলো রেখা দিয়ে যুক্ত, উভয় প্রান্তে বন্ধ</td>
+<td>দুই বা ততোধিক বিন্যাসের তুলনা</td>
+</tr>
+<tr class="odd">
+<td><strong>গণসংখ্যা রেখা (মসৃণকৃত)</strong></td>
+<td>মসৃণকৃত বহুভুজ</td>
+<td>সাধারণ আকৃতি প্রদর্শন</td>
+</tr>
+<tr class="even">
+<td><strong>অজিভ রেখা (ক্রমযোজিত গণসংখ্যা রেখা)</strong></td>
+<td>ঊর্ধ্ব যথার্থ সীমায় ক্রমযোজিত গণসংখ্যা স্থাপন</td>
+<td>লেখচিত্রের সাহায্যে মধ্যমা, চতুর্থক ও শতাংশিক নির্ণয়</td>
+</tr>
+<tr class="odd">
+<td><strong>স্তম্ভলেখ</strong></td>
+<td>শ্রেণিগুলোর জন্য পৃথক দণ্ড</td>
+<td>নামসূচক/ক্রমসূচক উপাত্ত (যেমন, বিভাগভিত্তিক ভর্তি)</td>
+</tr>
+<tr class="even">
+<td><strong>পাই চিত্র (pie chart)</strong></td>
+<td>শতকরা হারের সমানুপাতিক বৃত্তকলা</td>
+<td>সমগ্রের অংশসমূহ (যেমন, বাজেটের অংশ)</td>
+</tr>
+<tr class="odd">
+<td><strong>রেখাচিত্র (line graph)</strong></td>
+<td>সময়ের সঙ্গে বিন্দুগুলো যুক্ত</td>
+<td>প্রবণতা (যেমন, বিভিন্ন বছরে SSC পাসের হার)</td>
+</tr>
+<tr class="even">
+<td><strong>বক্স প্লট</strong></td>
+<td>মধ্যমা, চতুর্থক, হুইস্কার, বহিঃস্থ মান</td>
+<td>বিন্যাসের তুলনা, বহিঃস্থ মান শনাক্তকরণ</td>
+</tr>
+<tr class="odd">
+<td><strong>বিক্ষেপচিত্র</strong></td>
+<td>জোড়া মানের জন্য বিন্দু</td>
+<td>দুটি চলকের মধ্যে সম্পর্ক</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ৭.</strong> <em>প্রচলিত লেখচিত্র ও তাদের ব্যবহার</em></p>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image3.png"/></p>
+<p><strong>চিত্র ৩.</strong> <em>৫০ জন শিক্ষার্থীর প্রাপ্ত নম্বরের আয়তলেখ ও গণসংখ্যা বহুভুজ</em></p>
+<h3 id="graphs-for-frequencies-percentages-and-proportions">গণসংখ্যা, শতকরা হার ও অনুপাতের লেখচিত্র</h3>
+<p>গণসংখ্যা, শতকরা হার ও অনুপাত সবই লেখচিত্রে দেখানো যায়; শতকরা হার ও অনুপাত ভিন্ন ভিন্ন আকারের দলের মধ্যে তুলনার সুযোগ দেয় (যেমন, দলের আকার ভিন্ন হলে ছেলে ও মেয়েদের পাসের হারের তুলনা)।</p>
+<h2 id="using-graphs-to-determine-the-characteristics-of-a-distribution">২.৪ বিন্যাসের বৈশিষ্ট্য নির্ধারণে লেখচিত্রের ব্যবহার</h2>
+<p>লেখচিত্র চারটি বৈশিষ্ট্য প্রকাশ করে: <strong>কেন্দ্রীয় প্রবণতা</strong> (স্কোরগুলো কোথায় পুঞ্জীভূত), <strong>বিচলনশীলতা</strong> (বিস্তার), <strong>বঙ্কিমতা</strong> (প্রতিসাম্য) ও <strong>সূচালতা</strong> (শীর্ষের তীক্ষ্ণতা); এর পাশাপাশি <strong>শীর্ষসংখ্যা</strong> (একশীর্ষ, দ্বিশীর্ষ) ও <strong>বহিঃস্থ মান</strong>ও প্রকাশ করে।</p>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image4.png"/></p>
+<p><strong>চিত্র ৪.</strong> <em>প্রতিসম ও বঙ্কিম বিন্যাস</em></p>
+<div class="box box-tip"><div class="box-label">পড়ার কৌশল</div><p>কোনো পরিসংখ্যান গণনার আগে দুটি বিদ্যালয়ের SSC ফলাফল একই অক্ষে গণসংখ্যা বহুভুজ হিসেবে আঁকুন এবং কেন্দ্র, বিস্তার ও আকৃতির পার্থক্য বর্ণনা করুন। "সর্বদা আগে আপনার উপাত্তের লেখচিত্র আঁকুন" (Tukey-এর অনুসন্ধানমূলক উপাত্ত বিশ্লেষণ)।</p></div>
+<div class="box box-exam"><div class="box-label">পরীক্ষার প্রস্তুতি</div>
+<p>সম্ভাব্য প্রশ্ন: "কাঁচা স্কোর থেকে একটি গণসংখ্যা নিবেশন তৈরি করুন এবং একটি আয়তলেখ ও গণসংখ্যা বহুভুজ আঁকুন।" "অজিভের ব্যবহারগুলো কী কী?" "বিন্যাসের বৈশিষ্ট্য নির্ধারণে লেখচিত্র কীভাবে সাহায্য করে?"</p></div>
+<h1 id="unit-3-recapitulation-univariate-measures-central-tendency-and-variability">ইউনিট ৩: পুনরালোচনা: একচলক পরিমাপ: কেন্দ্রীয় প্রবণতা ও বিচলনশীলতা</h1><div aria-label="ইউনিট ৩: পুনরালোচনা: একচলক পরিমাপ: কেন্দ্রীয় প্রবণতা ও বিচলনশীলতা-এর জন্য সহায়ক উপকরণ" class="unit-tools" role="group"><button aria-label="ইউনিট ৩: পুনরালোচনা: একচলক পরিমাপ: কেন্দ্রীয় প্রবণতা ও বিচলনশীলতা শুনুন" class="tts-btn" data-target="unit-3-recapitulation-univariate-measures-central-tendency-and-variability" data-tts="unit" type="button"><span aria-hidden="true">▶</span> এই অধ্যায় শুনুন</button><button aria-label="ইউনিট ৩: পুনরালোচনা: একচলক পরিমাপ: কেন্দ্রীয় প্রবণতা ও বিচলনশীলতা-এর সারসংক্ষেপ শুনুন" class="tts-btn" data-target="sum-unit-3-recapitulation-univariate-measures-central-tendency-and-variability" data-tts="summary" type="button"><span aria-hidden="true">▶</span> সারসংক্ষেপ শুনুন</button><button class="done-btn" data-unit="unit-3-recapitulation-univariate-measures-central-tendency-and-variability" type="button">পড়া শেষ হিসেবে চিহ্নিত করুন</button></div><details class="unit-summary" id="sum-unit-3-recapitulation-univariate-measures-central-tendency-and-variability"><summary>অধ্যায়ের সারসংক্ষেপ</summary><div class="sum-body"><p>কেন্দ্রীয় প্রবণতা (central tendency) হলো একটি একক মান যা একটি বিন্যাসের কেন্দ্র বা প্রতিনিধিত্বমূলক মানকে নির্দেশ করে। এটি উপাত্তের সংক্ষিপ্তসার প্রকাশ করে, বিভিন্ন দলের মধ্যে তুলনার সুযোগ দেয় এবং পরবর্তী বিশ্লেষণের ভিত্তি তৈরি করে।</p><p><strong>এই অধ্যায়ে আলোচিত বিষয়:</strong> কেন্দ্রীয় প্রবণতা: অর্থ, ব্যবহার ও গুরুত্ব; কেন্দ্রীয় প্রবণতার পরিমাপ; বিচলনশীলতা: অর্থ, ব্যবহার ও গুরুত্ব; বিস্তারের পরিমাপ; আদর্শ স্কোর।</p><p><strong>মনে রাখার মূল বিষয়:</strong></p><ul><li>একটি পরিমিত বিন্যাসে প্রায় 68.26% স্কোর গড় থেকে ±1 SD-এর মধ্যে, 95.44% স্কোর ±2 SD-এর মধ্যে এবং 99.74% স্কোর ±3 SD-এর মধ্যে থাকে।</li></ul></div></details><details class="curriculum" open=""><summary><span class="cur-label">শিক্ষাক্রমে যা বলা হয়েছে</span><span class="cur-unit">ইউনিট ৩: পুনরালোচনা: একচলক পরিমাপ: কেন্দ্রীয় প্রবণতা ও বিচলনশীলতা · ৫ সংযোগ ঘণ্টা</span></summary><div class="cur-h">শিখনফল</div><p class="cur-lead">এই ইউনিট শেষে শিক্ষার্থীরা যা পারবে</p><ol type="a"><li>প্রদত্ত উপাত্তের কেন্দ্রীয় প্রবণতা পরিমাপ করতে পারবেন</li><li>প্রদত্ত উপাত্তের বিস্তার পরিমাপ করতে পারবেন</li><li>গবেষণায় কেন্দ্রীয় প্রবণতা ও বিস্তার ব্যবহার করতে পারবেন</li></ol><div class="cur-h">বিষয়বস্তু</div><ul><li>কেন্দ্রীয় প্রবণতা: অর্থ, ব্যবহার ও গুরুত্ব</li><li>কেন্দ্রীয় প্রবণতার পরিমাপ: গাণিতিক গড়, মধ্যমা ও প্রচুরক</li><li>স্কোরের বিচলনশীলতা / বিস্তার: অর্থ, ব্যবহার ও গুরুত্ব</li><li>বিস্তারের পরিমাপ: পরিসর, চতুর্থক, অর্ধ-আন্তঃচতুর্থক পরিসর, গড় ব্যবধান, আদর্শ বিচ্যুতি, আদর্শ স্কোর</li></ul></details>
+<h2 id="central-tendency-meaning-use-and-importance">৩.১ কেন্দ্রীয় প্রবণতা: অর্থ, ব্যবহার ও গুরুত্ব</h2>
+<p><strong>কেন্দ্রীয় প্রবণতা</strong> (central tendency) হলো একটি একক মান যা একটি বিন্যাসের কেন্দ্র বা প্রতিনিধিত্বমূলক মানকে নির্দেশ করে। এটি উপাত্তের সংক্ষিপ্তসার প্রকাশ করে, বিভিন্ন দলের মধ্যে তুলনার সুযোগ দেয় এবং পরবর্তী বিশ্লেষণের ভিত্তি তৈরি করে।</p>
+<h2 id="measures-of-central-tendency">৩.২ কেন্দ্রীয় প্রবণতার পরিমাপ</h2>
+<div class="box box-note"><p>অশ্রেণিবদ্ধ উপাত্তের গড় x̄ = Σx / N</p>
+<p>শ্রেণিবদ্ধ উপাত্তের গড় x̄ = Σfx / N, অথবা কল্পিত গড় পদ্ধতিতে: x̄ = A + (Σfd / N) × i</p>
+<p>শ্রেণিবদ্ধ উপাত্তের মধ্যমা Md = L + [(N/2 − cf) / f] × i</p>
+<p>শ্রেণিবদ্ধ উপাত্তের প্রচুরক Mo = L + [(f₁ − f₀) / (2f₁ − f₀ − f₂)] × i</p>
+<p>অভিজ্ঞতাভিত্তিক সম্পর্ক (মাঝারি বঙ্কিম বিন্যাসে): Mode ≈ 3 Median − 2 Mean</p></div>
+<p>যেখানে L = মধ্যমা (বা প্রচুরক) শ্রেণির যথার্থ নিম্নসীমা, cf = ঐ শ্রেণির নিচের ক্রমযোজিত গণসংখ্যা, f = ঐ শ্রেণির গণসংখ্যা, f₁ = প্রচুরক শ্রেণির গণসংখ্যা, f₀ ও f₂ = পূর্ববর্তী ও পরবর্তী শ্রেণির গণসংখ্যা, এবং i = শ্রেণিব্যবধান।</p>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>ইউনিট ২-এর সারণির জন্য (N = 50): <strong>গড়:</strong> Σfx = 3,315, সুতরাং x̄ = 3315 ÷ 50 = <strong>66.30</strong>। কল্পিত গড় A = 64.5 এবং d = (x − A)/i ব্যবহার করে: Σfd = 9, সুতরাং x̄ = 64.5 + (9/50) × 10 = <strong>66.30</strong>। <strong>মধ্যমা:</strong> N/2 = 25; মধ্যমা শ্রেণি 60-69 (নিচের cf = 16, f = 14, L = 59.5): Md = 59.5 + [(25 − 16)/14] × 10 = <strong>65.93</strong>। <strong>প্রচুরক:</strong> প্রচুরক শ্রেণি 60-69 (f₁ = 14, f₀ = 9, f₂ = 10): Mo = 59.5 + [(14 − 9)/(28 − 9 − 10)] × 10 = 59.5 + 5.56 = <strong>65.06</strong>।</p></div>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>পরিমাপ</strong></th>
+<th><strong>শক্তিশালী দিক</strong></th>
+<th><strong>সীমাবদ্ধতা</strong></th>
+<th><strong>কখন ব্যবহার করবেন</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>গড়</strong></td>
+<td>সকল স্কোর ব্যবহার করে; বীজগাণিতিকভাবে প্রয়োগযোগ্য; বিভিন্ন নমুনায় স্থিতিশীল</td>
+<td>চরম স্কোর দ্বারা প্রভাবিত হয়</td>
+<td>ব্যবধান/অনুপাত স্কেলের উপাত্ত, প্রতিসম বিন্যাস</td>
+</tr>
+<tr class="even">
+<td><strong>মধ্যমা</strong></td>
+<td>চরম মান দ্বারা প্রভাবিত হয় না; উন্মুক্ত প্রান্তের শ্রেণিতেও ব্যবহারযোগ্য</td>
+<td>প্রকৃত মানগুলো উপেক্ষা করে</td>
+<td>বঙ্কিম উপাত্ত (আয়), ক্রমসূচক উপাত্ত</td>
+</tr>
+<tr class="odd">
+<td><strong>মাধ্যম</strong></td>
+<td>সহজ; নামসূচক উপাত্তেও ব্যবহারযোগ্য</td>
+<td>অস্তিত্ব না-ও থাকতে পারে বা একাধিক হতে পারে; অস্থিতিশীল</td>
+<td>নামসূচক উপাত্ত; সর্বাধিক প্রচলিত শ্রেণি</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ৮.</strong> <em>গড়, মধ্যমা ও প্রচুরকের তুলনা</em></p>
+<h2 id="variability-meaning-use-and-importance">৩.৩ বিচলনশীলতা: অর্থ, ব্যবহার ও গুরুত্ব</h2>
+<p><strong>বিচলনশীলতা (variability) বা বিস্তার (dispersion)</strong> হলো স্কোরগুলো পরস্পর থেকে এবং কেন্দ্র থেকে কতটা ভিন্ন তার মাত্রা। দুটি শ্রেণির গড় একই (৬০) হতে পারে, কিন্তু বিস্তার সম্পূর্ণ ভিন্ন হতে পারে; সমজাতীয় শ্রেণির জন্য শিক্ষকের কৌশল অসমজাতীয় শ্রেণির কৌশল থেকে ভিন্ন হয়। বিচলনশীলতা নির্ভরযোগ্যতা, সহসম্বন্ধ ও অনুমানমূলক পরিসংখ্যানেরও ভিত্তি।</p>
+<h2 id="measures-of-dispersion">৩.৪ বিস্তারের পরিমাপ</h2>
+<div class="box box-note"><p>পরিসর = H − L</p>
+<p>চতুর্থক বিচ্যুতি (অর্ধ-আন্তঃচতুর্থক পরিসর) Q = (Q₃ − Q₁) / 2, যেখানে Q₁ = L + [(N/4 − cf)/f] × i এবং Q₃ = L + [(3N/4 − cf)/f] × i</p>
+<p>গড় ব্যবধান MD = Σ|x − x̄| / N</p>
+<p>আদর্শ বিচ্যুতি (শ্রেণিবদ্ধ, কল্পিত গড় পদ্ধতি) σ = i × √[Σfd²/N − (Σfd/N)²]</p>
+<p>বিচ্যুতি সহগ CV = (σ / x̄) × 100</p></div>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>একই উপাত্তের জন্য: <strong>Q₁:</strong> N/4 = 12.5; শ্রেণি 50-59 (L = 49.5, cf = 7, f = 9): Q₁ = 49.5 + (5.5/9) × 10 = 55.61। <strong>Q₃:</strong> 3N/4 = 37.5; শ্রেণি 70-79 (L = 69.5, cf = 30, f = 10): Q₃ = 69.5 + 7.5 = 77.00। Q = (77.00 − 55.61)/2 = <strong>10.69</strong>। <strong>SD:</strong> Σfd = 9, Σfd² = 117: σ = 10 × √(117/50 − 0.0324) = 10 × √2.3076 = <strong>15.19</strong>। CV = 15.19/66.3 × 100 = <strong>22.9%</strong>।</p></div>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>পরিমাপ</strong></th>
+<th><strong>সুবিধা</strong></th>
+<th><strong>অসুবিধা</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>পরিসর</strong></td>
+<td>সরল, দ্রুত</td>
+<td>দুটি চরম মানের ওপর নির্ভরশীল; অস্থিতিশীল</td>
+</tr>
+<tr class="even">
+<td><strong>চতুর্থক বিচ্যুতি</strong></td>
+<td>চরম মান দ্বারা প্রভাবিত হয় না; উন্মুক্ত প্রান্তের উপাত্তের জন্য উপযোগী</td>
+<td>৫০% উপাত্ত উপেক্ষা করে</td>
+</tr>
+<tr class="odd">
+<td><strong>গড় ব্যবধান</strong></td>
+<td>সকল স্কোর ব্যবহার করে</td>
+<td>চিহ্ন উপেক্ষা করে; অনুমানে কম ব্যবহৃত</td>
+</tr>
+<tr class="even">
+<td><strong>আদর্শ বিচ্যুতি</strong></td>
+<td>সকল স্কোর ব্যবহার করে; গাণিতিকভাবে সুদৃঢ়; অনুমানের ভিত্তি</td>
+<td>চরম মান দ্বারা প্রভাবিত হয়; হাতে গণনা করা তুলনামূলক কঠিন</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ৯.</strong> <em>বিস্তারের পরিমাপসমূহের তুলনা</em></p>
+<h2 id="standard-scores">৩.৫ আদর্শ স্কোর</h2>
+<p>ভিন্ন ভিন্ন অভীক্ষার কাঁচা স্কোর সরাসরি তুলনা করা যায় না। <strong>আদর্শ স্কোর</strong> (standard scores) SD-এককে গড়ের সাপেক্ষে একটি স্কোরের অবস্থান প্রকাশ করে।</p>
+<div class="box box-note"><p>z = (X − x̄) / s</p>
+<p>T = 50 + 10z</p>
+<p>স্টানাইন ≈ 5 + 2z (পূর্ণসংখ্যায় আসন্নীকৃত, পরিসর 1 থেকে 9)</p>
+<p>বিচ্যুতি IQ = 100 + 15z</p></div>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>রিনা বাংলায় 75 পেয়েছে (শ্রেণির গড় 60, SD 10) এবং গণিতে 80 পেয়েছে (গড় 70, SD 20)। z(বাংলা) = (75 − 60)/10 = <strong>1.5</strong>; z(গণিত) = (80 − 70)/20 = <strong>0.5</strong>। কাঁচা স্কোর কম হওয়া সত্ত্বেও শ্রেণির সাপেক্ষে রিনা বাংলায় অধিকতর ভালো করেছে। T-স্কোর: 65 ও 55।</p></div>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image5.png"/></p>
+<p><strong>চিত্র ৫.</strong> <em>আদর্শ বিচ্যুতির ক্ষেত্রসহ পরিমিত রেখা</em></p>
+<div class="box box-key"><div class="box-label">মূল কথা</div>
+<p>একটি পরিমিত বিন্যাসে প্রায় <strong>68.26%</strong> স্কোর গড় থেকে ±1 SD-এর মধ্যে, <strong>95.44%</strong> স্কোর ±2 SD-এর মধ্যে এবং <strong>99.74%</strong> স্কোর ±3 SD-এর মধ্যে থাকে।</p></div>
+<div class="box box-exam"><div class="box-label">পরীক্ষার প্রস্তুতি</div>
+<p>সম্ভাব্য প্রশ্ন: "একটি শ্রেণিবদ্ধ বিন্যাস থেকে গড়, মধ্যমা ও প্রচুরক নির্ণয় করুন।" "চতুর্থক বিচ্যুতি ও আদর্শ বিচ্যুতি গণনা করুন।" "কেন্দ্রীয় প্রবণতা ও বিচলনশীলতার পরিমাপসমূহের তুলনা করুন।" "আদর্শ স্কোর কী? কাঁচা স্কোরকে z ও T-স্কোরে রূপান্তর করে ব্যাখ্যা করুন।"</p></div>
+<h1 id="unit-4-bivariate-measures-study-of-relationship">ইউনিট ৪: দ্বিচলক পরিমাপ: সম্পর্ক অনুধ্যান</h1><div aria-label="ইউনিট ৪: দ্বিচলক পরিমাপ: সম্পর্ক অনুধ্যান-এর জন্য সহায়ক উপকরণ" class="unit-tools" role="group"><button aria-label="ইউনিট ৪: দ্বিচলক পরিমাপ: সম্পর্ক অনুধ্যান শুনুন" class="tts-btn" data-target="unit-4-bivariate-measures-study-of-relationship" data-tts="unit" type="button"><span aria-hidden="true">▶</span> এই অধ্যায় শুনুন</button><button aria-label="ইউনিট ৪: দ্বিচলক পরিমাপ: সম্পর্ক অনুধ্যান-এর সারসংক্ষেপ শুনুন" class="tts-btn" data-target="sum-unit-4-bivariate-measures-study-of-relationship" data-tts="summary" type="button"><span aria-hidden="true">▶</span> সারসংক্ষেপ শুনুন</button><button class="done-btn" data-unit="unit-4-bivariate-measures-study-of-relationship" type="button">পড়া শেষ হিসেবে চিহ্নিত করুন</button></div><details class="unit-summary" id="sum-unit-4-bivariate-measures-study-of-relationship"><summary>অধ্যায়ের সারসংক্ষেপ</summary><div class="sum-body"><p>শিক্ষাবিষয়ক প্রশ্নগুলো প্রায়ই সম্পর্ক নিয়ে হয়: পড়ার পেছনে ব্যয়িত সময় কি শব্দভান্ডারের সঙ্গে সম্পর্কিত? SSC ফলাফল কি বিশ্ববিদ্যালয়ের কৃতিত্বের সঙ্গে সম্পর্কিত?</p><p><strong>এই অধ্যায়ে আলোচিত বিষয়:</strong> সম্পর্ক অনুধ্যানের গুরুত্ব; চলকসমূহের মধ্যে সম্পর্কের অর্থ; সহসম্বন্ধ ও কার্যকারণ; সহসম্বন্ধের প্রকারভেদ; সহসম্বন্ধের পরিমাপ: পদ্ধতি, শর্ত ও প্রয়োগ; Pearson-এর গুণফল-ভ্রামক পদ্ধতি; Spearman-এর ক্রম-পার্থক্য পদ্ধতি।</p></div></details><details class="curriculum" open=""><summary><span class="cur-label">শিক্ষাক্রমে যা বলা হয়েছে</span><span class="cur-unit">ইউনিট ৪: দ্বিচলক পরিমাপ: সম্পর্ক অনুধ্যান · ৫ সংযোগ ঘণ্টা</span></summary><div class="cur-h">শিখনফল</div><p class="cur-lead">এই ইউনিট শেষে শিক্ষার্থীরা যা পারবে</p><ol type="a"><li>দুই বা ততোধিক আচরণগত উপাত্তের মধ্যে সম্পর্ক পরিমাপ করতে পারবেন</li><li>প্রদত্ত শর্তের ভিত্তিতে সহসম্বন্ধের বিভিন্ন পদ্ধতি ব্যবহার করতে পারবেন</li></ol><div class="cur-h">বিষয়বস্তু</div><ul><li>চলকসমূহের মধ্যে সম্পর্ক অনুধ্যানের গুরুত্ব</li><li>চলকসমূহের মধ্যে সম্পর্কের অর্থ</li><li>সহসম্বন্ধ ও কার্যকারণ</li><li>সরল/দ্বিচলক সহসম্বন্ধ ও বহুগুণ সহসম্বন্ধ; ধনাত্মক, ঋণাত্মক ও শূন্য সহসম্বন্ধ</li><li>সহসম্বন্ধের পরিমাপ: সহসম্বন্ধাঙ্ক, পদ্ধতি, শর্ত ও প্রয়োগ</li><li>Pearson-এর গুণফল-ভ্রামক পদ্ধতি, শর্ত ও ব্যবহার</li><li>Spearman-এর ক্রম-পার্থক্য পদ্ধতি, শর্ত ও ব্যবহার</li></ul></details>
+<h2 id="importance-of-studying-relationships">৪.১ সম্পর্ক অধ্যয়নের গুরুত্ব</h2>
+<p>শিক্ষাবিষয়ক প্রশ্নগুলো প্রায়ই সম্পর্ক নিয়ে হয়: পড়ার পেছনে ব্যয়িত সময় কি শব্দভান্ডারের সঙ্গে সম্পর্কিত? SSC ফলাফল কি বিশ্ববিদ্যালয়ের কৃতিত্বের সঙ্গে সম্পর্কিত? শিক্ষকের অভিজ্ঞতা কি শিক্ষার্থীর কৃতিত্বের সঙ্গে সম্পর্কিত? সহসম্বন্ধ (correlation) পূর্বাভাস, অভীক্ষার যথার্থতা নিরূপণ (মানদণ্ড যথার্থতা), নির্ভরযোগ্যতা প্রাক্কলন এবং তত্ত্ব গঠনে সাহায্য করে।</p>
+<h2 id="meaning-of-relationship-among-variables">৪.২ চলকসমূহের মধ্যে সম্পর্কের অর্থ</h2>
+<p>দুটি চলক তখনই সম্পর্কিত (সহসম্বন্ধযুক্ত) যখন একটির পরিবর্তনের সঙ্গে অন্যটিতেও সুশৃঙ্খল পরিবর্তন ঘটার প্রবণতা থাকে। <strong>সহসম্বন্ধাঙ্ক</strong> (coefficient of correlation) সম্পর্কের দিক (+ বা −) এবং শক্তি (0 থেকে 1) প্রকাশ করে।</p>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image6.png"/></p>
+<p><strong>চিত্র ৬.</strong> <em>ধনাত্মক, ঋণাত্মক ও শূন্য সহসম্বন্ধ</em></p>
+<h2 id="correlation-and-causation">৪.৩ সহসম্বন্ধ ও কার্যকারণ</h2>
+<p>সহসম্বন্ধ কার্যকারণ (causation) নির্দেশ করে <strong>না</strong>। X ও Y-এর মধ্যে সহসম্বন্ধ সৃষ্টি হতে পারে এ কারণে যে X, Y-কে ঘটায়; Y, X-কে ঘটায় (বিপরীত কার্যকারণ); তৃতীয় কোনো চলক উভয়কে ঘটায় (মেকি সহসম্বন্ধ); অথবা নিছক দৈবক্রমে। উদাহরণস্বরূপ, প্রাইভেট টিউটরের সংখ্যা ও SSC GPA-এর মধ্যে সহসম্বন্ধ থাকতে পারে, কারণ উভয়ই পারিবারিক আয়ের ওপর নির্ভরশীল।</p>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image7.png"/></p>
+<p><strong>চিত্র ৭.</strong> <em>সহসম্বন্ধ বনাম কার্যকারণ</em></p>
+<h2 id="types-of-correlation">৪.৪ সহসম্বন্ধের প্রকারভেদ</h2>
+<ul>
+<li><p><strong>সরল (দ্বিচলক) সহসম্বন্ধ:</strong> দুটি চলকের মধ্যে।</p></li>
+<li><p><strong>বহুগুণ সহসম্বন্ধ (R):</strong> একটি চলক এবং অন্য দুই বা ততোধিক চলকের সমন্বয়ের মধ্যে।</p></li>
+<li><p><strong>আংশিক সহসম্বন্ধ:</strong> তৃতীয় একটি চলকের প্রভাব অপসারণ করে দুটি চলকের মধ্যে।</p></li>
+<li><p><strong>ধনাত্মক:</strong> উভয়টি একসঙ্গে বৃদ্ধি পায়; <strong>ঋণাত্মক:</strong> একটি বাড়লে অন্যটি কমে; <strong>শূন্য:</strong> কোনো রৈখিক সম্পর্ক নেই।</p></li>
+<li><p><strong>রৈখিক</strong> বনাম <strong>বক্ররৈখিক</strong> (যেমন, উদ্বেগ ও কৃতিত্ব একটি উল্টো U-আকৃতি অনুসরণ করে, Yerkes-Dodson)।</p></li>
+</ul>
+<h2 id="measures-of-correlation-methods-conditions-and-application">৪.৫ সহসম্বন্ধের পরিমাপ: পদ্ধতি, শর্ত ও প্রয়োগ</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>সহগ</strong></th>
+<th><strong>চলক</strong></th>
+<th><strong>শর্ত</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Pearson-এর r</strong></td>
+<td>উভয়ই ব্যবধান/অনুপাত স্কেলের</td>
+<td>রৈখিক, প্রায় পরিমিত, কোনো চরম বহিঃস্থ মান নেই, সমভেদাঙ্কতা (homoscedastic)</td>
+</tr>
+<tr class="even">
+<td><strong>Spearman-এর rho (ρ)</strong></td>
+<td>উভয়ই ক্রমসূচক (ক্রম) বা অপরিমিত</td>
+<td>একমুখী সম্পর্ক</td>
+</tr>
+<tr class="odd">
+<td><strong>Kendall-এর tau</strong></td>
+<td>ক্রমসূচক, বহু সমমানের ক্রমযুক্ত ছোট নমুনা</td>
+<td>একমুখী</td>
+</tr>
+<tr class="even">
+<td><strong>পয়েন্ট-বাইসিরিয়াল (r_pb)</strong></td>
+<td>একটি অবিচ্ছিন্ন, একটি প্রকৃত দ্বিবিভাজিত</td>
+<td>বহুনির্বাচনি প্রশ্নের ক্ষেত্রে প্রশ্ন-মোট সহসম্বন্ধ</td>
+</tr>
+<tr class="odd">
+<td><strong>বাইসিরিয়াল</strong></td>
+<td>একটি অবিচ্ছিন্ন, একটি কৃত্রিম দ্বিবিভাজিত</td>
+<td>স্কোর থেকে তৈরি পাস/ফেল</td>
+</tr>
+<tr class="even">
+<td><strong>ফাই (φ)</strong></td>
+<td>দুটি দ্বিবিভাজিত চলক</td>
+<td>2 × 2 সারণি</td>
+</tr>
+<tr class="odd">
+<td><strong>আসঙ্গ সহগ (C)</strong></td>
+<td>দুটি নামসূচক চলক</td>
+<td>কাই-বর্গ থেকে নির্ণীত</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ১০.</strong> <em>সহসম্বন্ধাঙ্ক নির্বাচন</em></p>
+<h2 id="pearsons-product-moment-method">৪.৬ Pearson-এর গুণফল-ভ্রামক পদ্ধতি</h2>
+<div class="box box-note"><p>r = Σ(x − x̄)(y − ȳ) / √[Σ(x − x̄)² · Σ(y − ȳ)²]</p>
+<p>কাঁচা স্কোর সূত্র: r = [NΣXY − ΣXΣY] / √{[NΣX² − (ΣX)²][NΣY² − (ΣY)²]}</p></div>
+<p><strong>শর্তসমূহ:</strong> ব্যবধান বা অনুপাত স্কেলের উপাত্ত; রৈখিক সম্পর্ক; জোড়াবদ্ধ পর্যবেক্ষণ; প্রায় পরিমিত বিন্যাস; সমভেদাঙ্কতা; স্বাধীন জোড়া।</p>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>৬ জন শিক্ষার্থীর শ্রেণি-অভীক্ষার স্কোর (X) এবং চূড়ান্ত পরীক্ষার স্কোর (Y):</p></div>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>শিক্ষার্থী</strong></th>
+<th><strong>X</strong></th>
+<th><strong>Y</strong></th>
+<th><strong>x = X − 57.5</strong></th>
+<th><strong>y = Y − 53</strong></th>
+<th><strong>xy</strong></th>
+<th><strong>x²</strong></th>
+<th><strong>y²</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1</strong></td>
+<td>45</td>
+<td>40</td>
+<td>−12.5</td>
+<td>−13</td>
+<td>162.5</td>
+<td>156.25</td>
+<td>169</td>
+</tr>
+<tr class="even">
+<td><strong>2</strong></td>
+<td>50</td>
+<td>48</td>
+<td>−7.5</td>
+<td>−5</td>
+<td>37.5</td>
+<td>56.25</td>
+<td>25</td>
+</tr>
+<tr class="odd">
+<td><strong>3</strong></td>
+<td>55</td>
+<td>52</td>
+<td>−2.5</td>
+<td>−1</td>
+<td>2.5</td>
+<td>6.25</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td><strong>4</strong></td>
+<td>60</td>
+<td>50</td>
+<td>2.5</td>
+<td>−3</td>
+<td>−7.5</td>
+<td>6.25</td>
+<td>9</td>
+</tr>
+<tr class="odd">
+<td><strong>5</strong></td>
+<td>65</td>
+<td>62</td>
+<td>7.5</td>
+<td>9</td>
+<td>67.5</td>
+<td>56.25</td>
+<td>81</td>
+</tr>
+<tr class="even">
+<td><strong>6</strong></td>
+<td>70</td>
+<td>66</td>
+<td>12.5</td>
+<td>13</td>
+<td>162.5</td>
+<td>156.25</td>
+<td>169</td>
+</tr>
+<tr class="odd">
+<td><strong>Σ</strong></td>
+<td>345</td>
+<td>318</td>
+<td>0</td>
+<td>0</td>
+<td>425</td>
+<td>437.5</td>
+<td>454</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ১১.</strong> <em>Pearson-এর r গণনা</em></p>
+<p>r = 425 / √(437.5 × 454) = 425 / √198,625 = 425 / 445.67 = <strong>0.95</strong>। এটি অত্যন্ত শক্তিশালী ধনাত্মক সহসম্বন্ধ: যেসব শিক্ষার্থী শ্রেণি-অভীক্ষায় ভালো করেছে, তারা চূড়ান্ত পরীক্ষায়ও ভালো করেছে।</p>
+<h3 id="testing-the-significance-of-r">r-এর তাৎপর্য যাচাই</h3>
+<div class="box box-note">t = r √(N − 2) / √(1 − r²), df = N − 2</div>
+<p>r = 0.95, N = 6 হলে: t = 0.95 × 2 / √(0.0975) = 1.90 / 0.312 = 6.09 &gt; 2.776 (df = 4, α = .05 দ্বিপার্শ্বিক-এ সংকট t), সুতরাং r তাৎপর্যপূর্ণ।</p>
+<h2 id="spearmans-rank-difference-method">৪.৭ Spearman-এর ক্রম-পার্থক্য পদ্ধতি</h2>
+<div class="box box-note">ρ = 1 − [6 Σd² / N(N² − 1)], যেখানে d = জোড়াবদ্ধ ক্রমের পার্থক্য</div>
+<p><strong>শর্তসমূহ:</strong> ক্রমসূচক উপাত্ত বা ক্রমে রূপান্তরিত স্কোর; একমুখী সম্পর্ক; উপাত্ত বঙ্কিম হলে বা বহিঃস্থ মান থাকলে উপযোগী; সমমানের ক্রমগুলোকে গড় ক্রম দেওয়া হয়।</p>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>দুজন বিচারক ৬ জন বিতার্কিককে ক্রম দিয়েছেন:</p></div>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>বিতার্কিক</strong></th>
+<th><strong>বিচারক ১-এর ক্রম</strong></th>
+<th><strong>বিচারক ২-এর ক্রম</strong></th>
+<th><strong>d</strong></th>
+<th><strong>d²</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>A</strong></td>
+<td>1</td>
+<td>2</td>
+<td>−1</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td><strong>B</strong></td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td><strong>C</strong></td>
+<td>3</td>
+<td>4</td>
+<td>−1</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td><strong>D</strong></td>
+<td>4</td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td><strong>E</strong></td>
+<td>5</td>
+<td>6</td>
+<td>−1</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td><strong>F</strong></td>
+<td>6</td>
+<td>5</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td><strong>Σ</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td>6</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ১২.</strong> <em>Spearman-এর rho গণনা</em></p>
+<p>ρ = 1 − [6 × 6 / (6 × 35)] = 1 − 36/210 = 1 − 0.171 = <strong>0.83</strong>: বিচারকদের মধ্যে দৃঢ় মতৈক্য।</p>
+<div class="box box-critical"><div class="box-label">সমালোচনামূলক দৃষ্টিভঙ্গি</div>
+<p>সহসম্বন্ধ প্রভাবিত হয় <strong>পরিসরের সংকোচন</strong> (কেবল ভর্তি হওয়া শিক্ষার্থীদের মধ্যে SSC GPA ও বিশ্ববিদ্যালয়ের GPA-এর সহসম্বন্ধ নির্ণয় করলে প্রকৃত সম্পর্ক অবমূল্যায়িত হয়), <strong>বহিঃস্থ মান</strong>, <strong>অরৈখিকতা</strong> এবং <strong>অসমজাতীয় উপদল</strong> দ্বারা। সর্বদা বিক্ষেপচিত্র পরীক্ষা করুন।</p></div>
+<div class="box box-exam"><div class="box-label">পরীক্ষার প্রস্তুতি</div>
+<p>সম্ভাব্য প্রশ্ন: "সহসম্বন্ধ ও কার্যকারণের মধ্যে পার্থক্য করুন।" "প্রদত্ত উপাত্ত থেকে Pearson-এর r নির্ণয় করুন এবং এর তাৎপর্য যাচাই করুন।" "Spearman-এর rho নির্ণয় করে ব্যাখ্যা করুন।" "Pearson ও Spearman-এর পদ্ধতি ব্যবহারের শর্তসমূহ উল্লেখ করুন।"</p></div>
+<h1 id="unit-5-sampling-distribution-and-its-use">ইউনিট ৫: নমুনায়ন বিন্যাস ও এর ব্যবহার</h1><div aria-label="ইউনিট ৫: নমুনায়ন বিন্যাস ও এর ব্যবহার-এর জন্য সহায়ক উপকরণ" class="unit-tools" role="group"><button aria-label="ইউনিট ৫: নমুনায়ন বিন্যাস ও এর ব্যবহার শুনুন" class="tts-btn" data-target="unit-5-sampling-distribution-and-its-use" data-tts="unit" type="button"><span aria-hidden="true">▶</span> এই অধ্যায় শুনুন</button><button aria-label="ইউনিট ৫: নমুনায়ন বিন্যাস ও এর ব্যবহার-এর সারসংক্ষেপ শুনুন" class="tts-btn" data-target="sum-unit-5-sampling-distribution-and-its-use" data-tts="summary" type="button"><span aria-hidden="true">▶</span> সারসংক্ষেপ শুনুন</button><button class="done-btn" data-unit="unit-5-sampling-distribution-and-its-use" type="button">পড়া শেষ হিসেবে চিহ্নিত করুন</button></div><details class="unit-summary" id="sum-unit-5-sampling-distribution-and-its-use"><summary>অধ্যায়ের সারসংক্ষেপ</summary><div class="sum-body"><p>নমুনায়ন বিন্যাস (sampling distribution) হলো বর্ণনামূলক পরিসংখ্যান ও অনুমানের মধ্যে সেতুবন্ধ। এটি আমাদের জানায় যে একটি নমুনামান সমগ্রকের পরামিতি থেকে কতটা ভিন্ন হবে বলে প্রত্যাশা করা যায় ( নমুনায়ন ত্রুটি ) এবং এর মাধ্যমে আমরা সম্ভাবনা, আস্থা ব্যবধান ও তাৎপর্য অভীক্ষা গণনা করতে পারি।</p><p><strong>এই অধ্যায়ে আলোচিত বিষয়:</strong> নমুনায়ন বিন্যাসের ধারণা, ভূমিকা ও ব্যবহার; নমুনায়ন বিন্যাসের প্রকারভেদ; কেন্দ্রীয় সীমা উপপাদ্য ও পরিমিততার বৈশিষ্ট্য; নমুনা গড়ের বিন্যাস ও আদর্শ ত্রুটি; পরিমিত ও আদর্শ পরিমিত বিন্যাস।</p><p><strong>মূল পরিভাষা:</strong></p><ul><li>নমুনায়ন বিন্যাস: একটি সমগ্রক থেকে নির্দিষ্ট আকারের সম্ভাব্য সকল নমুনা থেকে প্রাপ্ত কোনো নমুনামানের (যেমন গড়) সম্ভাবনা বিন্যাস।</li><li>কেন্দ্রীয় সীমা উপপাদ্য (central limit theorem, CLT): গড় μ এবং সসীম আদর্শ বিচ্যুতি σ-বিশিষ্ট যেকোনো সমগ্রক থেকে দৈবভাবে নির্বাচিত n আকারের নমুনার ক্ষেত্রে, গড়ের নমুনায়ন বিন্যাস গড় μ এবং আদর্শ বিচ্যুতি σ/√n-বিশিষ্ট একটি পরিমিত বিন্যাসের দিকে অগ্রসর হয়, যখন…</li></ul><p><strong>মনে রাখার মূল বিষয়:</strong></p><ul><li>আদর্শ ত্রুটি (standard error; বিভিন্ন নমুনায় একটি নমুনামানের বিচলনশীলতা) আদর্শ বিচ্যুতি (একক স্কোরসমূহের বিচলনশীলতা) থেকে ভিন্ন, এবং পরিমাপের আদর্শ ত্রুটি (অভীক্ষা তত্ত্বে প্রকৃত স্কোরের চারপাশে একজন ব্যক্তির পর্যবেক্ষিত স্কোরসমূহের বিচলনশীলতা) থেকেও ভিন্ন।</li></ul></div></details><details class="curriculum" open=""><summary><span class="cur-label">শিক্ষাক্রমে যা বলা হয়েছে</span><span class="cur-unit">ইউনিট ৫: নমুনায়ন বিন্যাস ও এর ব্যবহার · ৫ সংযোগ ঘণ্টা</span></summary><div class="cur-h">শিখনফল</div><p class="cur-lead">এই ইউনিট শেষে শিক্ষার্থীরা যা পারবে</p><ol type="a"><li>গবেষণায় নমুনায়ন বিন্যাসের ধারণা ও ব্যবহার বর্ণনা করতে পারবেন</li><li>বিভিন্ন নমুনায়ন বিন্যাস গণনা করতে পারবেন</li></ol><div class="cur-h">বিষয়বস্তু</div><ul><li>নমুনায়ন বিন্যাসের ধারণা, ভূমিকা ও ব্যবহার</li><li>নমুনায়ন বিন্যাসের বিভিন্ন প্রকার: গড়, মধ্যমা, গড়ের পার্থক্য; নমুনা সহসম্বন্ধ</li></ul><div class="cur-sub">সহগ, নমুনা ভেদাঙ্ক</div><ul><li>কেন্দ্রীয় সীমা উপপাদ্য ও পরিমিততার বৈশিষ্ট্য</li><li>নমুনা গড়ের বিন্যাস ও এর বৈশিষ্ট্য; আদর্শ ত্রুটি (অনিশ্চয়তার পরিমাপ)</li><li>পরিমিত বিন্যাস, আদর্শ পরিমিত বিন্যাস, ব্যবহারিক সমস্যায় পরিমিত বিন্যাসের প্রয়োগ</li></ul></details>
+<h2 id="concept-role-and-use-of-sampling-distribution">৫.১ নমুনায়ন বিন্যাসের ধারণা, ভূমিকা ও ব্যবহার</h2>
+<div class="box box-def"><div class="box-label">সংজ্ঞা</div>
+<p><strong>নমুনায়ন বিন্যাস (sampling distribution):</strong> একটি সমগ্রক থেকে নির্দিষ্ট আকারের সম্ভাব্য সকল নমুনা থেকে প্রাপ্ত কোনো নমুনামানের (যেমন গড়) সম্ভাবনা বিন্যাস। এটি দেখায় যে দৈবক্রমের কারণে একটি নমুনামান এক নমুনা থেকে আরেক নমুনায় কীভাবে পরিবর্তিত হয়।</p></div>
+<p>নমুনায়ন বিন্যাস হলো বর্ণনামূলক পরিসংখ্যান ও অনুমানের মধ্যে সেতুবন্ধ। এটি আমাদের জানায় যে একটি নমুনামান সমগ্রকের পরামিতি থেকে কতটা ভিন্ন হবে বলে প্রত্যাশা করা যায় (<strong>নমুনায়ন ত্রুটি</strong>) এবং এর মাধ্যমে আমরা সম্ভাবনা, আস্থা ব্যবধান ও তাৎপর্য অভীক্ষা গণনা করতে পারি।</p>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image8.png"/></p>
+<p><strong>চিত্র ৮.</strong> <em>সমগ্রক থেকে নমুনায়ন বিন্যাস</em></p>
+<h2 id="types-of-sampling-distributions">৫.২ নমুনায়ন বিন্যাসের প্রকারভেদ</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>নমুনামান</strong></th>
+<th><strong>আদর্শ ত্রুটি (SE)</strong></th>
+<th><strong>মন্তব্য</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>গড় (x̄)</strong></td>
+<td>SE = σ / √n (প্রাক্কলিত s / √n)</td>
+<td>সর্বাধিক ব্যবহৃত</td>
+</tr>
+<tr class="even">
+<td><strong>মধ্যমা</strong></td>
+<td>SE ≈ 1.253 σ / √n</td>
+<td>পরিমিত উপাত্তের ক্ষেত্রে গড়ের SE-এর চেয়ে বড়</td>
+</tr>
+<tr class="odd">
+<td><strong>দুটি গড়ের পার্থক্য</strong></td>
+<td>SE = √(σ₁²/n₁ + σ₂²/n₂)</td>
+<td>t-test-এর ভিত্তি</td>
+</tr>
+<tr class="even">
+<td><strong>অনুপাত (p)</strong></td>
+<td>SE = √[p(1 − p)/n]</td>
+<td>জরিপ</td>
+</tr>
+<tr class="odd">
+<td><strong>সহসম্বন্ধাঙ্ক (r)</strong></td>
+<td>SE ≈ (1 − ρ²) / √n; Fisher-এর z' রূপান্তর, যেখানে SE = 1 / √(n − 3)</td>
+<td>r-এর জন্য যাচাই ও CI</td>
+</tr>
+<tr class="even">
+<td><strong>ভেদাঙ্ক (s²)</strong></td>
+<td>n − 1 df-বিশিষ্ট কাই-বর্গ বিন্যাসের সঙ্গে সম্পর্কিত</td>
+<td>ভেদাঙ্ক যাচাই</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ১৩.</strong> <em>প্রচলিত নমুনায়ন বিন্যাস ও তাদের আদর্শ ত্রুটি</em></p>
+<h2 id="the-central-limit-theorem-and-properties-of-normality">৫.৩ কেন্দ্রীয় সীমা উপপাদ্য ও পরিমিততার বৈশিষ্ট্য</h2>
+<div class="box box-def"><div class="box-label">সংজ্ঞা</div>
+<p><strong>কেন্দ্রীয় সীমা উপপাদ্য (central limit theorem, CLT):</strong> গড় μ এবং সসীম আদর্শ বিচ্যুতি σ-বিশিষ্ট যেকোনো সমগ্রক থেকে দৈবভাবে নির্বাচিত n আকারের নমুনার ক্ষেত্রে, n বৃদ্ধির সঙ্গে সঙ্গে গড়ের নমুনায়ন বিন্যাস গড় μ এবং আদর্শ বিচ্যুতি σ/√n-বিশিষ্ট একটি পরিমিত বিন্যাসের দিকে অগ্রসর হয়, সমগ্রক বিন্যাসের আকৃতি যা-ই হোক না কেন। বাস্তবে প্রায়ই n ≥ 30 যথেষ্ট।</p></div>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image9.png"/></p>
+<p><strong>চিত্র ৯.</strong> <em>কেন্দ্রীয় সীমা উপপাদ্য: n বৃদ্ধির সঙ্গে সঙ্গে একটি বঙ্কিম সমগ্রক থেকে নেওয়া নমুনাগুলোর গড় পরিমিত হয়ে ওঠে</em></p>
+<p><strong>পরিমিত বিন্যাসের (normal distribution) বৈশিষ্ট্য:</strong> ঘণ্টাকৃতি ও প্রতিসম; গড় = মধ্যমা = প্রচুরক; অসীমতটীয় (প্রান্তদ্বয় x-অক্ষের দিকে অগ্রসর হয় কিন্তু কখনো স্পর্শ করে না); মোট ক্ষেত্রফল = 1; μ ও σ দ্বারা নির্ধারিত; SD-এককের মধ্যে নির্দিষ্ট অনুপাত (68-95-99.7 নিয়ম); μ ± σ-তে নতিবিন্দু।</p>
+<h2 id="distribution-of-sample-means-and-standard-error">৫.৪ নমুনা গড়ের বিন্যাস ও আদর্শ ত্রুটি</h2>
+<p>নমুনায়ন বিন্যাসের গড় সমগ্রকের গড়ের সমান (x̄ হলো μ-এর একটি <strong>পক্ষপাতহীন প্রাক্কলক</strong>)। <strong>গড়ের আদর্শ ত্রুটি (SEM)</strong> নমুনা গড়ের অনিশ্চয়তা পরিমাপ করে।</p>
+<div class="box box-note">SE(x̄) = σ / √n (প্রাক্কলিত: s / √n)</div>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>অষ্টম শ্রেণির গণিত স্কোরের SD যদি 12 হয় এবং 144 জন শিক্ষার্থীর একটি নমুনা নেওয়া হয়, তবে SE = 12 / √144 = 12 / 12 = <strong>1</strong>। প্রায় 95% নমুনা গড় সমগ্রকের গড় থেকে ±1.96 নম্বরের মধ্যে থাকবে। নমুনার আকার চার গুণ করলে আদর্শ ত্রুটি অর্ধেক হয়ে যায়।</p></div>
+<div class="box box-key"><div class="box-label">মূল কথা</div>
+<p><strong>আদর্শ ত্রুটি</strong> (বিভিন্ন নমুনায় একটি নমুনামানের বিচলনশীলতা) <strong>আদর্শ বিচ্যুতি</strong> (একক স্কোরসমূহের বিচলনশীলতা) থেকে ভিন্ন, এবং <strong>পরিমাপের আদর্শ ত্রুটি</strong> (অভীক্ষা তত্ত্বে প্রকৃত স্কোরের চারপাশে একজন ব্যক্তির পর্যবেক্ষিত স্কোরসমূহের বিচলনশীলতা) থেকেও ভিন্ন।</p></div>
+<h2 id="normal-and-standard-normal-distribution">৫.৫ পরিমিত ও আদর্শ পরিমিত বিন্যাস</h2>
+<p><strong>আদর্শ পরিমিত বিন্যাসে</strong> (standard normal distribution) μ = 0 এবং σ = 1। যেকোনো পরিমিত চলককে z = (X − μ)/σ-তে রূপান্তর করা হয় এবং z-সারণি থেকে সম্ভাবনা পাঠ করা হয়।</p>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>একটি জেলায় SSC গণিত স্কোর প্রায় পরিমিত, যেখানে μ = 60 এবং σ = 10। (a) কত অনুপাত শিক্ষার্থী 75-এর বেশি পেয়েছে? z = (75 − 60)/10 = 1.5; z = 1.5-এর পরবর্তী ক্ষেত্রফল <strong>0.0668</strong>, অর্থাৎ প্রায় 6.7%। (b) কত অনুপাত শিক্ষার্থী 50 থেকে 70-এর মধ্যে পেয়েছে? z = −1 থেকে +1, ক্ষেত্রফল = <strong>0.6827</strong> (প্রায় 68%)। (c) কোন স্কোর শীর্ষ 10%-কে চিহ্নিত করে? z = 1.28, সুতরাং X = 60 + 1.28 × 10 = <strong>72.8</strong>।</p></div>
+<p><strong>প্রয়োগ:</strong> স্কোরকে শতাংশিকে রূপান্তর; কাট-অফ স্কোর নির্ধারণ; রেখাভিত্তিক গ্রেডিং (সতর্কতার সঙ্গে); পরিমিততার পূর্বশর্ত যাচাই; অনুমানে সম্ভাবনা গণনা।</p>
+<div class="box box-exam"><div class="box-label">পরীক্ষার প্রস্তুতি</div>
+<p>সম্ভাব্য প্রশ্ন: "নমুনায়ন বিন্যাস কী? অনুমানে এর ভূমিকা ব্যাখ্যা করুন।" "কেন্দ্রীয় সীমা উপপাদ্য বিবৃত ও ব্যাখ্যা করুন।" "আদর্শ বিচ্যুতি ও আদর্শ ত্রুটির মধ্যে পার্থক্য করুন।" "পরিমিত রেখা সারণি ব্যবহার করে সমস্যার সমাধান করুন।"</p></div>
+<h1 id="unit-6-probability">ইউনিট ৬: সম্ভাবনা</h1><div aria-label="ইউনিট ৬: সম্ভাবনা-এর জন্য সহায়ক উপকরণ" class="unit-tools" role="group"><button aria-label="ইউনিট ৬: সম্ভাবনা শুনুন" class="tts-btn" data-target="unit-6-probability" data-tts="unit" type="button"><span aria-hidden="true">▶</span> এই অধ্যায় শুনুন</button><button aria-label="ইউনিট ৬: সম্ভাবনা-এর সারসংক্ষেপ শুনুন" class="tts-btn" data-target="sum-unit-6-probability" data-tts="summary" type="button"><span aria-hidden="true">▶</span> সারসংক্ষেপ শুনুন</button><button class="done-btn" data-unit="unit-6-probability" type="button">পড়া শেষ হিসেবে চিহ্নিত করুন</button></div><details class="unit-summary" id="sum-unit-6-probability"><summary>অধ্যায়ের সারসংক্ষেপ</summary><div class="sum-body"><p>গবেষণায় নমুনা ব্যবহার করা হয়; নমুনা দৈবক্রমে পরিবর্তিত হয়। সম্ভাবনা (probability) অনিশ্চয়তাকে পরিমাণগতভাবে প্রকাশ করে, যার ফলে গবেষকগণ সিদ্ধান্ত নিতে পারেন যে একটি পর্যবেক্ষিত পার্থক্য প্রকৃত নাকি দৈবক্রমজাত (তাৎপর্য), নির্দিষ্ট আস্থাসহ পরামিতি প্রাক্কলন করতে পারেন এবং ফলাফলের মডেল তৈরি করতে পারেন (যেমন, বহুনির্বাচনি প্রশ্নে আন্দাজে উত্তর দেওয়া)।</p><p><strong>এই অধ্যায়ে আলোচিত বিষয়:</strong> গবেষণায় সম্ভাবনা অধ্যয়নের যৌক্তিকতা; সম্ভাবনার ধারণা, অর্থ ও প্রকারভেদ; সম্ভাবনার সূত্রাবলি; গুরুত্বপূর্ণ সম্ভাবনা বিন্যাস।</p><p><strong>মূল পরিভাষা:</strong></p><ul><li>সম্ভাবনা: কোনো ঘটনা ঘটার সম্ভাব্যতার একটি সংখ্যাগত পরিমাপ, যার মান 0 (অসম্ভব) থেকে 1 (নিশ্চিত) পর্যন্ত।</li></ul><p><strong>মনে রাখার মূল বিষয়:</strong></p><ul><li>পাঠ্যসূচিতে উল্লিখিত a priori ও a posteriori সম্ভাবনা বলতে যথাক্রমে অভিজ্ঞতার পূর্বে (যুক্তির মাধ্যমে) এবং অভিজ্ঞতার পরে (পর্যবেক্ষিত গণসংখ্যা থেকে) নির্ধারিত সম্ভাবনাকে বোঝায়।</li></ul></div></details><details class="curriculum" open=""><summary><span class="cur-label">শিক্ষাক্রমে যা বলা হয়েছে</span><span class="cur-unit">ইউনিট ৬: সম্ভাবনা · ৫ সংযোগ ঘণ্টা</span></summary><div class="cur-h">শিখনফল</div><p class="cur-lead">এই ইউনিট শেষে শিক্ষার্থীরা যা পারবে</p><ol type="a"><li>গবেষণায় সম্ভাবনা অধ্যয়নের যৌক্তিকতা ব্যাখ্যা করতে পারবেন</li><li>গবেষণায় সম্ভাবনা তত্ত্ব ব্যবহার করতে পারবেন</li></ol><div class="cur-h">বিষয়বস্তু</div><ul><li>গবেষণায় ঘটনা/চলকের সম্ভাবনা অধ্যয়নের যৌক্তিকতা</li><li>সম্ভাবনার ধারণা, অর্থ ও প্রকারভেদ</li><li>সম্ভাবনা তত্ত্ব: a priori ও a posteriori সম্ভাবনা</li><li>সম্ভাবনার সূত্র, ব্যবহারিক সমস্যা সমাধানে তত্ত্বের প্রয়োগ</li><li>গুরুত্বপূর্ণ সম্ভাবনা বিন্যাস ও সামাজিক বিজ্ঞানে তাদের প্রয়োগ, পরিমিত বিন্যাস, দ্বিপদী বিন্যাস, বিন্দু প্রাক্কলন</li></ul></details>
+<h2 id="rationale-for-studying-probability-in-research">৬.১ গবেষণায় সম্ভাবনা অধ্যয়নের যৌক্তিকতা</h2>
+<p>গবেষণায় নমুনা ব্যবহার করা হয়; নমুনা দৈবক্রমে পরিবর্তিত হয়। <strong>সম্ভাবনা</strong> (probability) অনিশ্চয়তাকে পরিমাণগতভাবে প্রকাশ করে, যার ফলে গবেষকগণ সিদ্ধান্ত নিতে পারেন যে একটি পর্যবেক্ষিত পার্থক্য প্রকৃত নাকি দৈবক্রমজাত (তাৎপর্য), নির্দিষ্ট আস্থাসহ পরামিতি প্রাক্কলন করতে পারেন এবং ফলাফলের মডেল তৈরি করতে পারেন (যেমন, বহুনির্বাচনি প্রশ্নে আন্দাজে উত্তর দেওয়া)।</p>
+<h2 id="concept-meaning-and-types-of-probability">৬.২ সম্ভাবনার ধারণা, অর্থ ও প্রকারভেদ</h2>
+<div class="box box-def"><div class="box-label">সংজ্ঞা</div>
+<p><strong>সম্ভাবনা:</strong> কোনো ঘটনা ঘটার সম্ভাব্যতার একটি সংখ্যাগত পরিমাপ, যার মান 0 (অসম্ভব) থেকে 1 (নিশ্চিত) পর্যন্ত। P(A) = অনুকূল ফলাফলের সংখ্যা ÷ সমসম্ভাব্য ফলাফলের মোট সংখ্যা।</p></div>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>অ্যাপ্রোচ</strong></th>
+<th><strong>সংজ্ঞা</strong></th>
+<th><strong>উদাহরণ</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>ক্ল্যাসিক্যাল (a priori)</strong></td>
+<td>পর্যবেক্ষণের পূর্বে সমসম্ভাব্য ফলাফলের যৌক্তিক বিশ্লেষণের ওপর ভিত্তি করে</td>
+<td>P(হেড) = 1/2; P(৪-বিকল্পের বহুনির্বাচনি প্রশ্নে আন্দাজে সঠিক উত্তর) = 1/4</td>
+</tr>
+<tr class="even">
+<td><strong>অভিজ্ঞতাভিত্তিক / আপেক্ষিক গণসংখ্যা (a posteriori)</strong></td>
+<td>বহুসংখ্যক প্রচেষ্টায় পর্যবেক্ষিত গণসংখ্যার ওপর ভিত্তি করে</td>
+<td>1,000 জন শিক্ষার্থীর মধ্যে 180 জন ঝরে পড়লে, P(ঝরে পড়া) ≈ 0.18</td>
+</tr>
+<tr class="odd">
+<td><strong>ব্যক্তিনিষ্ঠ</strong></td>
+<td>ব্যক্তিগত বিচারবোধের ওপর ভিত্তি করে</td>
+<td>একজন প্রধান শিক্ষক পরিদর্শনে উত্তীর্ণ হওয়ার সম্ভাবনা ৭০% বলে প্রাক্কলন করেন</td>
+</tr>
+<tr class="even">
+<td><strong>স্বতঃসিদ্ধমূলক</strong></td>
+<td>Kolmogorov-এর স্বতঃসিদ্ধের ওপর ভিত্তি করে</td>
+<td>সকল উপাগমের গাণিতিক ভিত্তি</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ১৪.</strong> <em>সম্ভাবনার উপাগমসমূহ</em></p>
+<div class="box box-key"><div class="box-label">মূল কথা</div>
+<p>পাঠ্যসূচিতে উল্লিখিত <strong>a priori</strong> ও <strong>a posteriori</strong> সম্ভাবনা বলতে যথাক্রমে অভিজ্ঞতার পূর্বে (যুক্তির মাধ্যমে) এবং অভিজ্ঞতার পরে (পর্যবেক্ষিত গণসংখ্যা থেকে) নির্ধারিত সম্ভাবনাকে বোঝায়। বেইজীয় পরিসংখ্যানে একটি <strong>পূর্ববর্তী (prior)</strong> সম্ভাবনাকে প্রমাণের ভিত্তিতে হালনাগাদ করে একটি <strong>পরবর্তী (posterior)</strong> সম্ভাবনা পাওয়া যায়।</p></div>
+<h2 id="laws-of-probability">৬.৩ সম্ভাবনার সূত্রাবলি</h2>
+<div class="box box-note"><p>যোগসূত্র (পারস্পরিক বর্জনশীল ঘটনা): P(A or B) = P(A) + P(B)</p>
+<p>সাধারণ যোগসূত্র: P(A or B) = P(A) + P(B) − P(A and B)</p>
+<p>গুণসূত্র (স্বাধীন ঘটনা): P(A and B) = P(A) × P(B)</p>
+<p>সাধারণ গুণসূত্র: P(A and B) = P(A) × P(B | A)</p>
+<p>পূরক: P(not A) = 1 − P(A)</p>
+<p>Bayes-এর উপপাদ্য: P(A | B) = P(B | A) P(A) / P(B)</p></div>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>(1) একজন শিক্ষার্থী ৪-বিকল্পের দুটি বহুনির্বাচনি প্রশ্নে আন্দাজে উত্তর দেয়। P(উভয়ই সঠিক) = 1/4 × 1/4 = <strong>1/16 = 0.0625</strong>। P(অন্তত একটি সঠিক) = 1 − (3/4)² = 1 − 0.5625 = <strong>0.4375</strong>। (2) একটি শ্রেণিতে 40% মেয়ে, 25% চশমা পরে এবং 10% চশমা-পরা মেয়ে। P(মেয়ে অথবা চশমা) = 0.40 + 0.25 − 0.10 = <strong>0.55</strong>।</p></div>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>স্ক্রিনিংয়ে Bayes-এর উপপাদ্য: 5% শিশুর পঠন প্রতিবন্ধিতা রয়েছে। একটি স্ক্রিনিং অভীক্ষা আক্রান্ত শিশুদের 90% শনাক্ত করে (সংবেদনশীলতা), কিন্তু অনাক্রান্ত শিশুদেরও 10%-কে চিহ্নিত করে (মিথ্যা ধনাত্মক)। কোনো শিশু চিহ্নিত হলে, P(প্রতিবন্ধিতা | চিহ্নিত) = (0.90 × 0.05) / (0.90 × 0.05 + 0.10 × 0.95) = 0.045 / 0.140 = <strong>0.32</strong>। চিহ্নিত শিশুদের মধ্যে প্রায় তিনজনে মাত্র একজনের প্রকৃতপক্ষে প্রতিবন্ধিতা রয়েছে: স্ক্রিনিং সম্পর্কে শিক্ষকদের জন্য এটি একটি গুরুত্বপূর্ণ শিক্ষা।</p></div>
+<h2 id="important-probability-distributions">৬.৪ গুরুত্বপূর্ণ সম্ভাবনা বিন্যাস</h2>
+<h3 id="binomial-distribution">দ্বিপদী বিন্যাস</h3>
+<p>এটি প্রযোজ্য যখন n সংখ্যক স্বাধীন প্রচেষ্টা থাকে, প্রতিটির দুটি ফলাফল (সাফল্য/ব্যর্থতা) থাকে এবং সাফল্যের সম্ভাবনা p স্থির থাকে।</p>
+<div class="box box-note"><p>P(X = k) = ⁿCₖ pᵏ (1 − p)ⁿ⁻ᵏ</p>
+<p>গড় = np; SD = √[np(1 − p)]</p></div>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>একজন শিক্ষার্থী ৪-বিকল্পের ৫টি বহুনির্বাচনি প্রশ্নের সবগুলোতেই আন্দাজে উত্তর দেয়। P(ঠিক 3টি সঠিক) = ⁵C₃ (0.25)³ (0.75)² = 10 × 0.015625 × 0.5625 = <strong>0.088</strong>। আন্দাজে সঠিক উত্তরের প্রত্যাশিত সংখ্যা = 5 × 0.25 = 1.25। এটিই <strong>আন্দাজ সংশোধন</strong> সূত্রের ভিত্তি।</p></div>
+<h3 id="normal-distribution">পরিমিত বিন্যাস</h3>
+<p>একটি অবিচ্ছিন্ন, প্রতিসম বিন্যাস, যা বহু শিক্ষাগত পরিমাপে এবং বহু নমুনায়ন বিন্যাসের আসন্ন রূপ হিসেবে ব্যবহৃত হয় (ইউনিট ৫ দেখুন)। np ও n(1 − p) উভয়ই ≥ 5 হলে দ্বিপদী বিন্যাস পরিমিত বিন্যাসের কাছাকাছি পৌঁছায়।</p>
+<h3 id="other-distributions">অন্যান্য বিন্যাস</h3>
+<p>ছোট নমুনার গড়ের জন্য <strong>t-বিন্যাস</strong> (Gosset, "Student", 1908); শ্রেণিবাচক উপাত্ত ও ভেদাঙ্কের জন্য <strong>কাই-বর্গ</strong>; ভেদাঙ্কের অনুপাতের জন্য <strong>F-বিন্যাস</strong> (Fisher) (ANOVA); বিরল ঘটনার গণনার জন্য <strong>পোয়াসোঁ</strong> বিন্যাস।</p>
+<h3 id="point-estimates">বিন্দু প্রাক্কলন</h3>
+<p><strong>বিন্দু প্রাক্কলন</strong> (point estimate) হলো একটি পরামিতি প্রাক্কলনে ব্যবহৃত একটি একক মান: x̄ দ্বারা μ, s দ্বারা σ, p̂ দ্বারা সমগ্রকের অনুপাত প্রাক্কলন করা হয়। ভালো প্রাক্কলক হয় <strong>পক্ষপাতহীন</strong>, <strong>সংগতিপূর্ণ</strong>, <strong>দক্ষ</strong> ও <strong>পর্যাপ্ত</strong>। একটি <strong>ব্যবধান প্রাক্কলন</strong> (আস্থা ব্যবধান) বিন্দু প্রাক্কলনের সঙ্গে একটি পরিসর যুক্ত করে।</p>
+<div class="box box-note">μ-এর জন্য 95% আস্থা ব্যবধান: x̄ ± t(0.025, n − 1) × s / √n (বড় n-এর ক্ষেত্রে 1.96 ব্যবহার করুন)</div>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>100 জন শিক্ষকের একটি নমুনায় চাকরি-সন্তুষ্টি স্কোরের গড় 3.6 (SD 0.8)। SE = 0.08। 95% CI = 3.6 ± 1.96 × 0.08 = <strong>3.44 থেকে 3.76</strong>।</p></div>
+<div class="box box-exam"><div class="box-label">পরীক্ষার প্রস্তুতি</div>
+<p>সম্ভাব্য প্রশ্ন: "a priori ও a posteriori সম্ভাবনা ব্যাখ্যা করুন।" "উদাহরণসহ সম্ভাবনার সূত্রাবলি বিবৃত করুন।" "বহুনির্বাচনি প্রশ্নে আন্দাজে উত্তর দেওয়া-সংক্রান্ত একটি দ্বিপদী সম্ভাবনার সমস্যা সমাধান করুন।" "বিন্দু প্রাক্কলন ও ব্যবধান প্রাক্কলন কী?"</p></div>
+<h1 id="unit-7-testing-hypotheses-and-making-decisions">ইউনিট ৭: অনুকল্প যাচাই ও সিদ্ধান্ত গ্রহণ</h1><div aria-label="ইউনিট ৭: অনুকল্প যাচাই ও সিদ্ধান্ত গ্রহণ-এর জন্য সহায়ক উপকরণ" class="unit-tools" role="group"><button aria-label="ইউনিট ৭: অনুকল্প যাচাই ও সিদ্ধান্ত গ্রহণ শুনুন" class="tts-btn" data-target="unit-7-testing-hypotheses-and-making-decisions" data-tts="unit" type="button"><span aria-hidden="true">▶</span> এই অধ্যায় শুনুন</button><button aria-label="ইউনিট ৭: অনুকল্প যাচাই ও সিদ্ধান্ত গ্রহণ-এর সারসংক্ষেপ শুনুন" class="tts-btn" data-target="sum-unit-7-testing-hypotheses-and-making-decisions" data-tts="summary" type="button"><span aria-hidden="true">▶</span> সারসংক্ষেপ শুনুন</button><button class="done-btn" data-unit="unit-7-testing-hypotheses-and-making-decisions" type="button">পড়া শেষ হিসেবে চিহ্নিত করুন</button></div><details class="unit-summary" id="sum-unit-7-testing-hypotheses-and-making-decisions"><summary>অধ্যায়ের সারসংক্ষেপ</summary><div class="sum-body"><p>পরিসংখ্যানিক অনুকল্প (statistical hypothesis) হলো সমগ্রকের পরামিতি সম্পর্কে একটি বিবৃতি। শূন্য অনুকল্প (H₀) বলে কোনো প্রভাব বা পার্থক্য নেই (μ₁ = μ₂); বিকল্প অনুকল্প (H₁) বলে প্রভাব বিদ্যমান (μ₁ ≠ μ₂, দ্বিপার্শ্বিক; অথবা μ₁ &gt; μ₂, একপার্শ্বিক)।</p><p><strong>এই অধ্যায়ে আলোচিত বিষয়:</strong> পরিসংখ্যানে সিদ্ধান্ত গ্রহণ; অনুকল্প যাচাইয়ের পদ্ধতি; প্যারামেট্রিক উপাগম; নন-প্যারামেট্রিক উপাগম।</p><p><strong>মূল পরিভাষা:</strong></p><ul><li>কাই-বর্গ অভীক্ষা (chi-square test): একটি নন-প্যারামেট্রিক অভীক্ষা যা পর্যবেক্ষিত গণসংখ্যাকে H₀-এর অধীনে প্রত্যাশিত গণসংখ্যার সঙ্গে তুলনা করে। χ² = Σ (O − E)² / E।</li></ul></div></details><details class="curriculum" open=""><summary><span class="cur-label">শিক্ষাক্রমে যা বলা হয়েছে</span><span class="cur-unit">ইউনিট ৭: অনুকল্প যাচাই ও সিদ্ধান্ত গ্রহণ · ৫ সংযোগ ঘণ্টা</span></summary><div class="cur-h">শিখনফল</div><p class="cur-lead">এই ইউনিট শেষে শিক্ষার্থীরা যা পারবে</p><ol type="a"><li>গবেষণায় সিদ্ধান্ত গ্রহণে প্যারামেট্রিক পরিসংখ্যান ব্যবহার করতে পারবেন</li><li>গবেষণায় সিদ্ধান্ত গ্রহণে নন-প্যারামেট্রিক পরিসংখ্যান ব্যবহার করতে পারবেন</li></ol><div class="cur-h">বিষয়বস্তু</div><ul><li>পরিসংখ্যানে সিদ্ধান্ত গ্রহণ; পরিসংখ্যানিক সিদ্ধান্তে নির্ভুলতা ও সম্ভাব্য ত্রুটি</li><li>পরিসংখ্যানিক সিদ্ধান্ত গ্রহণের পদ্ধতি: অনুকল্প যাচাই - ধারণা, ব্যবহার ও ধাপসমূহ</li><li>প্যারামেট্রিক উপাগম: অর্থ ও ব্যবহার<ul><li>বিভিন্ন ধরনের প্যারামেট্রিক অভীক্ষা: t, Z, F নমুনামান; সংজ্ঞা, ব্যবহার ও ব্যাখ্যা</li><li>ভেদাঙ্ক ও সহভেদাঙ্ক বিশ্লেষণ - অর্থ, প্রয়োগ ও ব্যাখ্যা; একমুখী, দ্বিমুখী ও বহু-উপাদানবিশিষ্ট ANOVA এবং ANOCOVA</li></ul></li><li>নন-প্যারামেট্রিক উপাগম<ul><li>অর্থ ও ব্যবহার; নন-প্যারামেট্রিক পরিসংখ্যানের প্রকারভেদ</li><li>দুই ও বহু নমুনা বিশ্লেষণ:  Wilcoxon Rank-Sum Test: ধারণা ও ব্যবহার  Wilcoxon Matched-Pairs Signed-Ranks T Test: ধারণা ও ব্যবহার</li></ul></li></ul><div class="cur-sub">Kruskal-Wallis Test: ধারণা ও ব্যবহার</div><ul><li>স্বাধীনতার অভীক্ষা: কাই-বর্গ (χ²) অভীক্ষা - ধারণা, ব্যবহার ও সীমাবদ্ধতা o সুসংগতি অভীক্ষা হিসেবে কাই-বর্গ: গণনা ও সিদ্ধান্ত গ্রহণ প্রক্রিয়া, আসঙ্গ সারণি এবং ধারাবাহিকতার জন্য Yates সংশোধন o কাই-বর্গ স্বাধীনতার অভীক্ষা: গণনা ও সিদ্ধান্ত গ্রহণ প্রক্রিয়া</li></ul></details>
+<h2 id="making-decisions-in-statistics">৭.১ পরিসংখ্যানে সিদ্ধান্ত গ্রহণ</h2>
+<p><strong>পরিসংখ্যানিক অনুকল্প</strong> (statistical hypothesis) হলো সমগ্রকের পরামিতি সম্পর্কে একটি বিবৃতি। <strong>শূন্য অনুকল্প (H₀)</strong> বলে কোনো প্রভাব বা পার্থক্য নেই (μ₁ = μ₂); <strong>বিকল্প অনুকল্প (H₁)</strong> বলে প্রভাব বিদ্যমান (μ₁ ≠ μ₂, দ্বিপার্শ্বিক; অথবা μ₁ &gt; μ₂, একপার্শ্বিক)। যেহেতু সিদ্ধান্তগুলো নমুনার ওপর ভিত্তি করে নেওয়া হয়, সেহেতু এগুলোতে ত্রুটির ঝুঁকি থাকে।</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>সিদ্ধান্ত</strong></th>
+<th><strong>H₀ প্রকৃতপক্ষে সত্য</strong></th>
+<th><strong>H₀ প্রকৃতপক্ষে মিথ্যা</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>H₀ প্রত্যাখ্যান</strong></td>
+<td><strong>প্রথম প্রকারের ত্রুটি (Type I error)</strong> (সম্ভাবনা α, "মিথ্যা ধনাত্মক")</td>
+<td>সঠিক (ক্ষমতা = 1 − β)</td>
+</tr>
+<tr class="even">
+<td><strong>H₀ বহাল রাখুন</strong></td>
+<td>সঠিক (1 − α)</td>
+<td><strong>দ্বিতীয় প্রকারের ত্রুটি (Type II error)</strong> (সম্ভাবনা β, "মিথ্যা ঋণাত্মক")</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ১৫.</strong> <em>পরিসংখ্যানিক সিদ্ধান্তে নির্ভুলতা ও ত্রুটি</em></p>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image10.png"/></p>
+<p><strong>চিত্র ১০.</strong> <em>প্রথম ও দ্বিতীয় প্রকারের ত্রুটি এবং সংকট অঞ্চল</em></p>
+<p><strong>ক্ষমতা</strong> (power) বৃদ্ধিকারী উপাদান: বৃহত্তর নমুনার আকার, বৃহত্তর প্রভাবের আকার, উচ্চতর α, একপার্শ্বিক অভীক্ষা (যৌক্তিক হলে), কম বিচলনশীলতা (নির্ভরযোগ্য পরিমাপ, সমজাতীয় নমুনা), এবং মিলিত বা পুনরাবৃত্ত-পরিমাপ নকশা।</p>
+<h2 id="procedure-for-hypothesis-testing">৭.২ অনুকল্প যাচাইয়ের পদ্ধতি</h2>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image11.png"/></p>
+<p><strong>চিত্র ১১.</strong> <em>অনুকল্প যাচাইয়ের ধাপসমূহ</em></p>
+<h2 id="parametric-approach">৭.৩ প্যারামেট্রিক উপাগম</h2>
+<p><strong>প্যারামেট্রিক অভীক্ষা</strong> (parametric tests) সমগ্রকের পরামিতি ও বিন্যাস সম্পর্কে কিছু পূর্বশর্ত ধরে নেয়: ব্যবধান/অনুপাত স্কেলের DV, পরিমিততা (বা বড় n), ভেদাঙ্কের সমতা, স্বাধীনতা। পূর্বশর্তগুলো পূরণ হলে এগুলো অধিক ক্ষমতাসম্পন্ন।</p>
+<h3 id="t-z-and-f-statistics">t, Z ও F নমুনামান</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>অভীক্ষা</strong></th>
+<th><strong>ব্যবহার</strong></th>
+<th><strong>সূত্র</strong></th>
+<th><strong>df</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>গড়ের জন্য Z-অভীক্ষা</strong></td>
+<td>বড় নমুনা বা জ্ঞাত σ</td>
+<td>z = (x̄ − μ) / (σ/√n)</td>
+<td>—</td>
+</tr>
+<tr class="even">
+<td><strong>একনমুনা t</strong></td>
+<td>x̄-কে একটি অনুকল্পিত মানের সঙ্গে তুলনা</td>
+<td>t = (x̄ − μ) / (s/√n)</td>
+<td>n − 1</td>
+</tr>
+<tr class="odd">
+<td><strong>স্বাধীন t</strong></td>
+<td>দুটি স্বাধীন গড়</td>
+<td>t = (x̄₁ − x̄₂) / s_diff, যেখানে s_diff সম্মিলিত ভেদাঙ্ক থেকে নির্ণীত</td>
+<td>n₁ + n₂ − 2</td>
+</tr>
+<tr class="even">
+<td><strong>জোড়াবদ্ধ t</strong></td>
+<td>দুটি সম্পর্কিত গড়</td>
+<td>t = d̄ / (s_d / √n)</td>
+<td>n − 1</td>
+</tr>
+<tr class="odd">
+<td><strong>F-অভীক্ষা</strong></td>
+<td>দুটি ভেদাঙ্কের অনুপাত; ANOVA</td>
+<td>F = s₁² / s₂² অথবা MS_between / MS_within</td>
+<td>(df₁, df₂)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ১৬.</strong> <em>t, Z ও F অভীক্ষা</em></p>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>জোড়াবদ্ধ t-test: একটি ধ্বনিভিত্তিক পঠন (phonics) কার্যক্রমের আগে ও পরে ৮ জন শিক্ষার্থীর পঠন স্কোর:</p></div>
+<div class="table-wrap"><table style="width:100%;">
+<thead>
+<tr class="header">
+<th><strong>শিক্ষার্থী</strong></th>
+<th><strong>1</strong></th>
+<th><strong>2</strong></th>
+<th><strong>3</strong></th>
+<th><strong>4</strong></th>
+<th><strong>5</strong></th>
+<th><strong>6</strong></th>
+<th><strong>7</strong></th>
+<th><strong>8</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>পূর্ব</strong></td>
+<td>10</td>
+<td>12</td>
+<td>9</td>
+<td>14</td>
+<td>11</td>
+<td>13</td>
+<td>8</td>
+<td>15</td>
+</tr>
+<tr class="even">
+<td><strong>পরবর্তী</strong></td>
+<td>13</td>
+<td>14</td>
+<td>9</td>
+<td>18</td>
+<td>12</td>
+<td>17</td>
+<td>11</td>
+<td>14</td>
+</tr>
+<tr class="odd">
+<td><strong>d = Post − Pre</strong></td>
+<td>3</td>
+<td>2</td>
+<td>0</td>
+<td>4</td>
+<td>1</td>
+<td>4</td>
+<td>3</td>
+<td>−1</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ১৭.</strong> <em>জোড়াবদ্ধ t-test-এর উপাত্ত</em></p>
+<p>d̄ = 16/8 = <strong>2.0</strong>; s_d = 1.85; SE = 1.85/√8 = 0.655; t = 2.0/0.655 = <strong>3.06</strong>, df = 7। সংকট t (α = .05, দ্বিপার্শ্বিক, df = 7) = 2.365। যেহেতু 3.06 &gt; 2.365, সেহেতু H₀ প্রত্যাখ্যাত হলো: পঠন স্কোর তাৎপর্যপূর্ণভাবে উন্নত হয়েছে। প্রভাবের আকার d = d̄/s_d = 2.0/1.85 = <strong>1.08</strong> (বড়)।</p>
+<h3 id="analysis-of-variance-anova">ভেদাঙ্ক বিশ্লেষণ (ANOVA)</h3>
+<p>ANOVA (R. A. Fisher) মোট ভেদাঙ্ককে <strong>দলান্তর</strong> ও <strong>দলাভ্যন্তর</strong> উপাংশে বিভক্ত করে তিন বা ততোধিক গড়ের মধ্যে পার্থক্য যাচাই করে। এর পরিবর্তে একাধিক t-test ব্যবহার করলে প্রথম প্রকারের ত্রুটির হার বেড়ে যায় (α = .05-এ তিনটি অভীক্ষা করলে সমষ্টিগত ত্রুটি ≈ 1 − 0.95³ = .14)।</p>
+<div class="box box-note"><p>SS_total = SS_between + SS_within</p>
+<p>SS_between = Σ nⱼ(x̄ⱼ − x̄_G)² ; SS_within = ΣΣ(x − x̄ⱼ)²</p>
+<p>MS = SS / df ; F = MS_between / MS_within</p>
+<p>df_between = k − 1 ; df_within = N − k</p></div>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>একমুখী ANOVA: তিনটি পদ্ধতিতে শিক্ষাপ্রাপ্ত শিক্ষার্থীদের স্কোর (প্রতিটিতে n = 5): পদ্ধতি A: 6, 8, 7, 9, 10 (গড় 8); পদ্ধতি B: 4, 5, 6, 5, 5 (গড় 5); পদ্ধতি C: 7, 9, 8, 8, 8 (গড় 8)। সামগ্রিক গড় = 7।</p></div>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>উৎস</strong></th>
+<th><strong>SS</strong></th>
+<th><strong>df</strong></th>
+<th><strong>MS</strong></th>
+<th><strong>F</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>দলান্তর</strong></td>
+<td>30</td>
+<td>2</td>
+<td>15.00</td>
+<td>12.86</td>
+</tr>
+<tr class="even">
+<td><strong>দলাভ্যন্তর</strong></td>
+<td>14</td>
+<td>12</td>
+<td>1.17</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><strong>মোট</strong></td>
+<td>44</td>
+<td>14</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ১৮.</strong> <em>ANOVA সারসংক্ষেপ সারণি</em></p>
+<p>α = .05-এ সংকট F(2, 12) = 3.89। যেহেতু 12.86 &gt; 3.89, সেহেতু পদ্ধতিগুলোর গড় তাৎপর্যপূর্ণভাবে ভিন্ন। প্রভাবের আকার η² = SS_between / SS_total = 30/44 = <strong>0.68</strong>। এরপর <strong>পরবর্তী (post hoc) অভীক্ষা</strong> (Tukey HSD, Scheffé, Bonferroni) দ্বারা কোন জোড়াগুলো ভিন্ন তা চিহ্নিত করা হয় (এখানে B, A ও C থেকে ভিন্ন)।</p>
+<h3 id="two-way-and-multi-factor-anova">দ্বিমুখী ও বহু-উপাদানবিশিষ্ট ANOVA</h3>
+<p><strong>দ্বিমুখী ANOVA</strong> একসঙ্গে দুটি স্বাধীন চলক (উপাদান) পরীক্ষা করে, যেমন শিক্ষাদান পদ্ধতি (A, B) × অবস্থান (শহর, গ্রাম)। এটি দুটি <strong>প্রধান প্রভাব</strong> এবং তাদের <strong>মিথস্ক্রিয়া</strong> (একটি উপাদানের প্রভাব অন্যটির স্তরের ওপর নির্ভর করে কি না) যাচাই করে।</p>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image12.png"/></p>
+<p><strong>চিত্র ১২.</strong> <em>দ্বিমুখী ANOVA-তে মিথস্ক্রিয়া: সমান্তরাল রেখা মিথস্ক্রিয়ার অনুপস্থিতি নির্দেশ করে; পরস্পরছেদী রেখা মিথস্ক্রিয়া নির্দেশ করে</em></p>
+<p><strong>বহু-উপাদানবিশিষ্ট (ফ্যাক্টোরিয়াল) ANOVA</strong> এটিকে তিন বা ততোধিক উপাদানে সম্প্রসারিত করে (যেমন, পদ্ধতি × জেন্ডার × অবস্থান)। পুনরাবৃত্ত-পরিমাপ ANOVA একই অংশগ্রহণকারীদের একাধিকবার পরিমাপের ক্ষেত্রে ব্যবহৃত হয়; MANOVA একাধিক নির্ভরশীল চলকের ক্ষেত্রে ব্যবহৃত হয়।</p>
+<h3 id="analysis-of-covariance-ancova">সহভেদাঙ্ক বিশ্লেষণ (ANCOVA)</h3>
+<p><strong>ANCOVA</strong> ANOVA-কে নির্ভরণের সঙ্গে সমন্বিত করে: এটি এক বা একাধিক <strong>সহচলক</strong> (covariate; যেমন, প্রাক-অভীক্ষার স্কোর, IQ) পরিসংখ্যানিকভাবে সমন্বয় করার পর DV-তে দলগুলোর গড় তুলনা করে। এটি ক্ষমতা বাড়ায় এবং প্রাথমিক পার্থক্যজনিত পক্ষপাত কমায়, বিশেষত অখণ্ড শ্রেণি নিয়ে পরিচালিত আধা-পরীক্ষণে। অতিরিক্ত পূর্বশর্ত: সহচলক ও DV-এর মধ্যে রৈখিক সম্পর্ক, এবং দলগুলোর মধ্যে <strong>নির্ভরণ ঢালের সমতা</strong>। একমুখী, দ্বিমুখী ও বহু-উপাদানবিশিষ্ট ANCOVA একই যুক্তি অনুসরণ করে যেমনটি ANOVA করে।</p>
+<h2 id="non-parametric-approach">৭.৪ নন-প্যারামেট্রিক উপাগম</h2>
+<p><strong>নন-প্যারামেট্রিক (বিন্যাসমুক্ত) অভীক্ষা</strong> সমগ্রকের বিন্যাস সম্পর্কে কম পূর্বশর্ত ধরে নেয়। এগুলো নামসূচক বা ক্রমসূচক উপাত্ত, ছোট নমুনা, বঙ্কিম উপাত্ত বা বহিঃস্থ মানের ক্ষেত্রে ব্যবহৃত হয়। প্যারামেট্রিক পূর্বশর্তগুলো পূরণ হলে এগুলো প্যারামেট্রিক অভীক্ষার চেয়ে কম ক্ষমতাসম্পন্ন।</p>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>পরিস্থিতি</strong></th>
+<th><strong>অভীক্ষা</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>একটি নমুনা, নামসূচক</strong></td>
+<td>কাই-বর্গ সুসংগতি অভীক্ষা; দ্বিপদী অভীক্ষা</td>
+</tr>
+<tr class="even">
+<td><strong>দুটি স্বাধীন নমুনা, ক্রমসূচক</strong></td>
+<td>Wilcoxon ক্রম-যোগফল (rank-sum) / Mann-Whitney U</td>
+</tr>
+<tr class="odd">
+<td><strong>দুটি সম্পর্কিত নমুনা, ক্রমসূচক</strong></td>
+<td>Wilcoxon matched-pairs signed-ranks (T); চিহ্ন অভীক্ষা</td>
+</tr>
+<tr class="even">
+<td><strong>তিন বা ততোধিক স্বাধীন নমুনা</strong></td>
+<td>Kruskal-Wallis H</td>
+</tr>
+<tr class="odd">
+<td><strong>তিন বা ততোধিক সম্পর্কিত নমুনা</strong></td>
+<td>ফ্রিডম্যান টেস্ট (Friedman test)</td>
+</tr>
+<tr class="even">
+<td><strong>সংশ্লিষ্টতা, নামসূচক</strong></td>
+<td>কাই-বর্গ স্বাধীনতার অভীক্ষা; ফাই; Cramér-এর V</td>
+</tr>
+<tr class="odd">
+<td><strong>সংশ্লিষ্টতা, ক্রমসূচক</strong></td>
+<td>Spearman's rho; Kendall's tau</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ১৯.</strong> <em>নন-প্যারামেট্রিক অভীক্ষার প্রকারভেদ</em></p>
+<h3 id="wilcoxon-rank-sum-test-mann-whitney-u">Wilcoxon ক্রম-যোগফল অভীক্ষা (rank-sum test) (Mann-Whitney U)</h3>
+<p>সকল স্কোরকে একত্রে ক্রম দিয়ে এবং ক্রম-যোগফলের তুলনা করে দুটি স্বাধীন দলের মধ্যে তুলনা করে।</p>
+<div class="box box-note"><p>U₁ = R₁ − n₁(n₁ + 1)/2 ; U₂ = R₂ − n₂(n₂ + 1)/2</p>
+<p>U = U₁ ও U₂-এর মধ্যে ছোটটি ; যাচাই: U₁ + U₂ = n₁n₂</p></div>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>সৃজনশীলতা স্কোর: দল A (আর্ট ক্লাব) 12, 15, 18, 20, 22; দল B (কোনো ক্লাব নয়) 8, 10, 11, 14, 16। দশটি স্কোরকে একত্রে ক্রম দিলে: B-এর 8, 10, 11 পায় ক্রম 1, 2, 3; A-এর 12 পায় 4; B-এর 14 পায় 5; A-এর 15 পায় 6; B-এর 16 পায় 7; A-এর 18, 20, 22 পায় 8, 9, 10। R_A = 37, R_B = 18। U_A = 37 − 15 = 22; U_B = 18 − 15 = 3; <strong>U = 3</strong>। সংকট U (n₁ = n₂ = 5, α = .05 দ্বিপার্শ্বিক) = 2। যেহেতু 3 &gt; 2, সেহেতু H₀ বহাল থাকে (p ≈ .056): এত ছোট দলের ক্ষেত্রে পার্থক্যটি তাৎপর্যপূর্ণ নয়।</p></div>
+<h3 id="wilcoxon-matched-pairs-signed-ranks-test-t">Wilcoxon মিলিত-জোড়া চিহ্নিত-ক্রম অভীক্ষা (matched-pairs signed-ranks test) (T)</h3>
+<p>দুটি সম্পর্কিত নমুনার জন্য: পার্থক্যগুলো নির্ণয় করুন, শূন্য পার্থক্যগুলো বাদ দিন, পরম পার্থক্যগুলোকে ক্রম দিন, চিহ্ন যুক্ত করুন এবং ধনাত্মক ও ঋণাত্মক ক্রমগুলোর যোগফল নির্ণয় করুন; T = ছোট যোগফলটি।</p>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>ওপরের পূর্ব-পরবর্তী পঠন উপাত্ত ব্যবহার করে: পার্থক্যগুলো 3, 2, 0, 4, 1, 4, 3, −1। শূন্যটি বাদ দিন (n = 7)। পরম মানগুলোর ক্রম: 1, 1 → ক্রম 1.5, 1.5; 2 → 3; 3, 3 → 4.5, 4.5; 4, 4 → 6.5, 6.5। একমাত্র ঋণাত্মক পার্থক্যটির (−1) ক্রম 1.5। T⁻ = 1.5; T⁺ = 26.5; <strong>T = 1.5</strong>। সংকট T (n = 7, α = .05 দ্বিপার্শ্বিক) = 2। যেহেতু 1.5 ≤ 2, সেহেতু H₀ প্রত্যাখ্যাত হয় (p ≈ .047), যা জোড়াবদ্ধ t-test-এর ফলাফলের সঙ্গে সংগতিপূর্ণ।</p></div>
+<h3 id="kruskal-wallis-test">Kruskal-Wallis অভীক্ষা</h3>
+<p>তিন বা ততোধিক স্বাধীন দলের জন্য একমুখী ANOVA-এর নন-প্যারামেট্রিক সমতুল্য।</p>
+<div class="box box-note">H = [12 / N(N + 1)] Σ (Rⱼ² / nⱼ) − 3(N + 1), df = k − 1 (কাই-বর্গের সঙ্গে তুলনা করুন)</div>
+<p>ওপরের তিন-পদ্ধতির উপাত্তের জন্য H = 9.29 (সমমানের ক্রমের জন্য সংশোধিত) &gt; χ²(2) সংকট মান 5.99, সুতরাং দলগুলো তাৎপর্যপূর্ণভাবে ভিন্ন।</p>
+<h3 id="chi-square-χ²-test">কাই-বর্গ (χ²) অভীক্ষা</h3>
+<div class="box box-def"><div class="box-label">সংজ্ঞা</div>
+<p><strong>কাই-বর্গ অভীক্ষা (chi-square test):</strong> একটি নন-প্যারামেট্রিক অভীক্ষা যা <strong>পর্যবেক্ষিত</strong> গণসংখ্যাকে H₀-এর অধীনে <strong>প্রত্যাশিত</strong> গণসংখ্যার সঙ্গে তুলনা করে। χ² = Σ (O − E)² / E। এটি সুসংগতি অভীক্ষা (একটি চলক) এবং স্বাধীনতার অভীক্ষা (একটি আসঙ্গ সারণিতে দুটি চলক) হিসেবে ব্যবহৃত হয়।</p></div>
+<p><strong>সীমাবদ্ধতা:</strong> গণসংখ্যা প্রয়োজন (শতকরা হার বা গড় নয়); পর্যবেক্ষণগুলো স্বাধীন হতে হবে; প্রতিটি ঘরে প্রত্যাশিত গণসংখ্যা সাধারণত অন্তত ৫ হওয়া উচিত (অন্যথায় শ্রেণিগুলো একত্র করুন বা Fisher-এর যথাযথ অভীক্ষা (exact test) ব্যবহার করুন); নমুনার আকারের প্রতি সংবেদনশীল; এটি সংশ্লিষ্টতা দেখায়, কিন্তু এর শক্তি বা দিক দেখায় না (ফাই বা Cramér-এর V ব্যবহার করুন)।</p>
+<p>#### সুসংগতি অভীক্ষা (goodness-of-fit test) হিসেবে কাই-বর্গ</p>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>60 জন HSC শিক্ষার্থী তিনটি শাখার মধ্যে একটি বেছে নেয়। H₀: পছন্দগুলো সমানভাবে বণ্টিত। পর্যবেক্ষিত: বিজ্ঞান 28, মানবিক 18, ব্যবসায় শিক্ষা 14। প্রত্যাশিত = প্রতিটিতে 20। χ² = (28 − 20)²/20 + (18 − 20)²/20 + (14 − 20)²/20 = 3.2 + 0.2 + 1.8 = <strong>5.20</strong>, df = 2। সংকট মান = 5.99। যেহেতু 5.20 &lt; 5.99, সেহেতু H₀ বহাল থাকে (p ≈ .074)।</p></div>
+<p>#### আসঙ্গ সারণি ও ধারাবাহিকতার জন্য Yates-এর সংশোধন</p>
+<p>2 × 2 সারণির ক্ষেত্রে (df = 1), বিশেষত প্রত্যাশিত গণসংখ্যা ছোট হলে, বিচ্ছিন্ন গণনার জন্য অবিচ্ছিন্ন বিন্যাস ব্যবহারের সমন্বয় হিসেবে <strong>Yates-এর সংশোধন</strong> প্রতিটি |O − E| থেকে 0.5 বিয়োগ করে।</p>
+<div class="box box-note"><p>Yates: χ² = Σ (|O − E| − 0.5)² / E</p>
+<p>a, b, c, d ঘরবিশিষ্ট 2 × 2 সারণির সংক্ষিপ্ত সূত্র: χ² = N(|ad − bc| − N/2)² / [(a + b)(c + d)(a + c)(b + d)]</p></div>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>40 জন শিক্ষার্থী: প্রতিকারমূলক ক্লাসে অংশ নেওয়া 20 জনের মধ্যে 12 জন পাস ও 8 জন ফেল করেছে; অংশ না নেওয়া 20 জনের মধ্যে 5 জন পাস ও 15 জন ফেল করেছে। সংশোধন ছাড়া: χ² = 40(12 × 15 − 8 × 5)² / (20 × 20 × 17 × 23) = 40 × 19,600 / 156,400 = <strong>5.01</strong>। Yates-এর সংশোধনসহ: χ² = 40(|180 − 40| − 20)² / 156,400 = 40 × 14,400 / 156,400 = <strong>3.68</strong>। সংকট মান (df = 1, α = .05) = 3.84। সংশোধনহীন অভীক্ষাটি তাৎপর্যপূর্ণ, কিন্তু সংশোধিতটি নয়: এটি মনে করিয়ে দেয় যে ছোট নমুনার ক্ষেত্রে সতর্কতা প্রয়োজন (এখানে Fisher-এর যথাযথ অভীক্ষা অধিকতর উপযুক্ত)।</p></div>
+<p>#### কাই-বর্গ স্বাধীনতার অভীক্ষা</p>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>100 জন শিক্ষার্থীকে (50 জন পুরুষ, 50 জন নারী) জিজ্ঞেস করা হলো তারা অনলাইন ক্লাস পছন্দ করে কি না। পুরুষ: 30 জন হ্যাঁ, 20 জন না; নারী: 20 জন হ্যাঁ, 30 জন না। প্রতিটি ঘরের প্রত্যাশিত মান = (50 × 50)/100 = 25। χ² = 4 × (5²/25) = <strong>4.00</strong>, df = 1 &gt; 3.84, সুতরাং পছন্দ জেন্ডারের সঙ্গে সংশ্লিষ্ট (সংশোধনহীন)। Cramér-এর V = √(χ²/N) = √0.04 = <strong>0.20</strong> (দুর্বল থেকে মাঝারি সংশ্লিষ্টতা)।</p></div>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>গবেষণা প্রশ্ন</strong></th>
+<th><strong>DV-এর স্কেল</strong></th>
+<th><strong>দল</strong></th>
+<th><strong>অভীক্ষা</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>পার্থক্য, ২টি স্বাধীন দল</strong></td>
+<td>ব্যবধান স্কেল, পরিমিত</td>
+<td>2</td>
+<td>স্বাধীন t</td>
+</tr>
+<tr class="even">
+<td><strong>পার্থক্য, ২টি স্বাধীন দল</strong></td>
+<td>ক্রমসূচক / অপরিমিত</td>
+<td>2</td>
+<td>Mann-Whitney U</td>
+</tr>
+<tr class="odd">
+<td><strong>পার্থক্য, ২টি সম্পর্কিত</strong></td>
+<td>ব্যবধান স্কেল, পরিমিত</td>
+<td>2</td>
+<td>জোড়াবদ্ধ t</td>
+</tr>
+<tr class="even">
+<td><strong>পার্থক্য, ২টি সম্পর্কিত</strong></td>
+<td>ক্রমসূচক / অপরিমিত</td>
+<td>2</td>
+<td>Wilcoxon চিহ্নিত-ক্রম</td>
+</tr>
+<tr class="odd">
+<td><strong>পার্থক্য, ৩+ স্বাধীন</strong></td>
+<td>ব্যবধান স্কেল, পরিমিত</td>
+<td>3+</td>
+<td>একমুখী ANOVA</td>
+</tr>
+<tr class="even">
+<td><strong>পার্থক্য, ৩+ স্বাধীন</strong></td>
+<td>ক্রমসূচক</td>
+<td>3+</td>
+<td>Kruskal-Wallis</td>
+</tr>
+<tr class="odd">
+<td><strong>সহচলক নিয়ন্ত্রণসহ পার্থক্য</strong></td>
+<td>ব্যবধান</td>
+<td>2+</td>
+<td>ANCOVA</td>
+</tr>
+<tr class="even">
+<td><strong>সম্পর্ক (association)</strong></td>
+<td>নামসূচক</td>
+<td>—</td>
+<td>কাই-বর্গ</td>
+</tr>
+<tr class="odd">
+<td><strong>সম্পর্ক</strong></td>
+<td>ব্যবধান / ক্রমসূচক</td>
+<td>—</td>
+<td>Pearson r / Spearman ρ</td>
+</tr>
+<tr class="even">
+<td><strong>পূর্বাভাস</strong></td>
+<td>ব্যবধান</td>
+<td>—</td>
+<td>নির্ভরণ</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ২০.</strong> <em>অভীক্ষা নির্বাচন: দ্রুত সিদ্ধান্ত নির্দেশিকা</em></p>
+<div class="box box-exam"><div class="box-label">পরীক্ষার প্রস্তুতি</div>
+<p>সম্ভাব্য প্রশ্ন: "প্রথম ও দ্বিতীয় প্রকারের ত্রুটি এবং ক্ষমতাকে প্রভাবিতকারী উপাদানগুলো ব্যাখ্যা করুন।" "অনুকল্প যাচাইয়ের ধাপগুলো বর্ণনা করুন।" "প্যারামেট্রিক ও নন-প্যারামেট্রিক অভীক্ষার মধ্যে পার্থক্য করুন।" "একমুখী ANOVA গণনা করে ব্যাখ্যা করুন।" "ANCOVA কী? কখন এটি ব্যবহৃত হয়?" "সুসংগতি অভীক্ষা ও স্বাধীনতার অভীক্ষা হিসেবে কাই-বর্গ অভীক্ষা ব্যাখ্যা করুন; Yates-এর সংশোধন কী?" "Wilcoxon ও Kruskal-Wallis অভীক্ষা ব্যাখ্যা করুন।"</p></div>
+<h1 id="unit-8-prediction-multivariate-analysis">ইউনিট ৮: পূর্বাভাস: বহুচলক বিশ্লেষণ</h1><div aria-label="ইউনিট ৮: পূর্বাভাস: বহুচলক বিশ্লেষণ-এর জন্য সহায়ক উপকরণ" class="unit-tools" role="group"><button aria-label="ইউনিট ৮: পূর্বাভাস: বহুচলক বিশ্লেষণ শুনুন" class="tts-btn" data-target="unit-8-prediction-multivariate-analysis" data-tts="unit" type="button"><span aria-hidden="true">▶</span> এই অধ্যায় শুনুন</button><button aria-label="ইউনিট ৮: পূর্বাভাস: বহুচলক বিশ্লেষণ-এর সারসংক্ষেপ শুনুন" class="tts-btn" data-target="sum-unit-8-prediction-multivariate-analysis" data-tts="summary" type="button"><span aria-hidden="true">▶</span> সারসংক্ষেপ শুনুন</button><button class="done-btn" data-unit="unit-8-prediction-multivariate-analysis" type="button">পড়া শেষ হিসেবে চিহ্নিত করুন</button></div><details class="unit-summary" id="sum-unit-8-prediction-multivariate-analysis"><summary>অধ্যায়ের সারসংক্ষেপ</summary><div class="sum-body"><p>পূর্বাভাস (prediction) ভর্তি ও নির্বাচনে (HSC ফলাফল ও ভর্তি পরীক্ষার স্কোর থেকে বিশ্ববিদ্যালয়ে সাফল্যের পূর্বাভাস), আগাম সতর্কতা ব্যবস্থায় (উপস্থিতি ও কৃতিত্ব থেকে ঝরে পড়ার পূর্বাভাস), নির্দেশনা ও পরামর্শদানে, কার্যক্রম পরিকল্পনায় এবং তত্ত্ব যাচাইয়ে সাহায্য করে। একক পূর্বাভাসে একটি পূর্বাভাসক চলক ব্যবহৃত হয়; বহুগুণ পূর্বাভাসে দুই বা ততোধিক চলক ব্যবহৃত হয়।</p><p><strong>এই অধ্যায়ে আলোচিত বিষয়:</strong> শিক্ষা গবেষণায় পূর্বাভাসের গুরুত্ব; সরল নির্ভরণ; নির্ধারণ সহগ ও প্রাক্কলনের আদর্শ ত্রুটি; বহুগুণ নির্ভরণ।</p></div></details><details class="curriculum" open=""><summary><span class="cur-label">শিক্ষাক্রমে যা বলা হয়েছে</span><span class="cur-unit">ইউনিট ৮: পূর্বাভাস - বহুচলক বিশ্লেষণ · ৫ সংযোগ ঘণ্টা</span></summary><div class="cur-h">শিখনফল</div><p class="cur-lead">এই ইউনিট শেষে শিক্ষার্থীরা যা পারবে</p><ol type="a"><li>গবেষণায় পূর্বাভাসের তাৎপর্য বর্ণনা করতে পারবেন</li><li>গবেষণাকালে পূর্বাভাসের কৌশল ব্যবহার করতে পারবেন</li></ol><div class="cur-h">বিষয়বস্তু</div><ul><li>শিক্ষা গবেষণায় পূর্বাভাসের গুরুত্ব: একক ও বহুগুণ পূর্বাভাস</li><li>পূর্বাভাসের কৌশল: নির্ভরণ বিশ্লেষণ</li></ul><div class="cur-sub">সরল নির্ভরণ:</div><ul><li>ধারণা, নির্ভরণ রেখা, নির্ভরণ রেখার সমীকরণ,</li><li>সর্বোত্তম উপযোগী রেখা, নির্ভরণ সমীকরণ নির্ণয়</li><li>বহুগুণ নির্ভরণ: (i) নির্ভরশীল চলকের পূর্বাভাস এবং (ii) প্রভাব নিরূপণ</li></ul><div class="cur-sub">স্বাধীন চলকসমূহের</div><ul><li>নির্ধারণ সহগ, প্রাক্কলনের আদর্শ ত্রুটি</li></ul></details>
+<h2 id="importance-of-prediction-in-educational-research">৮.১ শিক্ষা গবেষণায় পূর্বাভাসের গুরুত্ব</h2>
+<p>পূর্বাভাস (prediction) ভর্তি ও নির্বাচনে (HSC ফলাফল ও ভর্তি পরীক্ষার স্কোর থেকে বিশ্ববিদ্যালয়ে সাফল্যের পূর্বাভাস), আগাম সতর্কতা ব্যবস্থায় (উপস্থিতি ও কৃতিত্ব থেকে ঝরে পড়ার পূর্বাভাস), নির্দেশনা ও পরামর্শদানে, কার্যক্রম পরিকল্পনায় এবং তত্ত্ব যাচাইয়ে সাহায্য করে। <strong>একক পূর্বাভাসে</strong> একটি পূর্বাভাসক চলক ব্যবহৃত হয়; <strong>বহুগুণ পূর্বাভাসে</strong> দুই বা ততোধিক চলক ব্যবহৃত হয়।</p>
+<h2 id="simple-regression">৮.২ সরল নির্ভরণ</h2>
+<p><strong>ধারণা:</strong> সরল রৈখিক নির্ভরণ (simple linear regression) একটি সরলরেখার মাধ্যমে একটি পূর্বাভাসক (X) ও একটি মানদণ্ড চলকের (Y) মধ্যকার সম্পর্কের মডেল তৈরি করে।</p>
+<div class="box box-note"><p>নির্ভরণ সমীকরণ: Ŷ = a + bX</p>
+<p>b = Σxy / Σx² (বিচ্যুতি রূপ) = r (s_Y / s_X)</p>
+<p>a = Ȳ − b X̄</p></div>
+<p><strong>নির্ভরণ রেখা</strong> (সর্বোত্তম উপযোগী রেখা) <strong>ন্যূনতম বর্গ মানদণ্ড</strong> (least-squares criterion) দ্বারা নির্ধারিত হয়: এটি অবশেষের বর্গের যোগফল Σ(Y − Ŷ)² ন্যূনতম করে।</p>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>ইউনিট ৪-এর ৬ জন শিক্ষার্থীর উপাত্ত ব্যবহার করে (Σxy = 425, Σx² = 437.5, X̄ = 57.5, Ȳ = 53): b = 425 / 437.5 = <strong>0.971</strong>; a = 53 − 0.971 × 57.5 = <strong>−2.86</strong>। নির্ভরণ সমীকরণ: Ŷ = −2.86 + 0.971X। শ্রেণি-অভীক্ষায় 62 পাওয়া একজন শিক্ষার্থী চূড়ান্ত পরীক্ষায় −2.86 + 60.20 = <strong>57.3</strong> পাবে বলে পূর্বাভাস দেওয়া যায়।</p></div>
+<p><img alt="চিত্র" loading="lazy" src="media/EER580_Statistics_in_Educational_Research/media/image13.png"/></p>
+<p><strong>চিত্র ১৩.</strong> <em>নির্ভরণ রেখা, পূর্বাভাসিত মান ও অবশেষ</em></p>
+<h2 id="coefficient-of-determination-and-standard-error-of-estimate">৮.৩ নির্ধারণ সহগ ও প্রাক্কলনের আদর্শ ত্রুটি</h2>
+<div class="box box-note"><p>নির্ধারণ সহগ R² (সরল নির্ভরণে = r²) = SS_regression / SS_total</p>
+<p>প্রাক্কলনের আদর্শ ত্রুটি SEE = √[Σ(Y − Ŷ)² / (N − 2)] = s_Y √(1 − r²) × √[(N − 1)/(N − 2)]</p></div>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>উদাহরণটিতে r = 0.954, সুতরাং r² = <strong>0.91</strong>: চূড়ান্ত স্কোরের ভেদাঙ্কের 91% শ্রেণি-অভীক্ষার স্কোর দ্বারা ব্যাখ্যাত হয়। অবশেষের বর্গের যোগফল 41.14, সুতরাং SEE = √(41.14 / 4) = <strong>3.21</strong> নম্বর: পূর্বাভাসগুলো সাধারণত প্রায় ±3.2 নম্বরের মধ্যে থাকে (অবশেষ পরিমিত ধরে নিলে প্রায় 68% ±1 SEE-এর মধ্যে)।</p></div>
+<h2 id="multiple-regression">৮.৪ বহুগুণ নির্ভরণ</h2>
+<p><strong>বহুগুণ নির্ভরণ</strong> (multiple regression) দুই বা ততোধিক পূর্বাভাসক চলক থেকে Y-এর পূর্বাভাস দেয়।</p>
+<div class="box box-note">Ŷ = b₀ + b₁X₁ + b₂X₂ + ... + bₖXₖ</div>
+<p>দুটি ব্যবহার:</p>
+<blockquote class="mcq-options">
+<p><strong>১.</strong> <strong>নির্ভরশীল চলকের পূর্বাভাস:</strong> যেমন, HSC GPA, ভর্তি পরীক্ষার স্কোর ও ইংরেজি দক্ষতা থেকে বিশ্ববিদ্যালয়ের প্রথম বর্ষের GPA-এর পূর্বাভাস।</p>
+<p><strong>২.</strong> <strong>স্বাধীন চলকসমূহের প্রভাব নিরূপণ:</strong> আংশিক নির্ভরণ সহগ bⱼ দেখায় যে <strong>অন্যান্য পূর্বাভাসক চলক স্থির রেখে</strong> Xⱼ-এ এক একক পরিবর্তনের ফলে Y-এ কতটা পরিবর্তন ঘটে। আদর্শায়িত সহগ (β) পূর্বাভাসক চলকগুলোর আপেক্ষিক গুরুত্ব তুলনার সুযোগ দেয়।</p>
+</blockquote>
+<div class="box box-example"><div class="box-label">সমাধানকৃত উদাহরণ</div>
+<p>দৃষ্টান্তমূলক আউটপুট: Ŷ(SSC গণিত স্কোর) = 22.5 + 0.45(উপস্থিতি %) + 3.2(দৈনিক বাড়িতে পড়ার ঘণ্টা) + 4.8(মায়ের শিক্ষা, বছর ÷ 4)। R² = .38, F(3, 296) = 60.3, p &lt; .001। ব্যাখ্যা: তিনটি পূর্বাভাসক চলক একত্রে গণিত স্কোরের ভেদাঙ্কের 38% ব্যাখ্যা করে। অন্যগুলো স্থির রাখলে, উপস্থিতির প্রতিটি অতিরিক্ত শতাংশ বিন্দু 0.45 অধিক নম্বরের সঙ্গে সংশ্লিষ্ট; বাড়িতে পড়ার প্রতিটি অতিরিক্ত দৈনিক ঘণ্টা 3.2 অধিক নম্বরের সঙ্গে সংশ্লিষ্ট। (সংখ্যাগুলো কেবল দৃষ্টান্তমূলক।)</p></div>
+<div class="table-wrap"><table>
+<thead>
+<tr class="header">
+<th><strong>ধারণা</strong></th>
+<th><strong>অর্থ</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>বহুগুণ সহসম্বন্ধ (R)</strong></td>
+<td>পর্যবেক্ষিত Y ও পূর্বাভাসিত Ŷ-এর মধ্যে সহসম্বন্ধ</td>
+</tr>
+<tr class="even">
+<td><strong>R²</strong></td>
+<td>সকল পূর্বাভাসক চলক দ্বারা ব্যাখ্যাত Y-এর ভেদাঙ্কের অনুপাত</td>
+</tr>
+<tr class="odd">
+<td><strong>সমন্বিত R²</strong></td>
+<td>পূর্বাভাসক চলকের সংখ্যা ও নমুনার আকারের জন্য সংশোধিত R²</td>
+</tr>
+<tr class="even">
+<td><strong>মডেলের জন্য F-অভীক্ষা</strong></td>
+<td>R² শূন্যের চেয়ে তাৎপর্যপূর্ণভাবে বড় কি না তা যাচাই করে</td>
+</tr>
+<tr class="odd">
+<td><strong>সহগসমূহের জন্য t-অভীক্ষা</strong></td>
+<td>প্রতিটি পূর্বাভাসক চলক তাৎপর্যপূর্ণ অবদান রাখে কি না তা যাচাই করে</td>
+</tr>
+<tr class="even">
+<td><strong>আদর্শায়িত β</strong></td>
+<td>SD-এককে প্রকাশিত সহগ; আপেক্ষিক গুরুত্বের তুলনা</td>
+</tr>
+<tr class="odd">
+<td><strong>বহুরৈখিকতা (multicollinearity)</strong></td>
+<td>পূর্বাভাসক চলকগুলোর মধ্যে উচ্চ সহসম্বন্ধ; SE বাড়িয়ে দেয় (VIF &gt; 10 বা tolerance &lt; .1 যাচাই করুন)</td>
+</tr>
+<tr class="even">
+<td><strong>অন্তর্ভুক্তির পদ্ধতি</strong></td>
+<td>Enter (যুগপৎ), ক্রমোচ্চ (তত্ত্বভিত্তিক ব্লক), ধাপে ধাপে বা stepwise (পরিসংখ্যানভিত্তিক, সমালোচিত)</td>
+</tr>
+<tr class="odd">
+<td><strong>পূর্বশর্ত</strong></td>
+<td>রৈখিকতা, ত্রুটির স্বাধীনতা (Durbin-Watson), সমভেদাঙ্কতা, অবশেষের পরিমিততা, কোনো প্রভাবশালী বহিঃস্থ মান নেই (Cook-এর দূরত্ব)</td>
+</tr>
+<tr class="even">
+<td><strong>নমুনার আকার</strong></td>
+<td>R² যাচাইয়ের জন্য সাধারণ নিয়ম N ≥ 50 + 8k (Green, 1991), যেখানে k হলো পূর্বাভাসক চলকের সংখ্যা</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>সারণি ২১.</strong> <em>বহুগুণ নির্ভরণের মূল ধারণাসমূহ</em></p>
+<div class="box box-critical"><div class="box-label">সমালোচনামূলক দৃষ্টিভঙ্গি</div>
+<p>গবেষণা নকশা কার্যকারণ অনুমান সমর্থন না করলে নির্ভরণ কেবল পূর্বাভাস ও সংশ্লিষ্টতা দেখায়, কার্যকারণ নয়। ধাপে ধাপে (stepwise) নির্বাচন দৈবক্রমের সুযোগ নেয় বলে তা নিরুৎসাহিত করা হয়; তত্ত্বনির্ভর ক্রমোচ্চ নির্ভরণ অধিকতর গ্রহণযোগ্য। বিদ্যালয়ের মধ্যে নিহিত শিক্ষার্থীদের ক্ষেত্রে বহুস্তরীয় মডেল আদর্শ ত্রুটির অবমূল্যায়ন এড়ায়।</p></div>
+<div class="box box-tip"><div class="box-label">পড়ার কৌশল</div><p>JASP বা jamovi-এর মতো বিনামূল্যের সফটওয়্যার (মেনুভিত্তিক, APA-রীতির আউটপুট) এবং আরও এগোতে চাইলে R ব্যবহার করে সম্পূর্ণ কর্মপ্রবাহ অনুশীলন করুন: উপাত্ত প্রবেশ করান, লেখচিত্রের মাধ্যমে পূর্বশর্ত যাচাই করুন, বিশ্লেষণ চালান এবং APA-রীতিতে ফলাফলের একটি অনুচ্ছেদ লিখুন। আউটপুট সারণির প্রতিটি সংখ্যা ব্যাখ্যা করতে পারছেন কি না নিশ্চিত হোন।</p></div>
+<div class="box box-exam"><div class="box-label">পরীক্ষার প্রস্তুতি</div>
+<p>সম্ভাব্য প্রশ্ন: "শিক্ষা গবেষণায় পূর্বাভাসের গুরুত্ব ব্যাখ্যা করুন।" "প্রদত্ত উপাত্তে একটি নির্ভরণ রেখা স্থাপন করুন এবং প্রদত্ত X-এর জন্য Y-এর পূর্বাভাস দিন।" "নির্ধারণ সহগ ও প্রাক্কলনের আদর্শ ত্রুটি ব্যাখ্যা করুন।" "সরল ও বহুগুণ নির্ভরণের মধ্যে পার্থক্য করুন; একটি বহুগুণ নির্ভরণ আউটপুট ব্যাখ্যা করুন।"</p></div>
+<h1 id="reading-list">পাঠতালিকা</h1><div aria-label="পাঠতালিকার টুলস" class="unit-tools" role="group"><button aria-label="পাঠতালিকা শুনুন" class="tts-btn" data-target="reading-list" data-tts="unit" type="button"><span aria-hidden="true">▶</span> এই অধ্যায় শুনুন</button><button class="done-btn" data-unit="reading-list" type="button">পড়া শেষ হিসেবে চিহ্নিত করুন</button></div><h2 id="reading-list-curriculum">শিক্ষাক্রমে সুপারিশকৃত</h2><p class="rl-note">অফিশিয়াল কোর্স শিক্ষাক্রমে তালিকাভুক্ত বই, জার্নাল ও প্রতিবেদন, সেখানে যেভাবে দেওয়া আছে।</p><ol class="reading"><li>Blommers, P., &amp; Forsyth, R.A. (1977). Elementary Statistical Methods in Psychology and Education (2nd Ed.). Boston: Houghton Mifflin Company.</li><li>Connolly, P. (2007). Quantitative data analysis in education: A critical introduction using SPSS. London: Routledge.</li><li>Field, A. (2017). Discovering statistics using IBM SPSS statistics. London: Sage Publications, Ltd.</li><li>Garrett, H. E. (1973). Statistics in Psychology and Education, New York:Longmans, Green &amp; Co.</li><li>Gravetter, F. J., &amp; Wallnau, L. B. (2013). Statistics for the behavioral sciences (9th ed.). Belmont, CA: Wadsworth.</li><li>Hussain, K. M. (1969). Tathya Goonit. Dhaka: Kendria Bangla Unnayan Board.</li><li>Herochel, T. Elementary statistics for Teachers, EURASIA Publishing House (Pvt.) Ltd. Ramnagar, New Delhi-1.</li><li>Hinkle, D. E., Wiersma, W., &amp; Jurs, S. G. (2003). Applied statistics for the behavioral sciences (5th ed.). New York: Longman.</li><li>Pagano, R. R. (2009). Understanding statistics for the behavioral sciences (9th ed.). Belmont, CA: Wadsworth.</li><li>Walker, H. M. (1964). Mathematics Essential for Elementary statistics: A Self-Teaching Manual. New York: Holt, Rinehart and Winston.</li><li>Walker, H. M., &amp; Lev. J. (1953). Statistical Inference. New York: Holt, Rinehart and Winston.</li><li>Walker, H. M., &amp; Lev. J. (1958). Elementary Statistical Methods. New York: Holt, Rinehart and Winston.</li><li>শাহজাহান তপন ও আব্দুর রশিদ (২০০৯), শিক্ষায় পরিমাপ ও মূল্যায়ন, ঢাকা: মেট্রো পাবলিকেশন্স।</li><li>Journals and Reports (example of use of statistical measurement):</li><li>Azizeh, B., Kobra, P., Faranak, J. T., Parvin, S., &amp; Bagher, S. (2019). Is Professional Self-concept Associated With Stress Among Nursing Students in Clinical Setting: A Descriptive Correlational Research. Crescent Journal of Medical and Biological Sciences, 6 (2), 191-195.</li><li>BRAC. (2020). A rapid assessment: Impact of COVID-19 on Education in Bangladesh. Advocacy for Social Change (ASC) &amp; BRAC Education Programme (BEP).</li><li>Malak, M. S., Sharma, U., &amp; Deppeler, J. M. (2018). Predictors of primary schoolteachers‘ behavioural intention to teach students demonstrating inappropriate behaviour in regular classrooms. Cambridge journal of education, 48(4), 495-514.</li><li>Mohiuddin, G. (2015). A Study on Educational Assessment of Secondary and Higher Secondary Teachers of Bangladesh. World Scientific News, 16, 95-115.</li><li>Muhammad, S., Hafsa,T., &amp; Iqra, L. (2018). Teachers‘ Perceptions about the Use of Classroom Assessment Techniques in Elementary and Secondary Schools. Bulletin of Education and Research, 40(1), 115-130.</li></ol><h2 id="reading-list-world">এই বিষয়ে বিশ্বব্যাপী বহুল পঠিত বই</h2><p class="rl-note">এই কোর্সের সঙ্গে মানানসই সুপরিচিত আন্তর্জাতিক বই।</p><ol class="reading"><li>Field, A. (2018). Discovering Statistics Using IBM SPSS Statistics (5th ed.). Sage.</li><li>Howell, D. C. (2013). Statistical Methods for Psychology (8th ed.). Wadsworth.</li><li>Glass, G. V., &amp; Hopkins, K. D. (1996). Statistical Methods in Education and Psychology (3rd ed.). Allyn &amp; Bacon.</li><li>Tabachnick, B. G., &amp; Fidell, L. S. (2019). Using Multivariate Statistics (7th ed.). Pearson.</li><li>Cohen, J. (1988). Statistical Power Analysis for the Behavioral Sciences (2nd ed.). Lawrence Erlbaum.</li><li>Siegel, S., &amp; Castellan, N. J. (1988). Nonparametric Statistics for the Behavioral Sciences (2nd ed.). McGraw-Hill.</li></ol><h1 id="exam-preparation-bank">পরীক্ষা প্রস্তুতি প্রশ্নব্যাংক</h1><div aria-label="পরীক্ষা প্রস্তুতি প্রশ্নব্যাংকের টুলস" class="unit-tools" role="group"><button aria-label="পরীক্ষা প্রস্তুতি প্রশ্নব্যাংক শুনুন" class="tts-btn" data-target="exam-preparation-bank" data-tts="unit" type="button"><span aria-hidden="true">▶</span> এই অধ্যায় শুনুন</button><button class="done-btn" data-unit="exam-preparation-bank" type="button">পড়া শেষ হিসেবে চিহ্নিত করুন</button></div>
+<h2 id="a.-multiple-choice-questions">ক. বহুনির্বাচনি প্রশ্ন (MCQ)</h2>
+<p><strong>১.</strong> সমগ্রকের একটি সংখ্যাগত বৈশিষ্ট্যকে বলা হয়:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> নমুনামান <strong>(b)</strong> পরামিতি <strong>(c)</strong> চলক <strong>(d)</strong> একক উপাত্ত</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>২.</strong> প্রকৃত শূন্যবিশিষ্ট পরিমাপের স্কেল হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> নামসূচক <strong>(b)</strong> ক্রমসূচক <strong>(c)</strong> ব্যবধান <strong>(d)</strong> অনুপাত</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (d)</p></details>
+</blockquote>
+<p><strong>৩.</strong> শ্রেণিতে মেধাক্রম পরিমাপ করা হয় কোন স্কেলে?</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> নামসূচক স্কেল <strong>(b)</strong> ক্রমসূচক স্কেল <strong>(c)</strong> ব্যবধান স্কেল <strong>(d)</strong> অনুপাত স্কেল</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৪.</strong> লেখচিত্রের সাহায্যে মধ্যমা ও শতাংশিক নির্ণয়ে যে লেখচিত্র ব্যবহৃত হয় তা হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> আয়তলেখ <strong>(b)</strong> অজিভ <strong>(c)</strong> পাই চিত্র <strong>(d)</strong> স্তম্ভলেখ</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৫.</strong> আয়তলেখে দণ্ডগুলো আঁকা হয়:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> কেবল মধ্যবিন্দুর ওপর <strong>(b)</strong> যথার্থ শ্রেণিসীমার ওপর <strong>(c)</strong> ক্রমযোজিত গণসংখ্যার ওপর <strong>(d)</strong> কেবল শতকরা হারের ওপর</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৬.</strong> চরম স্কোর দ্বারা সবচেয়ে বেশি প্রভাবিত কেন্দ্রীয় প্রবণতার পরিমাপ হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> গড় <strong>(b)</strong> মধ্যমা <strong>(c)</strong> প্রচুরক <strong>(d)</strong> চতুর্থক</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (a)</p></details>
+</blockquote>
+<p><strong>৭.</strong> নামসূচক উপাত্তের জন্য উপযুক্ত কেন্দ্রীয় প্রবণতার পরিমাপ হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> গড় <strong>(b)</strong> মধ্যমা <strong>(c)</strong> প্রচুরক <strong>(d)</strong> পরিসর</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (c)</p></details>
+</blockquote>
+<p><strong>৮.</strong> অর্ধ-আন্তঃচতুর্থক পরিসর হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> Q₃ − Q₁ <strong>(b)</strong> (Q₃ − Q₁)/2
+<strong>(c)</strong> (Q₃ + Q₁)/2 <strong>(d)</strong> Q₂ − Q₁</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৯.</strong> z = −1.5 হলে সংশ্লিষ্ট T-স্কোর হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> 35 <strong>(b)</strong> 45 <strong>(c)</strong>
+65 <strong>(d)</strong> 15</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (a)</p></details>
+</blockquote>
+<p><strong>১০.</strong> একটি পরিমিত বিন্যাসে প্রায় কত শতাংশ ক্ষেত্র ±2σ-এর মধ্যে থাকে?</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> 68.26 <strong>(b)</strong> 95.44
+<strong>(c)</strong> 99.74 <strong>(d)</strong> 50</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>১১.</strong> একটি ঋণাত্মক বঙ্কিম বিন্যাসে:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> Mean &gt; Median &gt; Mode <strong>(b)</strong> Mean &lt; Median &lt; Mode <strong>(c)</strong> Mean = Median = Mode <strong>(d)</strong> Mode &lt; Mean</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>১২.</strong> −0.85 সহসম্বন্ধ নির্দেশ করে:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> দুর্বল ঋণাত্মক সম্পর্ক <strong>(b)</strong> শক্তিশালী ঋণাত্মক সম্পর্ক <strong>(c)</strong> কোনো সম্পর্ক নেই <strong>(d)</strong> শক্তিশালী ধনাত্মক সম্পর্ক</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>১৩.</strong> Spearman-এর ক্রম সহসম্বন্ধের সূত্র হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> 1 − 6Σd²/N(N² − 1) <strong>(b)</strong> Σxy/√(Σx²Σy²) <strong>(c)</strong> (Q₃ − Q₁)/2 <strong>(d)</strong> NΣXY − ΣXΣY</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (a)</p></details>
+</blockquote>
+<p><strong>১৪.</strong> একটি অবিচ্ছিন্ন চলক ও একটি প্রকৃত দ্বিবিভাজিত চলকের মধ্যে সহসম্বন্ধ হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> ফাই <strong>(b)</strong> পয়েন্ট-বাইসিরিয়াল <strong>(c)</strong> বাইসিরিয়াল <strong>(d)</strong> টেট্রাকোরিক</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>১৫.</strong> পরিসরের সংকোচনের ফলে সহসম্বন্ধ সাধারণত হয়:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> অতিমূল্যায়িত <strong>(b)</strong> অবমূল্যায়িত <strong>(c)</strong> অপরিবর্তিত <strong>(d)</strong> ঋণাত্মক</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>১৬.</strong> গড়ের আদর্শ ত্রুটি হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> σ√n <strong>(b)</strong> σ/√n
+<strong>(c)</strong> σ/n <strong>(d)</strong> √σ/n</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>১৭.</strong> কেন্দ্রীয় সীমা উপপাদ্য অনুযায়ী গড়ের নমুনায়ন বিন্যাস পরিমিততার দিকে অগ্রসর হয় যখন:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> σ বৃদ্ধি পায় <strong>(b)</strong> n বৃদ্ধি পায় <strong>(c)</strong> μ বৃদ্ধি পায় <strong>(d)</strong> α হ্রাস পায়</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>১৮.</strong> নমুনার আকার চার গুণ করলে আদর্শ ত্রুটি হয়:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> দ্বিগুণ <strong>(b)</strong> অর্ধেক <strong>(c)</strong> এক-চতুর্থাংশ <strong>(d)</strong> অপরিবর্তিত</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>১৯.</strong> পর্যবেক্ষণের পূর্বে যৌক্তিক বিচারের মাধ্যমে নির্ধারিত সম্ভাবনা হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> A posteriori <strong>(b)</strong> A priori <strong>(c)</strong> ব্যক্তিনিষ্ঠ <strong>(d)</strong> অভিজ্ঞতাভিত্তিক</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>২০.</strong> ৪-বিকল্পের ৫টি বহুনির্বাচনি প্রশ্নের মধ্যে আন্দাজে ঠিক ৩টি সঠিক হওয়ার সম্ভাবনা প্রায়:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> 0.088 <strong>(b)</strong> 0.25
+<strong>(c)</strong> 0.012 <strong>(d)</strong> 0.60</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (a)</p></details>
+</blockquote>
+<p><strong>২১.</strong> দ্বিপদী বিন্যাসের গড় হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> np <strong>(b)</strong> npq <strong>(c)</strong> √npq <strong>(d)</strong> n/p</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (a)</p></details>
+</blockquote>
+<p><strong>২২.</strong> t-বিন্যাস প্রবর্তন করেন:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> Fisher <strong>(b)</strong> Gosset ("Student") <strong>(c)</strong> Pearson <strong>(d)</strong> Spearman</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>২৩.</strong> H₀ সত্য হওয়া সত্ত্বেও তা প্রত্যাখ্যান করাকে বলে:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> প্রথম প্রকারের ত্রুটি <strong>(b)</strong> দ্বিতীয় প্রকারের ত্রুটি <strong>(c)</strong> ক্ষমতা <strong>(d)</strong> আস্থা</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (a)</p></details>
+</blockquote>
+<p><strong>২৪.</strong> একটি মিথ্যা H₀ সঠিকভাবে প্রত্যাখ্যান করার সম্ভাবনা হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> α <strong>(b)</strong> β <strong>(c)</strong> ক্ষমতা (1 − β) <strong>(d)</strong> p-মান</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (c)</p></details>
+</blockquote>
+<p><strong>২৫.</strong> নিচের কোনটি পরিসংখ্যানিক ক্ষমতা বৃদ্ধি করে?</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> ছোট নমুনা <strong>(b)</strong> বৃহত্তর প্রভাবের আকার <strong>(c)</strong> নিম্নতর α <strong>(d)</strong> উচ্চতর বিচলনশীলতা</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>২৬.</strong> জোড়াবদ্ধ t-test ব্যবহৃত হয়:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> দুটি স্বাধীন দলের জন্য <strong>(b)</strong> দুটি সম্পর্কিত দলের জন্য <strong>(c)</strong> তিন বা ততোধিক দলের জন্য <strong>(d)</strong> শ্রেণিবাচক উপাত্তের জন্য</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>২৭.</strong> k সংখ্যক দল ও N সংখ্যক অংশগ্রহণকারীবিশিষ্ট একমুখী ANOVA-তে দলাভ্যন্তর df হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> k − 1 <strong>(b)</strong> N − 1
+<strong>(c)</strong> N − k <strong>(d)</strong> k(N − 1)</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (c)</p></details>
+</blockquote>
+<p><strong>২৮.</strong> ANOVA-তে F হলো কোনটির অনুপাত?</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> SS total ও SS within <strong>(b)</strong> MS between ও MS within <strong>(c)</strong> গড় ও SD <strong>(d)</strong> SS between ও N</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>২৯.</strong> দ্বিমুখী ANOVA-তে ঘর-গড়ের লেখচিত্রে পরস্পরছেদী রেখা নির্দেশ করে:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> কোনো প্রধান প্রভাব নেই <strong>(b)</strong> মিথস্ক্রিয়া <strong>(c)</strong> সমজাতীয়তা <strong>(d)</strong> বহুরৈখিকতা</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৩০.</strong> ANCOVA দলগুলোর গড় সমন্বয় করে কোনটির জন্য?</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> মিথস্ক্রিয়া <strong>(b)</strong> সহচলক <strong>(c)</strong> বহিঃস্থ মান <strong>(d)</strong> অনুপস্থিত উপাত্ত</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৩১.</strong> স্বাধীন t-test-এর নন-প্যারামেট্রিক বিকল্প হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> Wilcoxon চিহ্নিত-ক্রম <strong>(b)</strong> Mann-Whitney U / Wilcoxon ক্রম-যোগফল <strong>(c)</strong> Friedman <strong>(d)</strong> Kruskal-Wallis</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৩২.</strong> একমুখী ANOVA-এর নন-প্যারামেট্রিক বিকল্প হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> Kruskal-Wallis <strong>(b)</strong> Mann-Whitney <strong>(c)</strong> চিহ্ন অভীক্ষা <strong>(d)</strong> McNemar</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (a)</p></details>
+</blockquote>
+<p><strong>৩৩.</strong> ৪টি শ্রেণিবিশিষ্ট কাই-বর্গ সুসংগতি অভীক্ষার স্বাতন্ত্র্য মাত্রা (degrees of freedom) হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> 4 <strong>(b)</strong> 3 <strong>(c)</strong> 2
+<strong>(d)</strong> 1</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৩৪.</strong> Yates-এর সংশোধন প্রয়োগ করা হয়:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> 2 × 2 আসঙ্গ সারণিতে <strong>(b)</strong> ANOVA-তে <strong>(c)</strong> নির্ভরণে <strong>(d)</strong> t-test-এ</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (a)</p></details>
+</blockquote>
+<p><strong>৩৫.</strong> কাই-বর্গের একটি প্রচলিত নিয়ম হলো প্রত্যাশিত গণসংখ্যা অন্তত হওয়া উচিত:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> 1 <strong>(b)</strong> 5 <strong>(c)</strong> 10
+<strong>(d)</strong> 30</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৩৬.</strong> Ŷ = a + bX-এ a হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> ঢাল <strong>(b)</strong> ছেদক <strong>(c)</strong> অবশেষ <strong>(d)</strong> নির্ধারণ সহগ</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৩৭.</strong> r = 0.7 হলে নির্ধারণ সহগ হলো:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> 0.70 <strong>(b)</strong> 0.49
+<strong>(c)</strong> 0.84 <strong>(d)</strong> 0.30</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৩৮.</strong> প্রাক্কলনের আদর্শ ত্রুটি পরিমাপ করে:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> X-এর বিস্তার <strong>(b)</strong> পূর্বাভাসের নির্ভুলতা <strong>(c)</strong> r-এর নমুনায়ন ত্রুটি <strong>(d)</strong> বঙ্কিমতা</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৩৯.</strong> বহুগুণ নির্ভরণে পূর্বাভাসক চলকগুলোর মধ্যে উচ্চ সহসম্বন্ধকে বলে:</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> অসমভেদাঙ্কতা <strong>(b)</strong> বহুরৈখিকতা <strong>(c)</strong> স্বসহসম্বন্ধ <strong>(d)</strong> মিথস্ক্রিয়া</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<p><strong>৪০.</strong> সমন্বিত R² কোনটির জন্য R²-কে সংশোধন করে?</p>
+<blockquote class="mcq-options">
+<p><strong>(a)</strong> বহিঃস্থ মান <strong>(b)</strong> পূর্বাভাসক চলকের সংখ্যা ও নমুনার আকার <strong>(c)</strong> অপরিমিততা <strong>(d)</strong> অনুপস্থিত উপাত্ত</p>
+<details class="answer"><summary>উত্তর দেখুন</summary><p>উত্তর: (b)</p></details>
+</blockquote>
+<h2 id="b.-short-answer-questions">খ. সংক্ষিপ্ত প্রশ্ন</h2>
+<blockquote class="mcq-options">
+<p><strong>১.</strong> পরিসংখ্যানের সংজ্ঞা দিন এবং শিক্ষা গবেষণায় এর ভূমিকা উল্লেখ করুন।</p>
+<p><strong>২.</strong> সমগ্রক ও নমুনা; পরামিতি ও নমুনামানের মধ্যে পার্থক্য করুন।</p>
+<p><strong>৩.</strong> উদাহরণসহ পরিমাপের চারটি স্কেল ব্যাখ্যা করুন।</p>
+<p><strong>৪.</strong> শ্রেণিবদ্ধ গণসংখ্যা নিবেশন তৈরির ধাপগুলো কী কী?</p>
+<p><strong>৫.</strong> আয়তলেখ ও গণসংখ্যা বহুভুজের মধ্যে পার্থক্য করুন।</p>
+<p><strong>৬.</strong> গড়, মধ্যমা ও প্রচুরকের তুলনা করুন।</p>
+<p><strong>৭.</strong> গড় = 60 এবং SD = 8 হলে X = 70-এর জন্য z ও T-স্কোর নির্ণয় করুন।</p>
+<p><strong>৮.</strong> আদর্শ বিচ্যুতি ও আদর্শ ত্রুটির মধ্যে পার্থক্য করুন।</p>
+<p><strong>৯.</strong> সহসম্বন্ধ কেন কার্যকারণ নির্দেশ করে না? শিক্ষাক্ষেত্র থেকে একটি উদাহরণ দিন।</p>
+<p><strong>১০.</strong> Pearson-এর গুণফল-ভ্রামক সহসম্বন্ধ ব্যবহারের শর্তগুলো উল্লেখ করুন।</p>
+<p><strong>১১.</strong> কেন্দ্রীয় সীমা উপপাদ্য বিবৃত করুন।</p>
+<p><strong>১২.</strong> সম্ভাবনার যোগসূত্র ও গুণসূত্র ব্যাখ্যা করুন।</p>
+<p><strong>১৩.</strong> আস্থা ব্যবধান কী? 58 থেকে 64-এর একটি 95% CI ব্যাখ্যা করুন।</p>
+<p><strong>১৪.</strong> একপার্শ্বিক ও দ্বিপার্শ্বিক অভীক্ষার মধ্যে পার্থক্য করুন।</p>
+<p><strong>১৫.</strong> প্রথম ও দ্বিতীয় প্রকারের ত্রুটির মধ্যে পার্থক্য করুন।</p>
+<p><strong>১৬.</strong> একাধিক t-test-এর পরিবর্তে ANOVA কেন অধিকতর গ্রহণযোগ্য?</p>
+<p><strong>১৭.</strong> দ্বিমুখী ANOVA-তে মিথস্ক্রিয়া প্রভাব কী?</p>
+<p><strong>১৮.</strong> কাই-বর্গ অভীক্ষার তিনটি সীমাবদ্ধতা উল্লেখ করুন।</p>
+<p><strong>১৯.</strong> নির্ধারণ সহগের সংজ্ঞা দিন এবং R² = .45 ব্যাখ্যা করুন।</p>
+<p><strong>২০.</strong> বহুরৈখিকতা কী এবং কীভাবে তা শনাক্ত করা হয়?</p>
+</blockquote>
+<h2 id="c.-broad-essay-questions">গ. রচনামূলক প্রশ্ন</h2>
+<blockquote class="mcq-options">
+<p><strong>১.</strong> শিক্ষা পরিসংখ্যান কীভাবে বাংলাদেশের শিক্ষার মানোন্নয়ন ঘটাতে পারে তার উল্লেখসহ শিক্ষা গবেষণায় পরিসংখ্যানের প্রকৃতি ও ভূমিকা আলোচনা করুন।</p>
+<p><strong>২.</strong> প্রদত্ত কাঁচা উপাত্ত থেকে একটি গণসংখ্যা নিবেশন তৈরি করুন; একটি আয়তলেখ ও একটি অজিভ আঁকুন; গড়, মধ্যমা, প্রচুরক, চতুর্থক বিচ্যুতি ও আদর্শ বিচ্যুতি নির্ণয় করুন; এবং ফলাফল ব্যাখ্যা করুন।</p>
+<p><strong>৩.</strong> সহসম্বন্ধের ধারণা, এর প্রকারভেদ ও পরিমাপ ব্যাখ্যা করুন। প্রদত্ত উপাত্ত থেকে Pearson-এর r ও Spearman-এর rho নির্ণয় করুন এবং কখন কোনটি উপযুক্ত তা ব্যাখ্যা করুন।</p>
+<p><strong>৪.</strong> নমুনায়ন বিন্যাস কী? শিক্ষা গবেষণায় কেন্দ্রীয় সীমা উপপাদ্য, আদর্শ ত্রুটি এবং পরিমিত বিন্যাসের প্রয়োগ ব্যাখ্যা করুন।</p>
+<p><strong>৫.</strong> সম্ভাবনার ধারণা ও সূত্রাবলি আলোচনা করুন এবং শিক্ষাক্ষেত্রে প্রয়োগসহ দ্বিপদী ও পরিমিত বিন্যাস ব্যাখ্যা করুন।</p>
+<p><strong>৬.</strong> অনুকল্প যাচাইয়ের পদ্ধতি বর্ণনা করুন এবং পরিসংখ্যানিক সিদ্ধান্তে নির্ভুলতা ও সম্ভাব্য ত্রুটি ব্যাখ্যা করুন।</p>
+<p><strong>৭.</strong> t, Z ও F অভীক্ষা ব্যাখ্যা করুন। প্রদত্ত উপাত্তে একটি জোড়াবদ্ধ t-test সম্পাদন করুন এবং প্রভাবের আকারসহ ফলাফল ব্যাখ্যা করুন।</p>
+<p><strong>৮.</strong> ভেদাঙ্ক বিশ্লেষণ কী? উদাহরণসহ একমুখী, দ্বিমুখী ও ফ্যাক্টোরিয়াল ANOVA এবং ANCOVA ব্যাখ্যা করুন।</p>
+<p><strong>৯.</strong> প্যারামেট্রিক ও নন-প্যারামেট্রিক উপাগমের তুলনা করুন। Wilcoxon ক্রম-যোগফল, Wilcoxon চিহ্নিত-ক্রম ও Kruskal-Wallis অভীক্ষা ব্যাখ্যা করুন।</p>
+<p><strong>১০.</strong> সুসংগতি অভীক্ষা ও স্বাধীনতার অভীক্ষা হিসেবে কাই-বর্গ অভীক্ষা ব্যাখ্যা করুন। একটি সমাধানকৃত উদাহরণসহ আসঙ্গ সারণি ও Yates-এর সংশোধন আলোচনা করুন।</p>
+<p><strong>১১.</strong> শিক্ষা গবেষণায় পূর্বাভাসের গুরুত্ব আলোচনা করুন। প্রদত্ত উপাত্তে একটি নির্ভরণ সমীকরণ স্থাপন করুন, নির্ধারণ সহগ ও প্রাক্কলনের আদর্শ ত্রুটি নির্ণয় করুন এবং সেগুলো ব্যাখ্যা করুন।</p>
+<p><strong>১২.</strong> নির্ভরশীল চলকের পূর্বাভাস এবং স্বাধীন চলকসমূহের প্রভাব নিরূপণে বহুগুণ নির্ভরণ ব্যাখ্যা করুন। এর পূর্বশর্ত ও সীমাবদ্ধতা আলোচনা করুন।</p>
+</blockquote>
+<h1 id="references">তথ্যসূত্র</h1><div aria-label="তথ্যসূত্রের টুলস" class="unit-tools" role="group"><button aria-label="তথ্যসূত্র শুনুন" class="tts-btn" data-target="references" data-tts="unit" type="button"><span aria-hidden="true">▶</span> এই অধ্যায় শুনুন</button><button class="done-btn" data-unit="references" type="button">পড়া শেষ হিসেবে চিহ্নিত করুন</button></div>
+<p>Blommers, P., &amp; Forsyth, R. A. (1977). <em>Elementary statistical
+methods in psychology and education</em> (2nd ed.). Houghton
+Mifflin.</p>
+<p>BRAC. (2020). <em>A rapid assessment: Impact of COVID-19 on education
+in Bangladesh</em>. BRAC Education Programme.</p>
+<p>Cohen, J. (1988). <em>Statistical power analysis for the behavioral
+sciences</em> (2nd ed.). Lawrence Erlbaum.</p>
+<p>Connolly, P. (2007). <em>Quantitative data analysis in education: A
+critical introduction using SPSS</em>. Routledge.</p>
+<p>Field, A. (2018). <em>Discovering statistics using IBM SPSS
+statistics</em> (5th ed.). Sage.</p>
+<p>Garrett, H. E. (1973). <em>Statistics in psychology and
+education</em> (6th ed.). Vakils, Feffer and Simons.</p>
+<p>Glass, G. V., &amp; Hopkins, K. D. (1996). <em>Statistical methods in
+education and psychology</em> (3rd ed.). Allyn and Bacon.</p>
+<p>Gravetter, F. J., &amp; Wallnau, L. B. (2017). <em>Statistics for the
+behavioral sciences</em> (10th ed.). Cengage.</p>
+<p>Green, S. B. (1991). How many subjects does it take to do a
+regression analysis? <em>Multivariate Behavioral Research, 26</em>(3),
+499-510.</p>
+<p>Hinkle, D. E., Wiersma, W., &amp; Jurs, S. G. (2003). <em>Applied
+statistics for the behavioral sciences</em> (5th ed.). Houghton
+Mifflin.</p>
+<p>Howell, D. C. (2013). <em>Statistical methods for psychology</em>
+(8th ed.). Wadsworth.</p>
+<p>Malak, M. S., Sharma, U., &amp; Deppeler, J. M. (2018). Predictors of
+primary schoolteachers' behavioural intention to teach students
+demonstrating inappropriate behaviour in regular classrooms.
+<em>Cambridge Journal of Education, 48</em>(4), 495-514.</p>
+<p>Mohiuddin, G. (2015). A study on educational assessment of secondary
+and higher secondary teachers of Bangladesh. <em>World Scientific News,
+16</em>, 95-115.</p>
+<p>Pagano, R. R. (2013). <em>Understanding statistics in the behavioral
+sciences</em> (10th ed.). Wadsworth.</p>
+<p>Siegel, S., &amp; Castellan, N. J. (1988). <em>Nonparametric
+statistics for the behavioral sciences</em> (2nd ed.). McGraw-Hill.</p>
+<p>Stevens, S. S. (1946). On the theory of scales of measurement.
+<em>Science, 103</em>(2684), 677-680.</p>
+<p>Student [Gosset, W. S.]. (1908). The probable error of a mean.
+<em>Biometrika, 6</em>(1), 1-25.</p>
+<p>Tabachnick, B. G., &amp; Fidell, L. S. (2019). <em>Using multivariate
+statistics</em> (7th ed.). Pearson.</p>
+<p>Tukey, J. W. (1977). <em>Exploratory data analysis</em>.
+Addison-Wesley.</p>
+<p>Walker, H. M., &amp; Lev, J. (1953). <em>Statistical inference</em>.
+Holt, Rinehart and Winston.</p>
+<p>Yates, F. (1934). Contingency tables involving small numbers and the
+χ² test. <em>Supplement to the Journal of the Royal Statistical Society,
+1</em>(2), 217-235.</p>
+</div>
+<nav class="pager"><a class="prev" href="ed504.html"><small>পূর্ববর্তী</small>ED 504 শিক্ষা গবেষণার পদ্ধতি ও কৌশল</a><a class="next" href="eer581.html"><small>পরবর্তী</small>EER 581 শিক্ষাগত পরিবর্তনের জন্য গবেষণা</a></nav>
+</article>
+<button aria-label="উপরে ফিরে যান" class="to-top" id="toTop">↑</button>
+</main>
+</div>
+<div aria-label="পড়ে শোনানোর প্লেয়ার" class="tts-bar" hidden="" id="ttsBar" role="region">
+<div class="tts-info"><span class="tts-label">পড়ে শোনানো হচ্ছে</span><span class="tts-now" id="ttsNow"></span></div>
+<div class="tts-controls">
+<button aria-label="আগের অনুচ্ছেদ" id="ttsPrev" type="button">⏮</button>
+<button aria-label="বিরতি" id="ttsPlay" type="button">⏸</button>
+<button aria-label="পরের অনুচ্ছেদ" id="ttsNext" type="button">⏭</button>
+<button aria-label="পড়া বন্ধ করুন" id="ttsStop" type="button">⏹</button>
+<div aria-label="পড়ার গতি" class="tts-speed" role="group"><span aria-hidden="true" class="tts-speed-label">গতি</span><button aria-pressed="false" class="spd" data-rate="0.7" type="button">ধীরে</button><button aria-pressed="true" class="spd" data-rate="1" type="button">মাঝারি</button><button aria-pressed="false" class="spd" data-rate="1.4" type="button">দ্রুত</button></div>
+<label class="tts-voice">কণ্ঠ<select aria-label="পড়ার কণ্ঠ" id="ttsVoice"></select></label>
+</div>
+</div>
+<div aria-atomic="true" aria-live="polite" class="sr-only" id="ttsLive"></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
