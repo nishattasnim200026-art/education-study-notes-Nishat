@@ -381,3 +381,25 @@ html[lang="bn"] .kicker,html[lang="bn"] .box-label,html[lang="bn"] .cur-label,ht
 .lib-chips .chips{display:contents}
 .lib-chips .lab{font-size:12px;color:var(--muted);margin-right:2px}
 .lib-links .bl{display:inline}
+
+/* Monthly update */
+.issue{max-width:1040px;margin:40px auto 0;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:40px;align-items:start}
+.issue-cover img{display:block;width:100%;height:auto;border-radius:4px;border:1px solid var(--line);box-shadow:0 2px 4px rgba(0,0,0,.08),0 18px 40px -18px rgba(0,0,0,.35);transition:transform .2s}
+.issue-cover:hover img{transform:translateY(-3px)}
+.issue-tag{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.issue-title{margin:6px 0 4px;font-family:var(--display);font-weight:500;font-size:32px;line-height:1.15;letter-spacing:-.01em}
+.latest .issue-title{color:var(--green-ink)}
+.issue-period{margin:0 0 14px;font-size:14px;color:var(--muted)}
+.issue-sum{margin:0 0 18px;font-family:var(--serif);font-size:17px;line-height:1.6;color:var(--ink-2)}
+.issue h3{margin:0 0 8px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.issue-points{margin:0 0 22px;padding-left:20px;font-family:var(--serif);font-size:15.5px;line-height:1.55;color:var(--ink-2)}
+.issue-points li{margin-bottom:8px}
+.issue-links{display:flex;flex-wrap:wrap;gap:10px}
+.issue-links .bl{display:inline}
+.issue-note{margin:10px 0 0;font-size:12.5px;color:var(--muted)}
+.past{max-width:1040px;margin:64px auto 0}
+.past .issues{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px}
+.past .issue{margin:0;grid-template-columns:110px minmax(0,1fr);gap:16px}
+.past .issue-title{font-size:20px}
+.past .issue-sum{font-size:14.5px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:760px){.issue{grid-template-columns:minmax(0,1fr);gap:22px}.issue.latest .issue-cover{max-width:260px}.issue-title{font-size:26px}}
